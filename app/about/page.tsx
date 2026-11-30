@@ -51,6 +51,16 @@ export default function AboutPage() {
         </section>
 
         <section className="card static-card">
+          <h2>Dataset licensing &amp; sponsorships</h2>
+          <p>
+            Organizations looking for structured historical datasets, custom lifecycle monitoring feeds, or neutral sponsorship placements can reach out via the{' '}
+            <a href="https://docs.google.com/forms/d/13T-FA-pcN8DtE9PaEbrESCOoub2xOpK-NZ6BAfUIYx0/viewform" target="_blank" rel="noopener noreferrer">
+              BadJoke-Lab Contact form
+            </a>.
+          </p>
+        </section>
+
+        <section className="card static-card">
           <h2>Explore the archive</h2>
           <div className="actions">
             <a className="button" href="/records/">Browse records</a>

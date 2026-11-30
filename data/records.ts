@@ -196,13 +196,13 @@ export const records: Record[] = [
     category: ['api_model_infra', 'agent_automation'],
     operator: 'OpenAI',
     country: 'United States',
-    status: 'deprecated',
-    current_state: 'OpenAI has deprecated the Assistants API and states that it will shut down on August 26, 2026; existing integrations should migrate to the Responses API.',
+    status: 'api_discontinued',
+    current_state: 'OpenAI officially shut down the Assistants API on August 26, 2026; it is no longer available and integrations must use the Responses API.',
     launched_at: '2023',
     ended_at: '2026-08-26',
     last_known_url: 'https://platform.openai.com/docs/assistants/deep-dive',
     current_url_status: 'live_verified',
-    summary: 'The Assistants API is a deprecated OpenAI API scheduled to shut down on August 26, 2026, with the Responses API documented as the migration path.',
+    summary: 'The Assistants API was an OpenAI API that was officially shut down on August 26, 2026, with the Responses API documented as the replacement.',
     confidence: 'high',
     events: [
       {
@@ -223,6 +223,16 @@ export const records: Record[] = [
         title: 'Assistants API shutdown date set for August 26, 2026',
         description: 'OpenAI formally deprecated the Assistants API after Responses API feature parity and set August 26, 2026 as the shutdown date, with migration guidance to the Responses API.',
         evidence_ids: ['atha_evidence_000011', 'atha_evidence_000012'],
+        confidence: 'high'
+      },
+      {
+        id: 'atha_event_000012',
+        record_id: 'atha_000005',
+        date: '2026-08-26',
+        type: 'api_shutdown',
+        title: 'Assistants API officially shut down',
+        description: 'OpenAI officially sunset the Assistants API on August 26, 2026, making it no longer available and directing new integrations to the Responses API.',
+        evidence_ids: ['atha_evidence_000013'],
         confidence: 'high'
       }
     ],
@@ -261,6 +271,19 @@ export const records: Record[] = [
         publisher: 'OpenAI',
         accessed_at: '2026-08-19',
         supports: ['api_deprecated', 'shutdown_notice', 'replacement_guidance', 'current_state'],
+        reliability: 'high'
+      }
+      ,{
+        id: 'atha_evidence_000013',
+        record_id: 'atha_000005',
+        event_id: 'atha_event_000012',
+        title: 'Assistants migration guide | OpenAI API',
+        url: 'https://developers.openai.com/api/docs/assistants/migration',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        published_at: '2026-08-26',
+        accessed_at: '2026-12-01',
+        supports: ['api_shutdown', 'current_state', 'operator_statement'],
         reliability: 'high'
       }
     ],
@@ -497,5 +520,120 @@ export const records: Record[] = [
     ],
     related_records: ['google-text-embedding-004'],
     last_reviewed_at: '2026-06-08'
+  },
+  {
+    id: 'atha_000011',
+    slug: 'openai-agent-builder',
+    name: 'OpenAI Agent Builder',
+    aliases: ['Agent Builder'],
+    entity_type: 'feature',
+    category: ['agent_automation', 'coding_developer'],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI deprecated Agent Builder on June 3, 2026 with a November 30, 2026 shutdown date, directing developers to Agents SDK or ChatGPT Workspace Agents.',
+    ended_at: '2026-11-30',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI Agent Builder was a legacy agent-building feature retired on November 30, 2026 in favor of Agents SDK and ChatGPT Workspace Agents.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000013',
+        record_id: 'atha_000011',
+        date: '2026-06-03',
+        type: 'api_deprecated',
+        title: 'OpenAI Agent Builder deprecation announced',
+        description: 'OpenAI listed Agent Builder in its official feature and endpoint deprecations table with a June 3, 2026 notice date and November 30, 2026 shutdown date.',
+        evidence_ids: ['atha_evidence_000014'],
+        confidence: 'high'
+      },
+      {
+        id: 'atha_event_000014',
+        record_id: 'atha_000011',
+        date: '2026-11-30',
+        type: 'shutdown',
+        title: 'OpenAI Agent Builder reached scheduled shutdown date',
+        description: 'Agent Builder reached its November 30, 2026 shutdown date with Agents SDK and ChatGPT Workspace Agents documented as replacements.',
+        evidence_ids: ['atha_evidence_000014'],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000014',
+        record_id: 'atha_000011',
+        event_id: 'atha_event_000013',
+        title: 'Deprecations | OpenAI API',
+        url: 'https://developers.openai.com/api/docs/deprecations',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        published_at: '2026-06-03',
+        accessed_at: '2026-12-01',
+        supports: ['api_deprecated', 'shutdown', 'current_state', 'operator_statement'],
+        reliability: 'high'
+      }
+    ],
+    related_records: ['openai-assistants-api'],
+    last_reviewed_at: '2026-12-01',
+    known_unknowns: ['Exact initial launch date of Agent Builder is not listed in the deprecations table.']
+  },
+  {
+    id: 'atha_000012',
+    slug: 'openai-gpt-4-and-gpt-4-turbo',
+    name: 'OpenAI GPT-4 and GPT-4 Turbo',
+    aliases: ['GPT-4', 'GPT-4 Turbo', 'gpt-4-0613', 'gpt-4-turbo-2024-04-09'],
+    entity_type: 'model',
+    category: ['api_model_infra', 'chat_assistant'],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'model_discontinued',
+    current_state: 'OpenAI shut down legacy GPT-4 and GPT-4 Turbo API model snapshots on October 23, 2026, listing gpt-5.6-sol as the replacement.',
+    launched_at: '2023',
+    ended_at: '2026-10-23',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI retired the legacy GPT-4 and GPT-4 Turbo API models on October 23, 2026 after giving notice on April 22, 2026.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000015',
+        record_id: 'atha_000012',
+        date: '2026-04-22',
+        type: 'model_deprecated',
+        title: 'GPT-4 and GPT-4 Turbo API deprecation noticed',
+        description: 'OpenAI issued deprecation notices on April 22, 2026 for gpt-4, gpt-4-0613, gpt-4-1106-preview, and gpt-4-turbo API models.',
+        evidence_ids: ['atha_evidence_000015'],
+        confidence: 'high'
+      },
+      {
+        id: 'atha_event_000016',
+        record_id: 'atha_000012',
+        date: '2026-10-23',
+        type: 'model_retired',
+        title: 'GPT-4 and GPT-4 Turbo API models shut down',
+        description: 'OpenAI retired GPT-4 and GPT-4 Turbo API snapshots on October 23, 2026, listing gpt-5.6-sol as the replacement.',
+        evidence_ids: ['atha_evidence_000015'],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000015',
+        record_id: 'atha_000012',
+        event_id: 'atha_event_000015',
+        title: 'Deprecations | OpenAI API',
+        url: 'https://developers.openai.com/api/docs/deprecations',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        published_at: '2026-04-22',
+        accessed_at: '2026-12-01',
+        supports: ['model_deprecated', 'model_retired', 'current_state', 'operator_statement'],
+        reliability: 'high'
+      }
+    ],
+    related_records: ['openai-gpt-3-base-models', 'openai-assistants-api'],
+    last_reviewed_at: '2026-12-01',
+    known_unknowns: []
   }
 ];
