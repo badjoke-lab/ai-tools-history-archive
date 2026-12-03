@@ -7,8 +7,9 @@ export function generateStaticParams() {
   return categories.map((category) => ({ category }));
 }
 
-export function generateMetadata({ params }: { params: { category: string } }): Metadata {
-  const category = getCategoryBySlug(params.category);
+export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
+  const { category } = await params;
+  const category = getCategoryBySlug(category);
 
   if (!category) {
     return {
@@ -40,8 +41,9 @@ export function generateMetadata({ params }: { params: { category: string } }): 
   };
 }
 
-export default function CategoryDetailPage({ params }: { params: { category: string } }) {
-  const category = getCategoryBySlug(params.category);
+export default async function CategoryDetailPage({ params }: { params: Promise<{ category: string }> }) {
+  const { category } = await params;
+  const category = getCategoryBySlug(category);
 
   if (!category) {
     return (
