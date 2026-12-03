@@ -7,7 +7,8 @@ const quickLinks = [
   ['API / model changes', '/api-model-deprecations/'],
   ['Shutdowns', '/shutdowns/'],
   ['Categories', '/categories/'],
-  ['Stats', '/stats/']
+  ['Stats', '/stats/'],
+  ['Data & sponsorship', '/partners/']
 ];
 
 const principles = [
