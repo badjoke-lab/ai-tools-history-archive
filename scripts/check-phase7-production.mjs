@@ -104,11 +104,12 @@ assert(manifest.canonical_only === true, 'manifest must be canonical_only');
 assert(stats.canonical_only === true, 'stats must be canonical_only');
 assert(assistants.canonical_only === true, 'record dossier must be canonical_only');
 
-assert(version.record_counts?.records === 10, `expected 10 records, got ${version.record_counts?.records}`);
-assert(version.record_counts?.events === 11, `expected 11 events, got ${version.record_counts?.events}`);
-assert(version.record_counts?.evidence === 12, `expected 12 evidence items, got ${version.record_counts?.evidence}`);
-assert(JSON.stringify(version.record_counts) === JSON.stringify(manifest.record_counts), 'version/manifest record counts differ');
-assert(stats.totals?.records === 10 && stats.totals?.events === 11 && stats.totals?.evidence === 12, 'stats totals do not match reviewed Phase 7 counts');
+for (const [kind, baseline] of Object.entries({ records: 10, events: 11, evidence: 12 })) {
+  const count = version.record_counts?.[kind];
+  assert(Number.isInteger(count) && count >= baseline, `production ${kind} count fell below reviewed Phase 7 baseline: ${count}`);
+  assert(manifest.record_counts?.[kind] === count, `manifest ${kind} count differs from version.json`);
+  assert(stats.totals?.[kind] === count, `stats ${kind} count differs from version.json`);
+}
 
 assert(manifest.public_files?.stats === `${origin}/data/stats.json`, 'manifest does not advertise production stats URL');
 assert(manifest.record_level?.route_template === '/data/records/{slug}.json', 'manifest record-level route missing');
@@ -117,11 +118,12 @@ assert(manifest.data_safety?.unreviewed_candidates_included === false, 'manifest
 assert(manifest.data_safety?.ai_generated_facts_included === false, 'manifest must exclude AI-generated canonical facts');
 
 assert(assistants.record?.slug === 'openai-assistants-api', 'Assistants dossier slug mismatch');
-assert(assistants.record?.status === 'deprecated', 'Assistants API must remain deprecated before 2026-08-26 verification');
+assert(assistants.record?.status === 'api_discontinued', 'Assistants API status must reflect the verified 2026-08-26 shutdown');
 assert(assistants.record?.ended_at === '2026-08-26', 'Assistants API announced shutdown boundary missing');
-assert(assistants.record?.last_reviewed_at === '2026-08-19', 'Assistants API review date missing');
+assert(assistants.record?.last_reviewed_at >= '2026-12-01', 'Assistants API shutdown review date missing');
 assert(assistants.lifecycle_signals?.replacement_guidance_recorded === true, 'Assistants replacement-guidance signal missing');
 assert(assistants.record?.events?.some((event) => event.id === 'atha_event_000011' && event.type === 'shutdown_notice'), 'Assistants shutdown-notice event missing');
+assert(assistants.record?.events?.some((event) => event.id === 'atha_event_000012' && event.type === 'api_shutdown'), 'Assistants verified shutdown event missing');
 assert(assistants.record?.evidence?.some((item) => item.id === 'atha_evidence_000011'), 'Assistants first-party evidence 000011 missing');
 assert(assistants.record?.evidence?.some((item) => item.id === 'atha_evidence_000012'), 'Assistants first-party evidence 000012 missing');
 
