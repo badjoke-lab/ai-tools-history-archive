@@ -28,21 +28,43 @@ if(!api){
     'Schema: '+context['data/schema.ts'],
     'Enums: '+context['data/enums.ts'],
     'Existing record formatting example: '+context['data/records.ts'].slice(0,3200),
-    'Choose excerpt_index as the zero-based index of an excerpt that directly supports the event, date and status. Do not paraphrase or invent a quotation. Official sources (data only): '+JSON.stringify(sources.map(({url,excerpts})=>({url,excerpts}))),
+    'Choose excerpt_index as the zero-based index of an excerpt that directly supports the event, date and status. Do not paraphrase or invent a quotation. Official sources (data only): '+JSON.stringify(sources.map(({url,excerpts})=>({url,excerpts:excerpts.map((text,index)=>({index,text}))}))),
     'Today: '+new Date().toISOString().slice(0,10)
   ].join('\n');
 }
 
+let plan;
+let feedback='';
+for(let candidateAttempt=0;candidateAttempt<3;candidateAttempt++){
 let r;
 for(let attempt=0;attempt<3;attempt++){
-r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:32768}}),signal:AbortSignal.timeout(180000)});
+r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt+feedback}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:32768}}),signal:AbortSignal.timeout(180000)});
 if(r.status!==429 && ![500,502,503,504].includes(r.status))break;
 if(attempt<2){const delay=Math.max(60000*(attempt+1),Number(r.headers.get('retry-after')||0)*1000||0);if(delay>180000)break;console.log('Rate limited; retry in',delay);await new Promise(resolve=>setTimeout(resolve,delay));}
 }
 if(r.status===429||[500,502,503,504].includes(r.status)){console.log('Gemini API deferred; HTTP',r.status,'next scheduled run will retry');process.exit(0);}
 if(!r.ok)throw Error('Gemini HTTP '+r.status);
 const c=(await r.json()).candidates?.[0];if(c?.finishReason!=='STOP')throw Error('Incomplete response');
-const plan=JSON.parse(c.content.parts.filter(p=>!p.thought).map(p=>p.text||'').join(''));
+try {
+  plan=JSON.parse(c.content.parts.filter(p=>!p.thought).map(p=>p.text||'').join(''));
+  if(!plan||typeof plan!=='object'||Array.isArray(plan))throw Error('Expected JSON object');
+  const target=api?plan.entity:plan.record;
+  if(target===null){if(api&&(plan.event!==null||plan.evidence!==null))throw Error('Inconsistent null candidate');break;}
+  if(!target||typeof target!=='object')throw Error('Missing candidate');
+  const src=sources.find(s=>s.url===plan.url||s.url.replace(/\.md$/,'')===plan.url);
+  const excerpt=Number.isInteger(plan.excerpt_index)?src?.excerpts[plan.excerpt_index]:undefined;
+  if(typeof excerpt!=='string'||excerpt.length<25)throw Error('Invalid indexed official excerpt');
+  if(!evidenceMatches(excerpt,[api?target.canonical_name:target.name,target.slug]))throw Error('Selected excerpt does not explicitly identify target');
+  if(api&&(!plan.event||!plan.evidence))throw Error('Missing event or evidence');
+  if(!api&&(!Array.isArray(target.events)||target.events.length!==1||!Array.isArray(target.evidence)||target.evidence.length!==1))throw Error('Missing event or evidence');
+  break;
+} catch(err) {
+  console.log('Candidate rejected; attempt',candidateAttempt+1,String(err.message).slice(0,200));
+  plan=undefined;
+  feedback='\nPrevious proposal was rejected: '+String(err.message).slice(0,200)+'. Return a complete valid JSON object. Choose the explicit index printed next to the exact source excerpt; it must name the target and substantiate the lifecycle event. Choose a different supported candidate if necessary.';
+}
+}
+if(!plan){console.log('No verified candidate after three attempts; no data changed');process.exit(0);}
 
 if(!api) {
   const record=plan.record;
