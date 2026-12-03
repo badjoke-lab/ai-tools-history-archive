@@ -18,7 +18,7 @@ for (const marker of [
   '/compare/',
   '/stats/',
   '/sitemap.xml',
-  "assistants.record?.status === 'deprecated'",
+  "assistants.record?.status === 'api_discontinued'",
   "assistants.record?.ended_at === '2026-08-26'",
   'isAncestor(floor, observed)',
   "isAncestor(observed, 'HEAD')"
