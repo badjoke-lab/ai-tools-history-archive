@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-03T13:12:59.941Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000005",
+    "slug": "openai-assistants-api",
+    "name": "OpenAI Assistants API",
+    "aliases": [
+      "Assistants API"
+    ],
+    "entity_type": "api",
+    "category": [
+      "api_model_infra",
+      "agent_automation"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "api_discontinued",
+    "current_state": "OpenAI officially shut down the Assistants API on August 26, 2026; it is no longer available and integrations must use the Responses API.",
+    "launched_at": "2023",
+    "ended_at": "2026-08-26",
+    "last_known_url": "https://platform.openai.com/docs/assistants/deep-dive",
+    "current_url_status": "live_verified",
+    "summary": "The Assistants API was an OpenAI API that was officially shut down on August 26, 2026, with the Responses API documented as the replacement.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000005",
+        "record_id": "atha_000005",
+        "date": "2025-03-11",
+        "type": "api_deprecated",
+        "title": "Assistants API sunset path announced",
+        "description": "OpenAI documented a sunset path for the Assistants API after feature parity with the Responses API, with a target sunset in the first half of 2026.",
+        "evidence_ids": [
+          "atha_evidence_000005"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "atha_event_000011",
+        "record_id": "atha_000005",
+        "date": "2025-08-26",
+        "type": "shutdown_notice",
+        "title": "Assistants API shutdown date set for August 26, 2026",
+        "description": "OpenAI formally deprecated the Assistants API after Responses API feature parity and set August 26, 2026 as the shutdown date, with migration guidance to the Responses API.",
+        "evidence_ids": [
+          "atha_evidence_000011",
+          "atha_evidence_000012"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "atha_event_000012",
+        "record_id": "atha_000005",
+        "date": "2026-08-26",
+        "type": "api_shutdown",
+        "title": "Assistants API officially shut down",
+        "description": "OpenAI officially sunset the Assistants API on August 26, 2026, making it no longer available and directing new integrations to the Responses API.",
+        "evidence_ids": [
+          "atha_evidence_000013",
+          "atha_evidence_000016"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000005",
+        "record_id": "atha_000005",
+        "event_id": "atha_event_000005",
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-06-05",
+        "supports": [
+          "api_deprecated",
+          "sunset_path",
+          "current_state"
+        ],
+        "reliability": "high"
+      },
+      {
+        "id": "atha_evidence_000011",
+        "record_id": "atha_000005",
+        "event_id": "atha_event_000011",
+        "title": "Assistants API deep dive",
+        "url": "https://platform.openai.com/docs/assistants/deep-dive",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-08-19",
+        "supports": [
+          "api_deprecated",
+          "shutdown_notice",
+          "replacement_guidance",
+          "current_state"
+        ],
+        "reliability": "high"
+      },
+      {
+        "id": "atha_evidence_000012",
+        "record_id": "atha_000005",
+        "event_id": "atha_event_000011",
+        "title": "Assistants API (v2) FAQ",
+        "url": "https://help.openai.com/en/articles/8550641-assistants-api",
+        "source_type": "official_support",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-08-19",
+        "supports": [
+          "api_deprecated",
+          "shutdown_notice",
+          "replacement_guidance",
+          "current_state"
+        ],
+        "reliability": "high"
+      },
+      {
+        "id": "atha_evidence_000013",
+        "record_id": "atha_000005",
+        "event_id": "atha_event_000012",
+        "title": "Assistants migration guide | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/assistants/migration",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-12-01",
+        "supports": [
+          "api_shutdown",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high",
+        "notes": "The updated migration guide confirms completed shutdown; the official changelog independently records the August 26 shutdown."
+      },
+      {
+        "id": "atha_evidence_000016",
+        "record_id": "atha_000005",
+        "event_id": "atha_event_000012",
+        "title": "OpenAI API changelog — August 26, 2026",
+        "url": "https://developers.openai.com/api/docs/changelog",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-12-01",
+        "supports": [
+          "api_shutdown",
+          "current_state"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-01",
+    "known_unknowns": []
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": true,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "api_deprecated",
+      "api_shutdown",
+      "shutdown_notice"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-assistants-api/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-assistants-api.json"
+  }
+}

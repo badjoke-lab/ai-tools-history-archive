@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-03T13:12:59.941Z",
+  "canonical_only": true,
+  "stats_type": "ai_lifecycle_registry_stats",
+  "totals": {
+    "records": 12,
+    "events": 16,
+    "evidence": 17
+  },
+  "distributions": {
+    "by_status": {
+      "rebranded": 1,
+      "shutdown": 1,
+      "feature_removed": 1,
+      "model_discontinued": 7,
+      "api_discontinued": 1,
+      "retired": 1
+    },
+    "by_entity_type": {
+      "product": 1,
+      "service": 1,
+      "feature": 2,
+      "model": 7,
+      "api": 1
+    },
+    "by_category": {
+      "chat_assistant": 5,
+      "education": 1,
+      "research": 1,
+      "agent_automation": 3,
+      "api_model_infra": 8,
+      "image_generation": 1,
+      "coding_developer": 1
+    },
+    "by_event_type": {
+      "rebrand": 1,
+      "shutdown": 2,
+      "feature_removed": 1,
+      "model_retired": 7,
+      "api_deprecated": 2,
+      "shutdown_notice": 1,
+      "api_shutdown": 1,
+      "model_deprecated": 1
+    },
+    "by_confidence": {
+      "high": 12
+    },
+    "by_operator": {
+      "Google": 4,
+      "OpenAI": 5,
+      "Microsoft": 1,
+      "Anthropic": 2
+    },
+    "by_launch_year": {
+      "2020": 1,
+      "2023": 6,
+      "2024": 2,
+      "2025": 2
+    },
+    "by_end_year": {
+      "2023": 1,
+      "2024": 4,
+      "2025": 2,
+      "2026": 5
+    },
+    "lifespan_calendar_year_span": {
+      "1 calendar year": 3,
+      "same calendar year": 3,
+      "4–5 calendar years": 1,
+      "2–3 calendar years": 4
+    },
+    "by_evidence_source_type": {
+      "official_blog": 1,
+      "official_announcement": 1,
+      "official_support": 2,
+      "official_docs": 13
+    },
+    "by_evidence_reliability": {
+      "high": 17
+    },
+    "by_review_year": {
+      "2026": 12
+    }
+  },
+  "coverage": {
+    "replacement_guidance_recorded": 8,
+    "data_export_deadline_recorded": 0,
+    "high_reliability_evidence": 12,
+    "archived_evidence_available": 0,
+    "launch_year_recorded": 11,
+    "end_year_recorded": 12,
+    "lifespan_comparable": 11,
+    "last_reviewed_recorded": 12
+  },
+  "interpretation": {
+    "lifespan_calendar_year_span": "computed only when both canonical launch and end/change years are recorded; not an exact duration when canonical dates are year-only",
+    "replacement_guidance_recorded": "provenance signal only; does not identify or endorse a replacement target",
+    "data_export_deadline_recorded": "canonical event signal only; does not mean export or migration completed",
+    "absent_signal": "not recorded does not prove that the underlying event, replacement, archive, or lifecycle boundary did not exist"
+  }
+}

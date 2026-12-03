@@ -1,0 +1,18 @@
+# AI Tools History Archive
+
+Evidence-backed lifecycle registry for AI tools, services, products, APIs, models, features, and hardware.
+
+Canonical only: true
+Records: 12
+Events: 16
+Evidence: 17
+Generated: 2026-12-03T13:12:59.941Z
+
+Machine-readable files:
+- https://ai-tools-history-archive.pages.dev/version.json
+- https://ai-tools-history-archive.pages.dev/data/manifest.json
+- https://ai-tools-history-archive.pages.dev/data/stats.json
+- https://ai-tools-history-archive.pages.dev/data/records/index.json
+- https://ai-tools-history-archive.pages.dev/data/records/{slug}.json
+
+Replacement/migration signals are only recorded when supported by canonical events/evidence. Generic related_records are not replacement/successor claims.

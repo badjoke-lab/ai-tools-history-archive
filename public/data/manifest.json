@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-03T13:12:59.941Z",
+  "canonical_only": true,
+  "project_id": "atha",
+  "registry_type": "ai_tool_lifecycle_history",
+  "record_counts": {
+    "records": 12,
+    "events": 16,
+    "evidence": 17
+  },
+  "source_of_truth": "data/records.ts",
+  "public_files": {
+    "version": "https://ai-tools-history-archive.pages.dev/version.json",
+    "stats": "https://ai-tools-history-archive.pages.dev/data/stats.json",
+    "record_index": "https://ai-tools-history-archive.pages.dev/data/records/index.json",
+    "record_template": "https://ai-tools-history-archive.pages.dev/data/records/{slug}.json"
+  },
+  "record_level": {
+    "enabled": true,
+    "record_count": 12,
+    "route_template": "/data/records/{slug}.json",
+    "human_route_template": "/records/{slug}/"
+  },
+  "stats": {
+    "enabled": true,
+    "route": "/data/stats.json",
+    "canonical_only": true
+  },
+  "lifecycle_projection": {
+    "replacement_guidance_recorded": "true only when canonical evidence supports includes replacement_guidance; does not identify a replacement target",
+    "data_export_deadline_recorded": "true only when a canonical data_export_deadline event exists; does not mean migration/export completed",
+    "related_records": "generic canonical related records; not successor/replacement semantics"
+  },
+  "data_safety": {
+    "canonical_only": true,
+    "unreviewed_candidates_included": false,
+    "ai_generated_facts_included": false
+  }
+}

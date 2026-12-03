@@ -1,0 +1,178 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "api",
+      "last_reviewed_at": "2026-12-01",
+      "operator": "OpenAI",
+      "status": "api_discontinued"
+    },
+    "status": "api_discontinued"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2025-03-11",
+        "description": "OpenAI documented a sunset path for the Assistants API after feature parity with the Responses API, with a target sunset in the first half of 2026.",
+        "evidence_ids": [
+          "atha_evidence_000005"
+        ],
+        "id": "atha_event_000005",
+        "record_id": "atha_000005",
+        "title": "Assistants API sunset path announced",
+        "type": "api_deprecated"
+      },
+      {
+        "confidence": "high",
+        "date": "2025-08-26",
+        "description": "OpenAI formally deprecated the Assistants API after Responses API feature parity and set August 26, 2026 as the shutdown date, with migration guidance to the Responses API.",
+        "evidence_ids": [
+          "atha_evidence_000011",
+          "atha_evidence_000012"
+        ],
+        "id": "atha_event_000011",
+        "record_id": "atha_000005",
+        "title": "Assistants API shutdown date set for August 26, 2026",
+        "type": "shutdown_notice"
+      },
+      {
+        "confidence": "high",
+        "date": "2026-08-26",
+        "description": "OpenAI officially sunset the Assistants API on August 26, 2026, making it no longer available and directing new integrations to the Responses API.",
+        "evidence_ids": [
+          "atha_evidence_000013",
+          "atha_evidence_000016"
+        ],
+        "id": "atha_event_000012",
+        "record_id": "atha_000005",
+        "title": "Assistants API officially shut down",
+        "type": "api_shutdown"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-06-05",
+        "event_id": "atha_event_000005",
+        "id": "atha_evidence_000005",
+        "publisher": "OpenAI",
+        "record_id": "atha_000005",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "api_deprecated",
+          "sunset_path",
+          "current_state"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      {
+        "accessed_at": "2026-08-19",
+        "event_id": "atha_event_000011",
+        "id": "atha_evidence_000011",
+        "publisher": "OpenAI",
+        "record_id": "atha_000005",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "api_deprecated",
+          "shutdown_notice",
+          "replacement_guidance",
+          "current_state"
+        ],
+        "title": "Assistants API deep dive",
+        "url": "https://platform.openai.com/docs/assistants/deep-dive"
+      },
+      {
+        "accessed_at": "2026-08-19",
+        "event_id": "atha_event_000011",
+        "id": "atha_evidence_000012",
+        "publisher": "OpenAI",
+        "record_id": "atha_000005",
+        "reliability": "high",
+        "source_type": "official_support",
+        "supports": [
+          "api_deprecated",
+          "shutdown_notice",
+          "replacement_guidance",
+          "current_state"
+        ],
+        "title": "Assistants API (v2) FAQ",
+        "url": "https://help.openai.com/en/articles/8550641-assistants-api"
+      },
+      {
+        "accessed_at": "2026-12-01",
+        "event_id": "atha_event_000012",
+        "id": "atha_evidence_000013",
+        "notes": "The updated migration guide confirms completed shutdown; the official changelog independently records the August 26 shutdown.",
+        "publisher": "OpenAI",
+        "record_id": "atha_000005",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "api_shutdown",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Assistants migration guide | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/assistants/migration"
+      },
+      {
+        "accessed_at": "2026-12-01",
+        "event_id": "atha_event_000012",
+        "id": "atha_evidence_000016",
+        "publisher": "OpenAI",
+        "record_id": "atha_000005",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "api_shutdown",
+          "current_state"
+        ],
+        "title": "OpenAI API changelog — August 26, 2026",
+        "url": "https://developers.openai.com/api/docs/changelog"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000005",
+  "identity": {
+    "aliases": [
+      "Assistants API"
+    ],
+    "name": "OpenAI Assistants API"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-assistants-api.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000005",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-assistants-api"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-assistants-api/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-assistants-api.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-assistants-api.json"
+  },
+  "verification": {
+    "build_commit": "07a48552f8542217a24f43762d694edf8274ef00",
+    "generated_at": "2026-12-03T13:12:59.941Z",
+    "last_reviewed_at": "2026-12-01"
+  }
+}

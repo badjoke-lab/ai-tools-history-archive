@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-03T13:12:59.941Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000003",
+    "slug": "copilot-gpt-builder",
+    "name": "Copilot GPT Builder",
+    "aliases": [
+      "Microsoft Copilot GPT Builder",
+      "GPT Builder in Copilot Pro"
+    ],
+    "entity_type": "feature",
+    "category": [
+      "chat_assistant",
+      "agent_automation"
+    ],
+    "operator": "Microsoft",
+    "country": "United States",
+    "status": "feature_removed",
+    "current_state": "The Copilot GPT Builder feature has been retired and associated GPTs/GPT data were deleted according to Microsoft support documentation.",
+    "launched_at": "2024",
+    "ended_at": "2024-07-14",
+    "last_known_url": "https://support.microsoft.com/en-us/microsoft-copilot/gpt-builder-has-been-retired",
+    "current_url_status": "live_verified",
+    "summary": "Copilot GPT Builder was a Copilot Pro feature for creating GPTs. Microsoft support documentation states that the feature has been retired.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000003",
+        "record_id": "atha_000003",
+        "date": "2024-07-14",
+        "type": "feature_removed",
+        "title": "Copilot GPT Builder retired",
+        "description": "Microsoft retired GPT Builder in Copilot Pro and removed associated GPTs and GPT data.",
+        "evidence_ids": [
+          "atha_evidence_000003"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000003",
+        "record_id": "atha_000003",
+        "event_id": "atha_event_000003",
+        "title": "GPT Builder has been retired",
+        "url": "https://support.microsoft.com/en-us/microsoft-copilot/gpt-builder-has-been-retired",
+        "source_type": "official_support",
+        "publisher": "Microsoft Support",
+        "accessed_at": "2026-06-05",
+        "supports": [
+          "feature_removed",
+          "current_state",
+          "data_deletion_note"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-06-05"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "feature_removed"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/copilot-gpt-builder/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/copilot-gpt-builder.json"
+  }
+}

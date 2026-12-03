@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-03T13:12:59.941Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000011",
+    "slug": "openai-agent-builder",
+    "name": "OpenAI Agent Builder",
+    "aliases": [
+      "Agent Builder"
+    ],
+    "entity_type": "feature",
+    "category": [
+      "agent_automation",
+      "coding_developer"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "retired",
+    "current_state": "OpenAI documents that Agent Builder shut down on November 30, 2026; migration options are Agents SDK and ChatGPT Workspace Agents. Some retrieved versions of the deprecations and guide pages still describe the scheduled shutdown.",
+    "ended_at": "2026-11-30",
+    "last_known_url": "https://developers.openai.com/api/docs/deprecations",
+    "current_url_status": "live_verified",
+    "summary": "OpenAI Agent Builder was a legacy agent-building feature retired on November 30, 2026 in favor of Agents SDK and ChatGPT Workspace Agents.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000013",
+        "record_id": "atha_000011",
+        "date": "2026-06-03",
+        "type": "api_deprecated",
+        "title": "OpenAI Agent Builder deprecation announced",
+        "description": "OpenAI listed Agent Builder in its official feature and endpoint deprecations table with a June 3, 2026 notice date and November 30, 2026 shutdown date.",
+        "evidence_ids": [
+          "atha_evidence_000014"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "atha_event_000014",
+        "record_id": "atha_000011",
+        "date": "2026-11-30",
+        "type": "shutdown",
+        "title": "OpenAI Agent Builder shutdown confirmed in official documentation",
+        "description": "The updated official safety guide records the November 30 shutdown; other retrieved documentation versions retain the earlier scheduled wording.",
+        "evidence_ids": [
+          "atha_evidence_000014",
+          "atha_evidence_000017"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000014",
+        "record_id": "atha_000011",
+        "event_id": "atha_event_000013",
+        "title": "Deprecations | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/deprecations",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-12-01",
+        "supports": [
+          "api_deprecated",
+          "shutdown_notice",
+          "replacement_guidance"
+        ],
+        "reliability": "high",
+        "notes": "Retrieved versions differ: one still lists Deprecated while another includes Agent Builder in Past deprecations."
+      },
+      {
+        "id": "atha_evidence_000017",
+        "record_id": "atha_000011",
+        "event_id": "atha_event_000014",
+        "title": "Safety for agent workflows",
+        "url": "https://developers.openai.com/api/docs/guides/agent-builder-safety?trk=article-ssr-frontend-pulse_little-text-block",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-12-01",
+        "supports": [
+          "shutdown",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high",
+        "notes": "The retrieved updated page explicitly confirms the completed November 30 shutdown. Live product access was not tested."
+      }
+    ],
+    "related_records": [
+      "openai-assistants-api"
+    ],
+    "last_reviewed_at": "2026-12-01",
+    "known_unknowns": [
+      "Exact initial launch date is not established by the cited deprecations table.",
+      "Documentation versions differ; direct product access was not tested."
+    ]
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": true,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "api_deprecated",
+      "shutdown"
+    ],
+    "related_records": [
+      "openai-assistants-api"
+    ]
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-agent-builder/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-agent-builder.json"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-06-08",
+      "operator": "Anthropic",
+      "status": "model_discontinued"
+    },
+    "status": "model_discontinued"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2025-07-21",
+        "description": "Anthropic’s deprecation history states that Claude 2, Claude 2.1, and Claude Sonnet 3 models were retired on July 21, 2025.",
+        "evidence_ids": [
+          "atha_evidence_000007"
+        ],
+        "id": "atha_event_000007",
+        "record_id": "atha_000007",
+        "title": "Claude 2 and Sonnet 3 models retired",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-06-08",
+        "event_id": "atha_event_000007",
+        "id": "atha_evidence_000007",
+        "publisher": "Anthropic",
+        "record_id": "atha_000007",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "replacement_guidance"
+        ],
+        "title": "Anthropic model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000007",
+  "identity": {
+    "aliases": [
+      "Claude 2",
+      "Claude 2.1",
+      "Claude Sonnet 3"
+    ],
+    "name": "Anthropic Claude 2 and Sonnet 3 models"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000007",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "anthropic-claude-2-and-sonnet-3-models"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-2-and-sonnet-3-models/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-2-and-sonnet-3-models.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json"
+  },
+  "verification": {
+    "build_commit": "07a48552f8542217a24f43762d694edf8274ef00",
+    "generated_at": "2026-12-03T13:12:59.941Z",
+    "last_reviewed_at": "2026-06-08"
+  }
+}

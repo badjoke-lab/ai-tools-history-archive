@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-03T13:12:59.941Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000004",
+    "slug": "openai-gpt-3-base-models",
+    "name": "OpenAI GPT-3 base models",
+    "aliases": [
+      "ada",
+      "babbage",
+      "curie",
+      "davinci",
+      "text-davinci-003"
+    ],
+    "entity_type": "model",
+    "category": [
+      "api_model_infra"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "model_discontinued",
+    "current_state": "Legacy GPT-3 base and related completion models were retired according to OpenAI’s API deprecations documentation.",
+    "launched_at": "2020",
+    "ended_at": "2024-01-04",
+    "last_known_url": "https://developers.openai.com/api/docs/deprecations",
+    "current_url_status": "live_verified",
+    "summary": "OpenAI’s deprecations documentation records the retirement of older GPT-3 base and related completion models, including text-davinci-003, as part of the API lifecycle.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000004",
+        "record_id": "atha_000004",
+        "date": "2024-01-04",
+        "type": "model_retired",
+        "title": "Legacy GPT-3 models retired",
+        "description": "OpenAI’s deprecation documentation lists older GPT-3 base and completion models as retired with replacement guidance.",
+        "evidence_ids": [
+          "atha_evidence_000004"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000004",
+        "record_id": "atha_000004",
+        "event_id": "atha_event_000004",
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-06-05",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "replacement_guidance"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-06-05"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": true,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_retired"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-base-models/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-base-models.json"
+  }
+}

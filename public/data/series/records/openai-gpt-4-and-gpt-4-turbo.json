@@ -1,0 +1,107 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-01",
+      "operator": "OpenAI",
+      "status": "model_discontinued"
+    },
+    "status": "model_discontinued"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-04-22",
+        "description": "OpenAI issued deprecation notices on April 22, 2026 for gpt-4, gpt-4-0613, gpt-4-1106-preview, and gpt-4-turbo API models.",
+        "evidence_ids": [
+          "atha_evidence_000015"
+        ],
+        "id": "atha_event_000015",
+        "record_id": "atha_000012",
+        "title": "GPT-4 and GPT-4 Turbo API deprecation noticed",
+        "type": "model_deprecated"
+      },
+      {
+        "confidence": "high",
+        "date": "2026-10-23",
+        "description": "OpenAI retired GPT-4 and GPT-4 Turbo API snapshots on October 23, 2026, listing gpt-5.6-sol as the replacement.",
+        "evidence_ids": [
+          "atha_evidence_000015"
+        ],
+        "id": "atha_event_000016",
+        "record_id": "atha_000012",
+        "title": "GPT-4 and GPT-4 Turbo API models shut down",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-01",
+        "event_id": "atha_event_000015",
+        "id": "atha_evidence_000015",
+        "notes": "The affected GPT-4 and GPT-4 Turbo API model IDs are listed under Past deprecations for October 23, 2026.",
+        "publisher": "OpenAI",
+        "record_id": "atha_000012",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_deprecated",
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Deprecations | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000012",
+  "identity": {
+    "aliases": [
+      "GPT-4",
+      "GPT-4 Turbo",
+      "gpt-4-0613",
+      "gpt-4-0613-completions",
+      "gpt-4-completions",
+      "gpt-4-1106-preview",
+      "gpt-4-turbo-2024-04-09",
+      "gpt-4-turbo-completions"
+    ],
+    "name": "OpenAI GPT-4 and GPT-4 Turbo"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-and-gpt-4-turbo.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000012",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-gpt-4-and-gpt-4-turbo"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-and-gpt-4-turbo/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4-and-gpt-4-turbo.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-and-gpt-4-turbo.json"
+  },
+  "verification": {
+    "build_commit": "07a48552f8542217a24f43762d694edf8274ef00",
+    "generated_at": "2026-12-03T13:12:59.941Z",
+    "last_reviewed_at": "2026-12-01"
+  }
+}

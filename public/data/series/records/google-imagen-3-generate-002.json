@@ -1,0 +1,87 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-06-08",
+      "operator": "Google",
+      "status": "model_discontinued"
+    },
+    "status": "model_discontinued"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2025-11-10",
+        "description": "Google’s Gemini API deprecations page lists November 10, 2025 as the shutdown date for imagen-3.0-generate-002.",
+        "evidence_ids": [
+          "atha_evidence_000010"
+        ],
+        "id": "atha_event_000010",
+        "record_id": "atha_000010",
+        "title": "imagen-3.0-generate-002 shutdown date reached",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-06-08",
+        "event_id": "atha_event_000010",
+        "id": "atha_evidence_000010",
+        "publisher": "Google AI for Developers",
+        "record_id": "atha_000010",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "replacement_guidance"
+        ],
+        "title": "Gemini deprecations",
+        "url": "https://ai.google.dev/gemini-api/docs/deprecations"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000010",
+  "identity": {
+    "aliases": [
+      "imagen-3.0-generate-002",
+      "Imagen 3"
+    ],
+    "name": "Google Imagen 3.0 generate 002"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/google-imagen-3-generate-002.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000010",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "google-imagen-3-generate-002"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/google-imagen-3-generate-002/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/google-imagen-3-generate-002.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/google-imagen-3-generate-002.json"
+  },
+  "verification": {
+    "build_commit": "07a48552f8542217a24f43762d694edf8274ef00",
+    "generated_at": "2026-12-03T13:12:59.941Z",
+    "last_reviewed_at": "2026-06-08"
+  }
+}

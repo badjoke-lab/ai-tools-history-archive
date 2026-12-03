@@ -1,0 +1,87 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "service",
+      "last_reviewed_at": "2026-06-05",
+      "operator": "OpenAI",
+      "status": "shutdown"
+    },
+    "status": "shutdown"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2023-07-20",
+        "description": "OpenAI updated the classifier announcement to state that the AI Text Classifier was no longer available due to its low rate of accuracy.",
+        "evidence_ids": [
+          "atha_evidence_000002"
+        ],
+        "id": "atha_event_000002",
+        "record_id": "atha_000002",
+        "title": "AI Text Classifier became unavailable",
+        "type": "shutdown"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-06-05",
+        "event_id": "atha_event_000002",
+        "id": "atha_evidence_000002",
+        "published_at": "2023-01-31",
+        "publisher": "OpenAI",
+        "record_id": "atha_000002",
+        "reliability": "high",
+        "source_type": "official_announcement",
+        "supports": [
+          "shutdown",
+          "current_state",
+          "reason_note"
+        ],
+        "title": "New AI classifier for indicating AI-written text",
+        "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000002",
+  "identity": {
+    "aliases": [
+      "AI Text Classifier"
+    ],
+    "name": "OpenAI AI Text Classifier"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-ai-text-classifier.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000002",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-ai-text-classifier"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-ai-text-classifier/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-ai-text-classifier.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-ai-text-classifier.json"
+  },
+  "verification": {
+    "build_commit": "07a48552f8542217a24f43762d694edf8274ef00",
+    "generated_at": "2026-12-03T13:12:59.941Z",
+    "last_reviewed_at": "2026-06-05"
+  }
+}

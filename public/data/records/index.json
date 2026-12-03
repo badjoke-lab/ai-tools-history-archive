@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-03T13:12:59.941Z",
+  "canonical_only": true,
+  "record_count": 12,
+  "records": [
+    {
+      "id": "atha_000006",
+      "slug": "anthropic-claude-1-and-instant-models",
+      "name": "Anthropic Claude 1 and Instant models",
+      "status": "model_discontinued",
+      "entity_type": "model",
+      "operator": "Anthropic",
+      "last_reviewed_at": "2026-06-08",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-1-and-instant-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-1-and-instant-models.json"
+    },
+    {
+      "id": "atha_000007",
+      "slug": "anthropic-claude-2-and-sonnet-3-models",
+      "name": "Anthropic Claude 2 and Sonnet 3 models",
+      "status": "model_discontinued",
+      "entity_type": "model",
+      "operator": "Anthropic",
+      "last_reviewed_at": "2026-06-08",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-2-and-sonnet-3-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json"
+    },
+    {
+      "id": "atha_000001",
+      "slug": "bard",
+      "name": "Bard",
+      "status": "rebranded",
+      "entity_type": "product",
+      "operator": "Google",
+      "last_reviewed_at": "2026-06-05",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/bard/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/bard.json"
+    },
+    {
+      "id": "atha_000003",
+      "slug": "copilot-gpt-builder",
+      "name": "Copilot GPT Builder",
+      "status": "feature_removed",
+      "entity_type": "feature",
+      "operator": "Microsoft",
+      "last_reviewed_at": "2026-06-05",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/copilot-gpt-builder/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/copilot-gpt-builder.json"
+    },
+    {
+      "id": "atha_000008",
+      "slug": "google-gemini-2-0-flash-models",
+      "name": "Google Gemini 2.0 Flash models",
+      "status": "model_discontinued",
+      "entity_type": "model",
+      "operator": "Google",
+      "last_reviewed_at": "2026-06-08",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-gemini-2-0-flash-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-gemini-2-0-flash-models.json"
+    },
+    {
+      "id": "atha_000010",
+      "slug": "google-imagen-3-generate-002",
+      "name": "Google Imagen 3.0 generate 002",
+      "status": "model_discontinued",
+      "entity_type": "model",
+      "operator": "Google",
+      "last_reviewed_at": "2026-06-08",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-imagen-3-generate-002/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-imagen-3-generate-002.json"
+    },
+    {
+      "id": "atha_000009",
+      "slug": "google-text-embedding-004",
+      "name": "Google text-embedding-004",
+      "status": "model_discontinued",
+      "entity_type": "model",
+      "operator": "Google",
+      "last_reviewed_at": "2026-06-08",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-text-embedding-004/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-text-embedding-004.json"
+    },
+    {
+      "id": "atha_000011",
+      "slug": "openai-agent-builder",
+      "name": "OpenAI Agent Builder",
+      "status": "retired",
+      "entity_type": "feature",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-01",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-agent-builder/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-agent-builder.json"
+    },
+    {
+      "id": "atha_000002",
+      "slug": "openai-ai-text-classifier",
+      "name": "OpenAI AI Text Classifier",
+      "status": "shutdown",
+      "entity_type": "service",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-06-05",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-ai-text-classifier/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-ai-text-classifier.json"
+    },
+    {
+      "id": "atha_000005",
+      "slug": "openai-assistants-api",
+      "name": "OpenAI Assistants API",
+      "status": "api_discontinued",
+      "entity_type": "api",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-01",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-assistants-api/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-assistants-api.json"
+    },
+    {
+      "id": "atha_000004",
+      "slug": "openai-gpt-3-base-models",
+      "name": "OpenAI GPT-3 base models",
+      "status": "model_discontinued",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-06-05",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-base-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-base-models.json"
+    },
+    {
+      "id": "atha_000012",
+      "slug": "openai-gpt-4-and-gpt-4-turbo",
+      "name": "OpenAI GPT-4 and GPT-4 Turbo",
+      "status": "model_discontinued",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-01",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-and-gpt-4-turbo/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-and-gpt-4-turbo.json"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "product",
+      "last_reviewed_at": "2026-06-05",
+      "operator": "Google",
+      "status": "rebranded"
+    },
+    "status": "rebranded"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2024-02-08",
+        "description": "Google announced that Bard would become Gemini and introduced Gemini as the main product family name.",
+        "evidence_ids": [
+          "atha_evidence_000001"
+        ],
+        "id": "atha_event_000001",
+        "record_id": "atha_000001",
+        "title": "Bard became Gemini",
+        "type": "rebrand"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-06-05",
+        "event_id": "atha_event_000001",
+        "id": "atha_evidence_000001",
+        "published_at": "2024-02-08",
+        "publisher": "Google",
+        "record_id": "atha_000001",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "supports": [
+          "rebrand",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Bard becomes Gemini: Try Ultra 1.0 and a new mobile app today",
+        "url": "https://blog.google/products/gemini/bard-gemini-advanced-app/"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000001",
+  "identity": {
+    "aliases": [
+      "Google Bard"
+    ],
+    "name": "Bard"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/bard.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000001",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "bard"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/bard/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/bard.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/bard.json"
+  },
+  "verification": {
+    "build_commit": "07a48552f8542217a24f43762d694edf8274ef00",
+    "generated_at": "2026-12-03T13:12:59.941Z",
+    "last_reviewed_at": "2026-06-05"
+  }
+}

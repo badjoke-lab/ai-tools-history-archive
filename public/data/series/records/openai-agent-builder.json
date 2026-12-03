@@ -1,0 +1,117 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "feature",
+      "last_reviewed_at": "2026-12-01",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-06-03",
+        "description": "OpenAI listed Agent Builder in its official feature and endpoint deprecations table with a June 3, 2026 notice date and November 30, 2026 shutdown date.",
+        "evidence_ids": [
+          "atha_evidence_000014"
+        ],
+        "id": "atha_event_000013",
+        "record_id": "atha_000011",
+        "title": "OpenAI Agent Builder deprecation announced",
+        "type": "api_deprecated"
+      },
+      {
+        "confidence": "high",
+        "date": "2026-11-30",
+        "description": "The updated official safety guide records the November 30 shutdown; other retrieved documentation versions retain the earlier scheduled wording.",
+        "evidence_ids": [
+          "atha_evidence_000014",
+          "atha_evidence_000017"
+        ],
+        "id": "atha_event_000014",
+        "record_id": "atha_000011",
+        "title": "OpenAI Agent Builder shutdown confirmed in official documentation",
+        "type": "shutdown"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-01",
+        "event_id": "atha_event_000013",
+        "id": "atha_evidence_000014",
+        "notes": "Retrieved versions differ: one still lists Deprecated while another includes Agent Builder in Past deprecations.",
+        "publisher": "OpenAI",
+        "record_id": "atha_000011",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "api_deprecated",
+          "shutdown_notice",
+          "replacement_guidance"
+        ],
+        "title": "Deprecations | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      {
+        "accessed_at": "2026-12-01",
+        "event_id": "atha_event_000014",
+        "id": "atha_evidence_000017",
+        "notes": "The retrieved updated page explicitly confirms the completed November 30 shutdown. Live product access was not tested.",
+        "publisher": "OpenAI",
+        "record_id": "atha_000011",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "shutdown",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Safety for agent workflows",
+        "url": "https://developers.openai.com/api/docs/guides/agent-builder-safety?trk=article-ssr-frontend-pulse_little-text-block"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000011",
+  "identity": {
+    "aliases": [
+      "Agent Builder"
+    ],
+    "name": "OpenAI Agent Builder"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-agent-builder.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000011",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-agent-builder"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-agent-builder/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-agent-builder.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-agent-builder.json"
+  },
+  "verification": {
+    "build_commit": "07a48552f8542217a24f43762d694edf8274ef00",
+    "generated_at": "2026-12-03T13:12:59.941Z",
+    "last_reviewed_at": "2026-12-01"
+  }
+}
