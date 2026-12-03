@@ -11,8 +11,9 @@ export function generateStaticParams() {
   return getAllRecords().map((record) => ({ slug: record.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const record = getRecordBySlug(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const record = getRecordBySlug(slug);
 
   if (!record) {
     return {
@@ -50,8 +51,9 @@ function displayValue(value: string) {
   return value.replaceAll('_', ' ');
 }
 
-export default function RecordDetailPage({ params }: { params: { slug: string } }) {
-  const record = getRecordBySlug(params.slug);
+export default async function RecordDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const record = getRecordBySlug(slug);
 
   if (!record) {
     return (
