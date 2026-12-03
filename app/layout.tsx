@@ -38,7 +38,8 @@ const navItems = [
   ['Stats', '/stats/'],
   ['Methodology', '/methodology/'],
   ['Submit', '/submit/'],
-  ['About', '/about/']
+  ['About', '/about/'],
+  ['Partners', '/partners/']
 ];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
