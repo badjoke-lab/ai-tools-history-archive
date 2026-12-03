@@ -10,6 +10,8 @@ const context=Object.fromEntries(paths.map(p=>[p,fs.readFileSync(p,'utf8')]));
 for(const p of ['data/schema.ts','data/enums.ts','scripts/validate-data.mjs','AGENTS.md']) if(files.includes(p)) context[p]=fs.readFileSync(p,'utf8');
 const urls=['https://developers.openai.com/api/docs/deprecations.md','https://developers.openai.com/api/docs/changelog.md','https://ai.google.dev/gemini-api/docs/deprecations.md','https://ai.google.dev/gemini-api/docs/changelog.md','https://platform.claude.com/docs/en/about-claude/model-deprecations.md'];
 urls.push('https://raw.githubusercontent.com/googleapis/python-genai/main/CHANGELOG.md','https://raw.githubusercontent.com/openai/openai-python/main/CHANGELOG.md','https://raw.githubusercontent.com/microsoftgraph/microsoft-graph-docs-contrib/main/concepts/changelog.md');
+const evidenceNorm=t=>String(t).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const evidenceMatches=(quote,names)=>{const hay=' '+evidenceNorm(quote)+' ';return names.filter(x=>typeof x==='string').some(x=>{const needle=evidenceNorm(x);return needle.length>=5&&hay.includes(' '+needle+' ');});};
 const sources=[];
 for(const url of urls){try{const r=await fetch(url,{signal:AbortSignal.timeout(20000)});if(r.ok){const t=await r.text();if(t.length>500){const window=24000;const slot=Math.floor(Date.now()/21600000)%8;const start=Math.min(slot*20000,Math.max(0,t.length-window));sources.push({url,text:t.slice(start,start+window)});console.log('Official source:',url,'bytes:',t.length,'window:',start,'-',Math.min(t.length,start+window));}}}catch{}}
 if(!sources.length)throw Error('No sources retrieved');
@@ -21,7 +23,7 @@ if(!api){
   prompt = [
     'Find ONE genuinely missing, officially documented AI product, service, model or API lifecycle event (deprecation, shutdown, model retirement, feature removal, rebrand or acquisition). Focus on events absent from the existing slug list. Do not invent evidence or infer completion merely because a planned deadline passed.',
     'Return strict JSON {"record": RecordObjectOrNull, "url": "one of the supplied source URLs", "excerpt_index": 0, "reason": "why this record is new, or why no verifiable record exists"}. Return record:null only if no supported lifecycle event can be identified.',
-    'RecordObject must match data/schema.ts and data/enums.ts exactly, including arrays of one event and one official evidence item. It must use a NEW kebab-case slug, cite an existing supplied official URL in evidence[0].url, and use ISO dates. Generate temporary IDs; the runner assigns final unique IDs.',
+    'RecordObject must match data/schema.ts and data/enums.ts exactly, including arrays of one event and one official evidence item. Evidence must use only schema fields; store the exact excerpt in notes, never quote_or_summary. The selected excerpt must explicitly name the full target model or product. It must use a NEW kebab-case slug, cite an existing supplied official URL in evidence[0].url, and use ISO dates. Generate temporary IDs; the runner assigns final unique IDs.',
     'FORBIDDEN SLUGS, already in the archive and NOT eligible for a new record: '+JSON.stringify([...context['data/records.ts'].matchAll(/slug:\s*'([^']+)'/g)].map(m=>m[1])),
     'Schema: '+context['data/schema.ts'],
     'Enums: '+context['data/enums.ts'],
@@ -61,7 +63,9 @@ if(!api) {
   record.id=rid; record.events[0].id=eid; record.events[0].record_id=rid; record.events[0].evidence_ids=[evid];
   record.evidence[0].id=evid; record.evidence[0].record_id=rid; record.evidence[0].event_id=eid;
   if(record.evidence[0].url!==url && record.evidence[0].url!==official.url)throw Error('Evidence URL does not match provided official source');
-  record.evidence[0].quote_or_summary=quote;
+  if(!evidenceMatches(quote,[record.name,record.slug]))throw Error('Evidence does not explicitly identify record');
+  delete record.evidence[0].quote_or_summary;
+  record.evidence[0].notes='Official source excerpt: '+quote;
   record.evidence[0].url=official.url;
   record.evidence[0].accessed_at=new Date().toISOString().slice(0,10);
   record.last_reviewed_at=new Date().toISOString().slice(0,10);
