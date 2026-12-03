@@ -2,6 +2,8 @@ import type { MetadataRoute } from 'next';
 import { records } from '@/data/records';
 import { categories } from '@/data/enums';
 
+export const dynamic = 'force-static';
+
 const siteUrl = 'https://ai-tools-history-archive.pages.dev';
 
 const staticRoutes = [
