@@ -8,8 +8,8 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
-  const { category } = await params;
-  const category = getCategoryBySlug(category);
+  const { category: categorySlug } = await params;
+  const category = getCategoryBySlug(categorySlug);
 
   if (!category) {
     return {
@@ -42,8 +42,8 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
 }
 
 export default async function CategoryDetailPage({ params }: { params: Promise<{ category: string }> }) {
-  const { category } = await params;
-  const category = getCategoryBySlug(category);
+  const { category: categorySlug } = await params;
+  const category = getCategoryBySlug(categorySlug);
 
   if (!category) {
     return (
