@@ -43,7 +43,10 @@ if(!api) {
   const record=plan.record;
   if(record===null || record===undefined){console.log('Verified proposed files: 0 Reason:',String(plan.reason||'no verified event').slice(0,1200));process.exit(0);}
   const url=plan.url, quote=plan.quote;
-  if(typeof url!=='string'||typeof quote!=='string'||quote.length<25||!sources.some(source=>source.url===url&&source.text.includes(quote))) throw Error('No exact official evidence quote');
+  const official=sources.find(source=>source.url===url||source.url.replace(/\.md$/,'')===url);
+  const normalize=text=>text.replace(/\s+/g,' ').trim();
+  console.log('Candidate evidence diagnosis:',JSON.stringify({slug:record?.slug,url,officialUrlMatched:Boolean(official),quoteLength:typeof quote==='string'?quote.length:0,quoteStart:String(quote||'').slice(0,110)}));
+  if(typeof url!=='string'||typeof quote!=='string'||quote.length<25||!official||!normalize(official.text).includes(normalize(quote))) throw Error('No exact official evidence quote (whitespace-normalized)');
   if(!record || typeof record!=='object'||Array.isArray(record)||!Array.isArray(record.events)||record.events.length!==1||!Array.isArray(record.evidence)||record.evidence.length!==1||!Array.isArray(record.category)||typeof record.slug!=='string'||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(record.slug))throw Error('Incomplete new record');
   const original=fs.readFileSync('data/records.ts','utf8');
   if([...original.matchAll(/slug:\s*'([^']+)'/g)].some(m=>m[1]===record.slug))throw Error('Duplicate record slug');
@@ -53,13 +56,13 @@ if(!api) {
   const evid='atha_evidence_'+String(next(/id:\s*'atha_evidence_(\d+)'/g)).padStart(6,'0');
   record.id=rid; record.events[0].id=eid; record.events[0].record_id=rid; record.events[0].evidence_ids=[evid];
   record.evidence[0].id=evid; record.evidence[0].record_id=rid; record.evidence[0].event_id=eid;
-  if(record.evidence[0].url!==url)throw Error('Evidence URL does not match provided official source');
+  if(record.evidence[0].url!==url && record.evidence[0].url!==official.url)throw Error('Evidence URL does not match provided official source');
   record.evidence[0].reliability='high';record.confidence='high';record.events[0].confidence='high';
   record.evidence[0].accessed_at=new Date().toISOString().slice(0,10);
   record.last_reviewed_at=new Date().toISOString().slice(0,10);
   record.related_records=[];
   const write=(value,depth=0)=>{
-    if(typeof value==='string') return "'"+value.replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/\r?\n/g,'\n')+"'";
+    if(typeof value==='string') return "'"+value.replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/\r?\n/g,'\\n')+"'";
     if(Array.isArray(value))return value.length?'[\n'+value.map(v=>'  '.repeat(depth+1)+write(v,depth+1)).join(',\n')+'\n'+'  '.repeat(depth)+']':'[]';
     if(value&&typeof value==='object')return '{\n'+Object.entries(value).map(([k,v])=>'  '.repeat(depth+1)+k+': '+write(v,depth+1)).join(',\n')+'\n'+'  '.repeat(depth)+'}';
     return JSON.stringify(value);
