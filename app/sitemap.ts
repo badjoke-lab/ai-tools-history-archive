@@ -18,7 +18,8 @@ const staticRoutes = [
   'methodology',
   'glossary',
   'submit',
-  'about'
+  'about',
+  'partners'
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
