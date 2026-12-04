@@ -57,9 +57,6 @@ jobs:
             public/ai.txt
             public/llms.txt
             public/version.json
-            ai.txt
-            llms.txt
-            version.json
           delete-branch: true
       - name: Squash-merge validated archive change
         if: steps.pr.outputs.pull-request-number != ''
