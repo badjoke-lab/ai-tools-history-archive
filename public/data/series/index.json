@@ -1,9 +1,9 @@
 {
-  "build_commit": "79b52a08004d29838f40b2de4b045a896967aa5f",
+  "build_commit": "dbb90c351f8e56dcab654e25218bfa69cb2625ba",
   "canonical_only": true,
-  "generated_at": "2026-12-04T15:13:42.987Z",
+  "generated_at": "2026-12-04T18:28:00.614Z",
   "object_type": "record_index",
-  "record_count": 14,
+  "record_count": 15,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -70,6 +70,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "copilot-gpt-builder",
       "status": "feature_removed"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000015",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-1-5-flash-8b/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/gemini-1-5-flash-8b.json",
+      "name": "Gemini 1.5 Flash 8B",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-1-5-flash-8b.json",
+      "native_record_id": "atha_000015",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "gemini-1-5-flash-8b",
+      "status": "shutdown"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000008",

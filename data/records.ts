@@ -779,5 +779,63 @@ export const records: Record[] = [
     ],
     related_records: [],
     last_reviewed_at: '2026-12-04'
+  },
+  {
+    id: 'atha_000015',
+    slug: 'gemini-1-5-flash-8b',
+    name: 'Gemini 1.5 Flash 8B',
+    aliases: [
+      'gemini-1.5-flash-8b'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'chat_assistant'
+    ],
+    operator: 'Google',
+    country: 'United States',
+    status: 'shutdown',
+    current_state: 'The Gemini 1.5 Flash 8B model is shut down.',
+    launched_at: '2024-10-03',
+    ended_at: '2025-09-29',
+    last_known_url: 'https://ai.google.dev/gemini-api/docs/changelog',
+    current_url_status: 'live_verified',
+    summary: 'Gemini 1.5 Flash 8B was a smaller model in the Gemini 1.5 family provided by Google, which was shut down on September 29, 2025.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000019',
+        record_id: 'atha_000015',
+        date: '2025-09-29',
+        type: 'shutdown',
+        title: 'Gemini 1.5 Flash 8B shut down',
+        description: 'Google officially shut down the Gemini 1.5 Flash 8B model alongside other Gemini 1.5 models.',
+        evidence_ids: [
+          'atha_evidence_000020'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000020',
+        record_id: 'atha_000015',
+        event_id: 'atha_event_000019',
+        title: 'Gemini API Changelog',
+        url: 'https://ai.google.dev/gemini-api/docs/changelog.md',
+        source_type: 'official_changelog',
+        publisher: 'Google',
+        published_at: '2025-09-29',
+        accessed_at: '2026-12-04',
+        supports: [
+          'shutdown',
+          'ended_at'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: *   The following Gemini 1.5 models are now shut down:\n    -   `gemini-1.5-pro`\n    -   `gemini-1.5-flash-8b`\n    -   `gemini-1.5-flash`'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-04'
   }
 ];
