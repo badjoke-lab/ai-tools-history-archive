@@ -41,7 +41,7 @@ jobs:
           npm run check
       - name: Open or update verified change PR
         id: pr
-        if: steps.canonical.outputs.changed == 'true'
+        if: steps.canonical.outputs.changed == 'true' && github.ref == 'refs/heads/main'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: auto/gemini-canonical
