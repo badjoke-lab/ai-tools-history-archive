@@ -1,9 +1,9 @@
 {
-  "build_commit": "b7cbebb5ecc30d2c75d30de59e11e29cf74a8313",
+  "build_commit": "79b52a08004d29838f40b2de4b045a896967aa5f",
   "canonical_only": true,
-  "generated_at": "2026-12-04T11:36:22.152Z",
+  "generated_at": "2026-12-04T15:13:42.987Z",
   "object_type": "record_index",
-  "record_count": 13,
+  "record_count": 14,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -26,6 +26,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "anthropic-claude-2-and-sonnet-3-models",
       "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000014",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4-1/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-opus-4-1.json",
+      "name": "Claude Opus 4.1",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-1.json",
+      "native_record_id": "atha_000014",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-opus-4-1",
+      "status": "retired"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000013",

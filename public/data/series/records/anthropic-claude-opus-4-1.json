@@ -1,0 +1,89 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-04",
+      "operator": "Anthropic",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-08-05",
+        "description": "Claude Opus 4.1 was retired on Anthropic-operated platforms following its deprecation notice.",
+        "evidence_ids": [
+          "atha_evidence_000019"
+        ],
+        "id": "atha_event_000018",
+        "record_id": "atha_000014",
+        "title": "Claude Opus 4.1 retired",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-04",
+        "event_id": "atha_event_000018",
+        "id": "atha_evidence_000019",
+        "notes": "Official source excerpt: 6 | January 22, 2027 |\n| claude-opus-4-1-20250805 | Retired | June 5, 2026 | August 5, 2026 |\n| claude-opus-4-20250514 | Retired | April 14, 2026 | June 15, 2026 |\n| claude-sonnet-5-5 | Active | N/A | Not sooner than September 28, 2027 |\n| claude-sonnet-5 | Active | N/A | Not sooner than June 30, 2027 |\n| claude-sonnet-4-6 | Active | N/A | Not sooner than February 17, 2027 |\n| claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026 |\n| claude-sonnet-4-20250514 | Retired | April 14, 2026 | June 15, 2026 |\n| claude-3-7-sonnet-20250219 | Retired | October 28, 2025 | February 19, 2026 |\n| claude-haiku-5-5 | Active | N/A | Not sooner than October 7, 2027 |\n| claude-haiku-4-5-20251001 | Active | N/A | Not sooner than October 15, 2026 |\n| claude-3-5-haiku-20241022 | Retired | December 19, 2025 | February 19, 2026 |\n| claude-3-haiku-20240307 | Retired | February 19, 2026 | April 20, 2026 |",
+        "published_at": "2026-06-05",
+        "publisher": "Anthropic",
+        "record_id": "atha_000014",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000014",
+  "identity": {
+    "aliases": [
+      "claude-opus-4-1-20250805",
+      "claude-opus-4-1"
+    ],
+    "name": "Claude Opus 4.1"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-1.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000014",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "anthropic-claude-opus-4-1"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4-1/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-opus-4-1.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-1.json"
+  },
+  "verification": {
+    "build_commit": "79b52a08004d29838f40b2de4b045a896967aa5f",
+    "generated_at": "2026-12-04T15:13:42.987Z",
+    "last_reviewed_at": "2026-12-04"
+  }
+}

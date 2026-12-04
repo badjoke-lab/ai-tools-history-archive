@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-04T11:36:22.152Z",
+  "generated_at": "2026-12-04T15:13:42.987Z",
   "canonical_only": true,
-  "record_count": 13,
+  "record_count": 14,
   "records": [
     {
       "id": "atha_000006",
@@ -25,6 +25,17 @@
       "last_reviewed_at": "2026-06-08",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-2-and-sonnet-3-models/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json"
+    },
+    {
+      "id": "atha_000014",
+      "slug": "anthropic-claude-opus-4-1",
+      "name": "Claude Opus 4.1",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "Anthropic",
+      "last_reviewed_at": "2026-12-04",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4-1/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-1.json"
     },
     {
       "id": "atha_000013",

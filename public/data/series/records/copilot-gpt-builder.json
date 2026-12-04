@@ -80,8 +80,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/copilot-gpt-builder.json"
   },
   "verification": {
-    "build_commit": "b7cbebb5ecc30d2c75d30de59e11e29cf74a8313",
-    "generated_at": "2026-12-04T11:36:22.152Z",
+    "build_commit": "79b52a08004d29838f40b2de4b045a896967aa5f",
+    "generated_at": "2026-12-04T15:13:42.987Z",
     "last_reviewed_at": "2026-06-05"
   }
 }
