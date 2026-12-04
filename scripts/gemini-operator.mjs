@@ -51,6 +51,7 @@ try {
   const target=api?plan.entity:plan.record;
   if(target===null){if(api&&(plan.event!==null||plan.evidence!==null))throw Error('Inconsistent null candidate');break;}
   if(!target||typeof target!=='object')throw Error('Missing candidate');
+  if(!api && [...context['data/records.ts'].matchAll(/slug:\s*'([^']+)'/g)].some(m=>m[1]===target.slug))throw Error('Duplicate existing slug: '+target.slug);
   const src=sources.find(s=>s.url===plan.url||s.url.replace(/\.md$/,'')===plan.url);
   const excerpt=Number.isInteger(plan.excerpt_index)?src?.excerpts[plan.excerpt_index]:undefined;
   if(typeof excerpt!=='string'||excerpt.length<25)throw Error('Invalid indexed official excerpt');
