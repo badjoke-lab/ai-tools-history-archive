@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-04T11:36:22.152Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000002",
+    "slug": "openai-ai-text-classifier",
+    "name": "OpenAI AI Text Classifier",
+    "aliases": [
+      "AI Text Classifier"
+    ],
+    "entity_type": "service",
+    "category": [
+      "education",
+      "research"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "shutdown",
+    "current_state": "The classifier is no longer available, according to OpenAI’s update note.",
+    "launched_at": "2023-01-31",
+    "ended_at": "2023-07-20",
+    "last_known_url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/",
+    "current_url_status": "live_verified",
+    "summary": "OpenAI released a classifier intended to indicate AI-written text, then later made it unavailable due to its low rate of accuracy.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000002",
+        "record_id": "atha_000002",
+        "date": "2023-07-20",
+        "type": "shutdown",
+        "title": "AI Text Classifier became unavailable",
+        "description": "OpenAI updated the classifier announcement to state that the AI Text Classifier was no longer available due to its low rate of accuracy.",
+        "evidence_ids": [
+          "atha_evidence_000002"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000002",
+        "record_id": "atha_000002",
+        "event_id": "atha_event_000002",
+        "title": "New AI classifier for indicating AI-written text",
+        "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/",
+        "source_type": "official_announcement",
+        "publisher": "OpenAI",
+        "published_at": "2023-01-31",
+        "accessed_at": "2026-06-05",
+        "supports": [
+          "shutdown",
+          "current_state",
+          "reason_note"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-06-05"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "shutdown"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-ai-text-classifier/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-ai-text-classifier.json"
+  }
+}

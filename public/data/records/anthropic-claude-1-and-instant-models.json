@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-04T11:36:22.152Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000006",
+    "slug": "anthropic-claude-1-and-instant-models",
+    "name": "Anthropic Claude 1 and Instant models",
+    "aliases": [
+      "Claude 1",
+      "Claude Instant",
+      "claude-instant-1.2"
+    ],
+    "entity_type": "model",
+    "category": [
+      "api_model_infra",
+      "chat_assistant"
+    ],
+    "operator": "Anthropic",
+    "country": "United States",
+    "status": "model_discontinued",
+    "current_state": "Claude 1 and Claude Instant models were retired on Anthropic-operated platforms according to Anthropic’s model deprecations documentation.",
+    "launched_at": "2023",
+    "ended_at": "2024-11-06",
+    "last_known_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "current_url_status": "live_verified",
+    "summary": "Anthropic lists Claude 1 and Claude Instant model variants as retired, with recommended replacement guidance in its model deprecations documentation.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000006",
+        "record_id": "atha_000006",
+        "date": "2024-11-06",
+        "type": "model_retired",
+        "title": "Claude 1 and Instant models retired",
+        "description": "Anthropic’s deprecation history states that Claude 1 and Instant models were retired on November 6, 2024.",
+        "evidence_ids": [
+          "atha_evidence_000006"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000006",
+        "record_id": "atha_000006",
+        "event_id": "atha_event_000006",
+        "title": "Anthropic model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "source_type": "official_docs",
+        "publisher": "Anthropic",
+        "accessed_at": "2026-06-08",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "replacement_guidance"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-06-08"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": true,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_retired"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-1-and-instant-models/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-1-and-instant-models.json"
+  }
+}

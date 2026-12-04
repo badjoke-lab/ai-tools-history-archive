@@ -1,0 +1,154 @@
+{
+  "build_commit": "b7cbebb5ecc30d2c75d30de59e11e29cf74a8313",
+  "canonical_only": true,
+  "generated_at": "2026-12-04T11:36:22.152Z",
+  "object_type": "record_index",
+  "record_count": 13,
+  "records": [
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-1-and-instant-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-1-and-instant-models.json",
+      "name": "Anthropic Claude 1 and Instant models",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-1-and-instant-models.json",
+      "native_record_id": "atha_000006",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-1-and-instant-models",
+      "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000007",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-2-and-sonnet-3-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-2-and-sonnet-3-models.json",
+      "name": "Anthropic Claude 2 and Sonnet 3 models",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json",
+      "native_record_id": "atha_000007",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-2-and-sonnet-3-models",
+      "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000013",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4-5/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-opus-4-5.json",
+      "name": "Claude Opus 4.5",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-5.json",
+      "native_record_id": "atha_000013",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-opus-4-5",
+      "status": "deprecated"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000001",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/bard/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/bard.json",
+      "name": "Bard",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/bard.json",
+      "native_record_id": "atha_000001",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "bard",
+      "status": "rebranded"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000003",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/copilot-gpt-builder/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/copilot-gpt-builder.json",
+      "name": "Copilot GPT Builder",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/copilot-gpt-builder.json",
+      "native_record_id": "atha_000003",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "copilot-gpt-builder",
+      "status": "feature_removed"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000008",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-gemini-2-0-flash-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/google-gemini-2-0-flash-models.json",
+      "name": "Google Gemini 2.0 Flash models",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-gemini-2-0-flash-models.json",
+      "native_record_id": "atha_000008",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "google-gemini-2-0-flash-models",
+      "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000010",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-imagen-3-generate-002/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/google-imagen-3-generate-002.json",
+      "name": "Google Imagen 3.0 generate 002",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-imagen-3-generate-002.json",
+      "native_record_id": "atha_000010",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "google-imagen-3-generate-002",
+      "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000009",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-text-embedding-004/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/google-text-embedding-004.json",
+      "name": "Google text-embedding-004",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-text-embedding-004.json",
+      "native_record_id": "atha_000009",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "google-text-embedding-004",
+      "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000011",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-agent-builder/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-agent-builder.json",
+      "name": "OpenAI Agent Builder",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-agent-builder.json",
+      "native_record_id": "atha_000011",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-agent-builder",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000002",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-ai-text-classifier/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-ai-text-classifier.json",
+      "name": "OpenAI AI Text Classifier",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-ai-text-classifier.json",
+      "native_record_id": "atha_000002",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-ai-text-classifier",
+      "status": "shutdown"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000005",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-assistants-api/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-assistants-api.json",
+      "name": "OpenAI Assistants API",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-assistants-api.json",
+      "native_record_id": "atha_000005",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-assistants-api",
+      "status": "api_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000004",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-base-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-3-base-models.json",
+      "name": "OpenAI GPT-3 base models",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-base-models.json",
+      "native_record_id": "atha_000004",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-3-base-models",
+      "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000012",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-and-gpt-4-turbo/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4-and-gpt-4-turbo.json",
+      "name": "OpenAI GPT-4 and GPT-4 Turbo",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-and-gpt-4-turbo.json",
+      "native_record_id": "atha_000012",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-4-and-gpt-4-turbo",
+      "status": "model_discontinued"
+    }
+  ],
+  "registry_id": "ai-tools-history-archive",
+  "series_schema_version": "1.0.0"
+}

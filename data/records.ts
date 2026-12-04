@@ -660,5 +660,64 @@ export const records: Record[] = [
     related_records: ['openai-gpt-3-base-models', 'openai-assistants-api'],
     last_reviewed_at: '2026-12-01',
     known_unknowns: []
+  },
+  {
+    id: 'atha_000013',
+    slug: 'anthropic-claude-opus-4-5',
+    name: 'Claude Opus 4.5',
+    aliases: [
+      'claude-opus-4-5-20251101',
+      'claude-opus-4-5'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'chat_assistant'
+    ],
+    operator: 'Anthropic',
+    country: 'United States',
+    status: 'deprecated',
+    current_state: 'Claude Opus 4.5 has been deprecated by Anthropic with an announced retirement date of January 22, 2027.',
+    launched_at: '2025-11-01',
+    last_known_url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations',
+    current_url_status: 'live_verified',
+    summary: 'Claude Opus 4.5 is a frontier language model by Anthropic that was officially deprecated on November 23, 2026, ahead of its scheduled retirement.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000017',
+        record_id: 'atha_000013',
+        date: '2026-11-23',
+        type: 'model_deprecated',
+        title: 'Claude Opus 4.5 model deprecated',
+        description: 'On November 23, 2026, Anthropic notified developers using Claude Opus 4.5 of its upcoming retirement on the Claude API, recommending migration to Claude Opus 5.5.',
+        evidence_ids: [
+          'atha_evidence_000018'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000018',
+        record_id: 'atha_000013',
+        event_id: 'atha_event_000017',
+        title: 'Model deprecations',
+        url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'Anthropic',
+        published_at: '2026-11-23',
+        accessed_at: '2026-12-04',
+        supports: [
+          'model_deprecated',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: On November 23, 2026, Anthropic notified developers using Claude Opus 4.5 of its upcoming retirement on the Claude API.'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-04'
   }
 ];
