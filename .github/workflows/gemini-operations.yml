@@ -41,7 +41,7 @@ jobs:
           npm run check
       - name: Open or update verified change PR
         id: pr
-        if: steps.canonical.outputs.changed == 'true'
+        if: steps.canonical.outputs.changed == 'true' && github.ref == 'refs/heads/main'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: auto/gemini-canonical
@@ -57,9 +57,6 @@ jobs:
             public/ai.txt
             public/llms.txt
             public/version.json
-            ai.txt
-            llms.txt
-            version.json
           delete-branch: true
       - name: Squash-merge validated archive change
         if: steps.pr.outputs.pull-request-number != ''

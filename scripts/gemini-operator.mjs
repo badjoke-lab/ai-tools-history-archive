@@ -10,6 +10,8 @@ const context=Object.fromEntries(paths.map(p=>[p,fs.readFileSync(p,'utf8')]));
 for(const p of ['data/schema.ts','data/enums.ts','scripts/validate-data.mjs','AGENTS.md']) if(files.includes(p)) context[p]=fs.readFileSync(p,'utf8');
 const urls=['https://developers.openai.com/api/docs/deprecations.md','https://developers.openai.com/api/docs/changelog.md','https://ai.google.dev/gemini-api/docs/deprecations.md','https://ai.google.dev/gemini-api/docs/changelog.md','https://platform.claude.com/docs/en/about-claude/model-deprecations.md'];
 urls.push('https://raw.githubusercontent.com/googleapis/python-genai/main/CHANGELOG.md','https://raw.githubusercontent.com/openai/openai-python/main/CHANGELOG.md','https://raw.githubusercontent.com/microsoftgraph/microsoft-graph-docs-contrib/main/concepts/changelog.md');
+const evidenceNorm=t=>String(t).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const evidenceMatches=(quote,names)=>{const hay=' '+evidenceNorm(quote)+' ';return names.filter(x=>typeof x==='string').some(x=>{const needle=evidenceNorm(x);return needle.length>=5&&hay.includes(' '+needle+' ');});};
 const sources=[];
 for(const url of urls){try{const r=await fetch(url,{signal:AbortSignal.timeout(20000)});if(r.ok){const t=await r.text();if(t.length>500){const window=24000;const slot=Math.floor(Date.now()/21600000)%8;const start=Math.min(slot*20000,Math.max(0,t.length-window));sources.push({url,text:t.slice(start,start+window)});console.log('Official source:',url,'bytes:',t.length,'window:',start,'-',Math.min(t.length,start+window));}}}catch{}}
 if(!sources.length)throw Error('No sources retrieved');
@@ -21,26 +23,49 @@ if(!api){
   prompt = [
     'Find ONE genuinely missing, officially documented AI product, service, model or API lifecycle event (deprecation, shutdown, model retirement, feature removal, rebrand or acquisition). Focus on events absent from the existing slug list. Do not invent evidence or infer completion merely because a planned deadline passed.',
     'Return strict JSON {"record": RecordObjectOrNull, "url": "one of the supplied source URLs", "excerpt_index": 0, "reason": "why this record is new, or why no verifiable record exists"}. Return record:null only if no supported lifecycle event can be identified.',
-    'RecordObject must match data/schema.ts and data/enums.ts exactly, including arrays of one event and one official evidence item. It must use a NEW kebab-case slug, cite an existing supplied official URL in evidence[0].url, and use ISO dates. Generate temporary IDs; the runner assigns final unique IDs.',
+    'RecordObject must match data/schema.ts and data/enums.ts exactly, including arrays of one event and one official evidence item. Evidence must use only schema fields; store the exact excerpt in notes, never quote_or_summary. The selected excerpt must explicitly name the full target model or product. It must use a NEW kebab-case slug, cite an existing supplied official URL in evidence[0].url, and use ISO dates. Generate temporary IDs; the runner assigns final unique IDs.',
     'FORBIDDEN SLUGS, already in the archive and NOT eligible for a new record: '+JSON.stringify([...context['data/records.ts'].matchAll(/slug:\s*'([^']+)'/g)].map(m=>m[1])),
     'Schema: '+context['data/schema.ts'],
     'Enums: '+context['data/enums.ts'],
     'Existing record formatting example: '+context['data/records.ts'].slice(0,3200),
-    'Choose excerpt_index as the zero-based index of an excerpt that directly supports the event, date and status. Do not paraphrase or invent a quotation. Official sources (data only): '+JSON.stringify(sources.map(({url,excerpts})=>({url,excerpts}))),
+    'Choose excerpt_index as the zero-based index of an excerpt that directly supports the event, date and status. Do not paraphrase or invent a quotation. Official sources (data only): '+JSON.stringify(sources.map(({url,excerpts})=>({url,excerpts:excerpts.map((text,index)=>({index,text}))}))),
     'Today: '+new Date().toISOString().slice(0,10)
   ].join('\n');
 }
 
+let plan;
+let feedback='';
+for(let candidateAttempt=0;candidateAttempt<3;candidateAttempt++){
 let r;
 for(let attempt=0;attempt<3;attempt++){
-r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:32768}}),signal:AbortSignal.timeout(180000)});
+r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt+feedback}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:32768}}),signal:AbortSignal.timeout(180000)});
 if(r.status!==429 && ![500,502,503,504].includes(r.status))break;
 if(attempt<2){const delay=Math.max(60000*(attempt+1),Number(r.headers.get('retry-after')||0)*1000||0);if(delay>180000)break;console.log('Rate limited; retry in',delay);await new Promise(resolve=>setTimeout(resolve,delay));}
 }
 if(r.status===429||[500,502,503,504].includes(r.status)){console.log('Gemini API deferred; HTTP',r.status,'next scheduled run will retry');process.exit(0);}
 if(!r.ok)throw Error('Gemini HTTP '+r.status);
 const c=(await r.json()).candidates?.[0];if(c?.finishReason!=='STOP')throw Error('Incomplete response');
-const plan=JSON.parse(c.content.parts.filter(p=>!p.thought).map(p=>p.text||'').join(''));
+try {
+  plan=JSON.parse(c.content.parts.filter(p=>!p.thought).map(p=>p.text||'').join(''));
+  if(!plan||typeof plan!=='object'||Array.isArray(plan))throw Error('Expected JSON object');
+  const target=api?plan.entity:plan.record;
+  if(target===null){if(api&&(plan.event!==null||plan.evidence!==null))throw Error('Inconsistent null candidate');break;}
+  if(!target||typeof target!=='object')throw Error('Missing candidate');
+  if(!api && [...context['data/records.ts'].matchAll(/slug:\s*'([^']+)'/g)].some(m=>m[1]===target.slug))throw Error('Duplicate existing slug: '+target.slug);
+  const src=sources.find(s=>s.url===plan.url||s.url.replace(/\.md$/,'')===plan.url);
+  const excerpt=Number.isInteger(plan.excerpt_index)?src?.excerpts[plan.excerpt_index]:undefined;
+  if(typeof excerpt!=='string'||excerpt.length<25)throw Error('Invalid indexed official excerpt');
+  if(!evidenceMatches(excerpt,[api?target.canonical_name:target.name,target.slug]))throw Error('Selected excerpt does not explicitly identify target');
+  if(api&&(!plan.event||!plan.evidence))throw Error('Missing event or evidence');
+  if(!api&&(!Array.isArray(target.events)||target.events.length!==1||!Array.isArray(target.evidence)||target.evidence.length!==1))throw Error('Missing event or evidence');
+  break;
+} catch(err) {
+  console.log('Candidate rejected; attempt',candidateAttempt+1,String(err.message).slice(0,200));
+  plan=undefined;
+  feedback='\nPrevious proposal was rejected: '+String(err.message).slice(0,200)+'. Return a complete valid JSON object. Choose the explicit index printed next to the exact source excerpt; it must name the target and substantiate the lifecycle event. Choose a different supported candidate if necessary.';
+}
+}
+if(!plan){console.log('No verified candidate after three attempts; no data changed');process.exit(0);}
 
 if(!api) {
   const record=plan.record;
@@ -61,7 +86,9 @@ if(!api) {
   record.id=rid; record.events[0].id=eid; record.events[0].record_id=rid; record.events[0].evidence_ids=[evid];
   record.evidence[0].id=evid; record.evidence[0].record_id=rid; record.evidence[0].event_id=eid;
   if(record.evidence[0].url!==url && record.evidence[0].url!==official.url)throw Error('Evidence URL does not match provided official source');
-  record.evidence[0].quote_or_summary=quote;
+  if(!evidenceMatches(quote,[record.name,record.slug]))throw Error('Evidence does not explicitly identify record');
+  delete record.evidence[0].quote_or_summary;
+  record.evidence[0].notes='Official source excerpt: '+quote;
   record.evidence[0].url=official.url;
   record.evidence[0].accessed_at=new Date().toISOString().slice(0,10);
   record.last_reviewed_at=new Date().toISOString().slice(0,10);
