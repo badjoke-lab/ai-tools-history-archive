@@ -1,0 +1,89 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-04",
+      "operator": "Anthropic",
+      "status": "deprecated"
+    },
+    "status": "deprecated"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-11-23",
+        "description": "On November 23, 2026, Anthropic notified developers using Claude Opus 4.5 of its upcoming retirement on the Claude API, recommending migration to Claude Opus 5.5.",
+        "evidence_ids": [
+          "atha_evidence_000018"
+        ],
+        "id": "atha_event_000017",
+        "record_id": "atha_000013",
+        "title": "Claude Opus 4.5 model deprecated",
+        "type": "model_deprecated"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-04",
+        "event_id": "atha_event_000017",
+        "id": "atha_evidence_000018",
+        "notes": "Official source excerpt: On November 23, 2026, Anthropic notified developers using Claude Opus 4.5 of its upcoming retirement on the Claude API.",
+        "published_at": "2026-11-23",
+        "publisher": "Anthropic",
+        "record_id": "atha_000013",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_deprecated",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000013",
+  "identity": {
+    "aliases": [
+      "claude-opus-4-5-20251101",
+      "claude-opus-4-5"
+    ],
+    "name": "Claude Opus 4.5"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-5.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000013",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "anthropic-claude-opus-4-5"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4-5/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-opus-4-5.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-5.json"
+  },
+  "verification": {
+    "build_commit": "b7cbebb5ecc30d2c75d30de59e11e29cf74a8313",
+    "generated_at": "2026-12-04T11:36:22.152Z",
+    "last_reviewed_at": "2026-12-04"
+  }
+}

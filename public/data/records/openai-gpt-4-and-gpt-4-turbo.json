@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-04T11:36:22.152Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000012",
+    "slug": "openai-gpt-4-and-gpt-4-turbo",
+    "name": "OpenAI GPT-4 and GPT-4 Turbo",
+    "aliases": [
+      "GPT-4",
+      "GPT-4 Turbo",
+      "gpt-4-0613",
+      "gpt-4-0613-completions",
+      "gpt-4-completions",
+      "gpt-4-1106-preview",
+      "gpt-4-turbo-2024-04-09",
+      "gpt-4-turbo-completions"
+    ],
+    "entity_type": "model",
+    "category": [
+      "api_model_infra",
+      "chat_assistant"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "model_discontinued",
+    "current_state": "OpenAI shut down legacy GPT-4 and GPT-4 Turbo API model snapshots on October 23, 2026, listing gpt-5.6-sol as the replacement.",
+    "launched_at": "2023",
+    "ended_at": "2026-10-23",
+    "last_known_url": "https://developers.openai.com/api/docs/deprecations",
+    "current_url_status": "live_verified",
+    "summary": "OpenAI retired the legacy GPT-4 and GPT-4 Turbo API models on October 23, 2026 after giving notice on April 22, 2026.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000015",
+        "record_id": "atha_000012",
+        "date": "2026-04-22",
+        "type": "model_deprecated",
+        "title": "GPT-4 and GPT-4 Turbo API deprecation noticed",
+        "description": "OpenAI issued deprecation notices on April 22, 2026 for gpt-4, gpt-4-0613, gpt-4-1106-preview, and gpt-4-turbo API models.",
+        "evidence_ids": [
+          "atha_evidence_000015"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "atha_event_000016",
+        "record_id": "atha_000012",
+        "date": "2026-10-23",
+        "type": "model_retired",
+        "title": "GPT-4 and GPT-4 Turbo API models shut down",
+        "description": "OpenAI retired GPT-4 and GPT-4 Turbo API snapshots on October 23, 2026, listing gpt-5.6-sol as the replacement.",
+        "evidence_ids": [
+          "atha_evidence_000015"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000015",
+        "record_id": "atha_000012",
+        "event_id": "atha_event_000015",
+        "title": "Deprecations | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/deprecations",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-12-01",
+        "supports": [
+          "model_deprecated",
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high",
+        "notes": "The affected GPT-4 and GPT-4 Turbo API model IDs are listed under Past deprecations for October 23, 2026."
+      }
+    ],
+    "related_records": [
+      "openai-gpt-3-base-models",
+      "openai-assistants-api"
+    ],
+    "last_reviewed_at": "2026-12-01",
+    "known_unknowns": []
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_deprecated",
+      "model_retired"
+    ],
+    "related_records": [
+      "openai-gpt-3-base-models",
+      "openai-assistants-api"
+    ]
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-and-gpt-4-turbo/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-and-gpt-4-turbo.json"
+  }
+}

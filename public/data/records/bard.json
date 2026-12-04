@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-04T11:36:22.152Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000001",
+    "slug": "bard",
+    "name": "Bard",
+    "aliases": [
+      "Google Bard"
+    ],
+    "entity_type": "product",
+    "category": [
+      "chat_assistant"
+    ],
+    "operator": "Google",
+    "country": "United States",
+    "status": "rebranded",
+    "current_state": "The Bard brand was rebranded into Gemini as part of Google’s broader Gemini product family.",
+    "launched_at": "2023",
+    "ended_at": "2024-02-08",
+    "last_known_url": "https://bard.google.com/",
+    "current_url_status": "redirected",
+    "summary": "Bard was Google’s AI chatbot product name before Google announced that Bard would become Gemini in February 2024.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000001",
+        "record_id": "atha_000001",
+        "date": "2024-02-08",
+        "type": "rebrand",
+        "title": "Bard became Gemini",
+        "description": "Google announced that Bard would become Gemini and introduced Gemini as the main product family name.",
+        "evidence_ids": [
+          "atha_evidence_000001"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000001",
+        "record_id": "atha_000001",
+        "event_id": "atha_event_000001",
+        "title": "Bard becomes Gemini: Try Ultra 1.0 and a new mobile app today",
+        "url": "https://blog.google/products/gemini/bard-gemini-advanced-app/",
+        "source_type": "official_blog",
+        "publisher": "Google",
+        "published_at": "2024-02-08",
+        "accessed_at": "2026-06-05",
+        "supports": [
+          "rebrand",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-06-05"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "rebrand"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/bard/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/bard.json"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "canonical_only": true,
+  "capabilities": {
+    "compare": true,
+    "events": "inline",
+    "evidence": "inline",
+    "record_json": true,
+    "relationships": "none",
+    "search": true,
+    "stats": true
+  },
+  "data_safety": {
+    "ai_generated_canonical_facts": false,
+    "canonical_only": true,
+    "includes_internal_monitoring": false,
+    "includes_private_notes": false,
+    "includes_unreviewed_candidates": false
+  },
+  "native_contract": {
+    "manifest_url": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "schema_version": "1.0.0",
+    "version_url": "https://ai-tools-history-archive.pages.dev/version.json"
+  },
+  "object_type": "registry_descriptor",
+  "record_counts": {
+    "events": 17,
+    "evidence": 18,
+    "native": {
+      "events": 17,
+      "evidence": 18,
+      "records": 13
+    },
+    "primary_records": 13
+  },
+  "record_types": [
+    {
+      "machine_template": "/data/series/records/{slug}.json",
+      "native_record_type": "ai_lifecycle_record",
+      "series_record_type": "ai_lifecycle"
+    }
+  ],
+  "registry": {
+    "id": "ai-tools-history-archive",
+    "name": "AI Tools History Archive",
+    "native_project_id": "atha",
+    "origin": "https://ai-tools-history-archive.pages.dev",
+    "repository": "https://github.com/badjoke-lab/ai-tools-history-archive",
+    "type": "ai_tool_lifecycle_history"
+  },
+  "routes": {
+    "compare": "/compare/",
+    "descriptor": "/data/series/registry.json",
+    "index": "/data/series/index.json",
+    "record_templates": [
+      "/data/series/records/{slug}.json"
+    ],
+    "search": "/records/",
+    "stats": "/stats/"
+  },
+  "series_schema_version": "1.0.0",
+  "verification": {
+    "build_commit": "b7cbebb5ecc30d2c75d30de59e11e29cf74a8313",
+    "generated_at": "2026-12-04T11:36:22.152Z"
+  }
+}

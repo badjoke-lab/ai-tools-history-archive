@@ -1,0 +1,90 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-06-05",
+      "operator": "OpenAI",
+      "status": "model_discontinued"
+    },
+    "status": "model_discontinued"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2024-01-04",
+        "description": "OpenAI’s deprecation documentation lists older GPT-3 base and completion models as retired with replacement guidance.",
+        "evidence_ids": [
+          "atha_evidence_000004"
+        ],
+        "id": "atha_event_000004",
+        "record_id": "atha_000004",
+        "title": "Legacy GPT-3 models retired",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-06-05",
+        "event_id": "atha_event_000004",
+        "id": "atha_evidence_000004",
+        "publisher": "OpenAI",
+        "record_id": "atha_000004",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "replacement_guidance"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000004",
+  "identity": {
+    "aliases": [
+      "ada",
+      "babbage",
+      "curie",
+      "davinci",
+      "text-davinci-003"
+    ],
+    "name": "OpenAI GPT-3 base models"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-base-models.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000004",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-gpt-3-base-models"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-base-models/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-3-base-models.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-base-models.json"
+  },
+  "verification": {
+    "build_commit": "b7cbebb5ecc30d2c75d30de59e11e29cf74a8313",
+    "generated_at": "2026-12-04T11:36:22.152Z",
+    "last_reviewed_at": "2026-06-05"
+  }
+}

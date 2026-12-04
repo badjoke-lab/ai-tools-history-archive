@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-04T11:36:22.152Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000007",
+    "slug": "anthropic-claude-2-and-sonnet-3-models",
+    "name": "Anthropic Claude 2 and Sonnet 3 models",
+    "aliases": [
+      "Claude 2",
+      "Claude 2.1",
+      "Claude Sonnet 3"
+    ],
+    "entity_type": "model",
+    "category": [
+      "api_model_infra",
+      "chat_assistant"
+    ],
+    "operator": "Anthropic",
+    "country": "United States",
+    "status": "model_discontinued",
+    "current_state": "Claude 2, Claude 2.1, and Claude Sonnet 3 models were retired on Anthropic-operated platforms according to Anthropic’s model deprecations documentation.",
+    "launched_at": "2023",
+    "ended_at": "2025-07-21",
+    "last_known_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "current_url_status": "live_verified",
+    "summary": "Anthropic’s model lifecycle documentation records the retirement of Claude 2, Claude 2.1, and Claude Sonnet 3 models with replacement guidance.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000007",
+        "record_id": "atha_000007",
+        "date": "2025-07-21",
+        "type": "model_retired",
+        "title": "Claude 2 and Sonnet 3 models retired",
+        "description": "Anthropic’s deprecation history states that Claude 2, Claude 2.1, and Claude Sonnet 3 models were retired on July 21, 2025.",
+        "evidence_ids": [
+          "atha_evidence_000007"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000007",
+        "record_id": "atha_000007",
+        "event_id": "atha_event_000007",
+        "title": "Anthropic model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "source_type": "official_docs",
+        "publisher": "Anthropic",
+        "accessed_at": "2026-06-08",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "replacement_guidance"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [
+      "anthropic-claude-1-and-instant-models"
+    ],
+    "last_reviewed_at": "2026-06-08"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": true,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_retired"
+    ],
+    "related_records": [
+      "anthropic-claude-1-and-instant-models"
+    ]
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-2-and-sonnet-3-models/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json"
+  }
+}
