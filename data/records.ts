@@ -895,5 +895,66 @@ export const records: Record[] = [
     ],
     related_records: [],
     last_reviewed_at: '2026-12-05'
+  },
+  {
+    id: 'atha_000017',
+    slug: 'anthropic-claude-sonnet-4-5',
+    name: 'Claude Sonnet 4.5',
+    aliases: [
+      'claude-sonnet-4-5-20250929',
+      'claude-sonnet-4-5'
+    ],
+    entity_type: 'model',
+    category: [
+      'chat_assistant',
+      'coding_developer',
+      'writing_productivity'
+    ],
+    operator: 'Anthropic',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'The Claude Sonnet 4.5 model has been retired on Anthropic-operated platforms and is listed as deprecated on Amazon Bedrock.',
+    launched_at: '2025-09-29',
+    ended_at: '2026-11-30',
+    last_known_url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations',
+    current_url_status: 'live_verified',
+    summary: 'Claude Sonnet 4.5 was an AI model provided by Anthropic that was notified for retirement in September 2026 and retired on Anthropic-operated platforms on November 30, 2026.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000021',
+        record_id: 'atha_000017',
+        date: '2026-09-30',
+        type: 'model_deprecated',
+        title: 'Claude Sonnet 4.5 retirement notification',
+        description: 'On September 30, 2026, Anthropic notified developers using Claude Sonnet 4.5 of its upcoming retirement on the Claude API, scheduled for November 30, 2026.',
+        evidence_ids: [
+          'atha_evidence_000022'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000022',
+        record_id: 'atha_000017',
+        event_id: 'atha_event_000021',
+        title: 'Model deprecations',
+        url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'Anthropic',
+        published_at: '2026-09-30',
+        accessed_at: '2026-12-05',
+        supports: [
+          'model_deprecated',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: On September 30, 2026, Anthropic notified developers using Claude Sonnet 4.5 of its upcoming retirement on the Claude API.'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-05'
   }
 ];
