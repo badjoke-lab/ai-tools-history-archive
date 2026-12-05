@@ -1,0 +1,89 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-05",
+      "operator": "Anthropic",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-09-30",
+        "description": "On September 30, 2026, Anthropic notified developers using Claude Sonnet 4.5 of its upcoming retirement on the Claude API, scheduled for November 30, 2026.",
+        "evidence_ids": [
+          "atha_evidence_000022"
+        ],
+        "id": "atha_event_000021",
+        "record_id": "atha_000017",
+        "title": "Claude Sonnet 4.5 retirement notification",
+        "type": "model_deprecated"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-05",
+        "event_id": "atha_event_000021",
+        "id": "atha_evidence_000022",
+        "notes": "Official source excerpt: On September 30, 2026, Anthropic notified developers using Claude Sonnet 4.5 of its upcoming retirement on the Claude API.",
+        "published_at": "2026-09-30",
+        "publisher": "Anthropic",
+        "record_id": "atha_000017",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_deprecated",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000017",
+  "identity": {
+    "aliases": [
+      "claude-sonnet-4-5-20250929",
+      "claude-sonnet-4-5"
+    ],
+    "name": "Claude Sonnet 4.5"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-sonnet-4-5.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000017",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "anthropic-claude-sonnet-4-5"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-sonnet-4-5/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-sonnet-4-5.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-sonnet-4-5.json"
+  },
+  "verification": {
+    "build_commit": "30f31d06dc518c9d2b25e2a2db94bed9caa24d70",
+    "generated_at": "2026-12-05T21:34:03.938Z",
+    "last_reviewed_at": "2026-12-05"
+  }
+}

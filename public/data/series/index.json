@@ -1,9 +1,9 @@
 {
-  "build_commit": "3ff0471ce4e9b24783ed9ae0c90217c3ffa883ac",
+  "build_commit": "30f31d06dc518c9d2b25e2a2db94bed9caa24d70",
   "canonical_only": true,
-  "generated_at": "2026-12-05T12:40:26.165Z",
+  "generated_at": "2026-12-05T21:34:03.938Z",
   "object_type": "record_index",
-  "record_count": 16,
+  "record_count": 17,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -48,6 +48,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "anthropic-claude-opus-4-5",
       "status": "deprecated"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000017",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-sonnet-4-5/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-sonnet-4-5.json",
+      "name": "Claude Sonnet 4.5",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-sonnet-4-5.json",
+      "native_record_id": "atha_000017",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-sonnet-4-5",
+      "status": "retired"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000001",
