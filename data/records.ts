@@ -837,5 +837,189 @@ export const records: Record[] = [
     ],
     related_records: [],
     last_reviewed_at: '2026-12-04'
+  },
+  {
+    id: 'atha_000016',
+    slug: 'openai-davinci-002',
+    name: 'OpenAI davinci-002',
+    aliases: ['davinci-002'],
+    entity_type: 'model',
+    category: ['api_model_infra'],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'model_discontinued',
+    current_state: 'OpenAI retired the davinci-002 model on September 28, 2026, recommending migration to gpt-5.6-terra.',
+    ended_at: '2026-09-28',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations.md',
+    current_url_status: 'live_verified',
+    summary: 'davinci-002 was an OpenAI model retired on September 28, 2026 with replacement guidance pointing to gpt-5.6-terra.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000020',
+        record_id: 'atha_000016',
+        date: '2026-09-28',
+        type: 'model_retired',
+        title: 'davinci-002 model retired',
+        description: 'OpenAI retired davinci-002 on September 28, 2026, with replacement gpt-5.6-terra.',
+        evidence_ids: ['atha_evidence_000021'],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000021',
+        record_id: 'atha_000016',
+        event_id: 'atha_event_000020',
+        title: 'OpenAI API Deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-05',
+        supports: ['model_retired', 'replacement_guidance', 'current_state'],
+        reliability: 'high',
+        notes: 'Source quote: | **Sep 28, 2026** | `davinci-002` | `gpt-5.6-terra` | Sep 26, 2025 |'
+      }
+    ],
+    related_records: ['openai-gpt-3-base-models'],
+    last_reviewed_at: '2026-12-05'
+  },
+  {
+    id: 'atha_000017',
+    slug: 'openai-gpt-3-5-turbo-1106',
+    name: 'OpenAI gpt-3.5-turbo-1106',
+    aliases: ['gpt-3.5-turbo-1106'],
+    entity_type: 'model',
+    category: ['api_model_infra', 'chat_assistant'],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'model_discontinued',
+    current_state: 'OpenAI retired the gpt-3.5-turbo-1106 model snapshot on September 28, 2026, recommending migration to gpt-5.6-terra.',
+    ended_at: '2026-09-28',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations.md',
+    current_url_status: 'live_verified',
+    summary: 'gpt-3.5-turbo-1106 was an OpenAI model snapshot retired on September 28, 2026 with replacement guidance pointing to gpt-5.6-terra.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000021',
+        record_id: 'atha_000017',
+        date: '2026-09-28',
+        type: 'model_retired',
+        title: 'gpt-3.5-turbo-1106 model retired',
+        description: 'OpenAI retired gpt-3.5-turbo-1106 on September 28, 2026, with replacement gpt-5.6-terra.',
+        evidence_ids: ['atha_evidence_000022'],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000022',
+        record_id: 'atha_000017',
+        event_id: 'atha_event_000021',
+        title: 'OpenAI API Deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-05',
+        supports: ['model_retired', 'replacement_guidance', 'current_state'],
+        reliability: 'high',
+        notes: 'Source quote: | **Sep 28, 2026** | `gpt-3.5-turbo-1106` | `gpt-5.6-terra` | Sep 26, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-05'
+  },
+  {
+    id: 'atha_000018',
+    slug: 'openai-videos-api',
+    name: 'OpenAI Videos API',
+    aliases: ['Videos API'],
+    entity_type: 'api',
+    category: ['api_model_infra', 'video_generation'],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'api_discontinued',
+    current_state: 'OpenAI retired the Videos API on September 24, 2026 with no one-to-one replacement.',
+    ended_at: '2026-09-24',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations.md',
+    current_url_status: 'live_verified',
+    summary: 'The OpenAI Videos API was retired on September 24, 2026 with no direct replacement.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000022',
+        record_id: 'atha_000018',
+        date: '2026-09-24',
+        type: 'api_shutdown',
+        title: 'Videos API shut down',
+        description: 'OpenAI retired the Videos API on September 24, 2026 with no one-to-one replacement.',
+        evidence_ids: ['atha_evidence_000023'],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000023',
+        record_id: 'atha_000018',
+        event_id: 'atha_event_000022',
+        title: 'OpenAI API Deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-05',
+        supports: ['api_shutdown', 'current_state'],
+        reliability: 'high',
+        notes: 'Source quote: | **Sep 24, 2026** | Videos API | No one-to-one replacement | Mar 24, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-05'
+  },
+  {
+    id: 'atha_000019',
+    slug: 'openai-sora-2',
+    name: 'OpenAI sora-2',
+    aliases: ['sora-2'],
+    entity_type: 'model',
+    category: ['api_model_infra', 'video_generation'],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'model_discontinued',
+    current_state: 'OpenAI retired the sora-2 model on September 24, 2026 with no one-to-one replacement.',
+    ended_at: '2026-09-24',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations.md',
+    current_url_status: 'live_verified',
+    summary: 'sora-2 was an OpenAI video generation model retired on September 24, 2026 with no one-to-one replacement.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000023',
+        record_id: 'atha_000019',
+        date: '2026-09-24',
+        type: 'model_retired',
+        title: 'sora-2 model retired',
+        description: 'OpenAI retired sora-2 on September 24, 2026 with no one-to-one replacement.',
+        evidence_ids: ['atha_evidence_000024'],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000024',
+        record_id: 'atha_000019',
+        event_id: 'atha_event_000023',
+        title: 'OpenAI API Deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-05',
+        supports: ['model_retired', 'current_state'],
+        reliability: 'high',
+        notes: 'Source quote: | **Sep 24, 2026** | `sora-2` | No one-to-one replacement | Mar 24, 2026 |'
+      }
+    ],
+    related_records: ['openai-videos-api'],
+    last_reviewed_at: '2026-12-05'
   }
 ];
