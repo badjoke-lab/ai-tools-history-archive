@@ -81,8 +81,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json"
   },
   "verification": {
-    "build_commit": "dbb90c351f8e56dcab654e25218bfa69cb2625ba",
-    "generated_at": "2026-12-04T18:28:00.614Z",
+    "build_commit": "3ff0471ce4e9b24783ed9ae0c90217c3ffa883ac",
+    "generated_at": "2026-12-05T12:40:26.165Z",
     "last_reviewed_at": "2026-06-08"
   }
 }

@@ -1,0 +1,87 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-05",
+      "operator": "Google",
+      "status": "shutdown"
+    },
+    "status": "shutdown"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2028-05-14",
+        "description": "Google scheduled and executed the shutdown of the gemini-embedding-001 model endpoint.",
+        "evidence_ids": [
+          "atha_evidence_000021"
+        ],
+        "id": "atha_event_000020",
+        "record_id": "atha_000016",
+        "title": "Gemini Embedding 001 Shutdown",
+        "type": "api_shutdown"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-05",
+        "event_id": "atha_event_000020",
+        "id": "atha_evidence_000021",
+        "notes": "Official source excerpt: * `gemini-embedding-001`\n  * July 14, 2025\n  * May 14, 2028\n  * `gemini-embedding-2`\n{% /table %}",
+        "published_at": "2026-06-05",
+        "publisher": "Google",
+        "record_id": "atha_000016",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "shutdown_schedule",
+          "replacement"
+        ],
+        "title": "Gemini API Deprecations",
+        "url": "https://ai.google.dev/gemini-api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000016",
+  "identity": {
+    "aliases": [
+      "gemini-embedding-001"
+    ],
+    "name": "Gemini Embedding 001"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/gemini-embedding-001.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000016",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "gemini-embedding-001"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/gemini-embedding-001/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/gemini-embedding-001.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/gemini-embedding-001.json"
+  },
+  "verification": {
+    "build_commit": "3ff0471ce4e9b24783ed9ae0c90217c3ffa883ac",
+    "generated_at": "2026-12-05T12:40:26.165Z",
+    "last_reviewed_at": "2026-12-05"
+  }
+}
