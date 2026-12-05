@@ -837,5 +837,63 @@ export const records: Record[] = [
     ],
     related_records: [],
     last_reviewed_at: '2026-12-04'
+  },
+  {
+    id: 'atha_000016',
+    slug: 'gemini-embedding-001',
+    name: 'Gemini Embedding 001',
+    aliases: [
+      'gemini-embedding-001'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'research'
+    ],
+    operator: 'Google',
+    country: 'United States',
+    status: 'shutdown',
+    current_state: 'The gemini-embedding-001 model has been shut down following its scheduled retirement date.',
+    launched_at: '2025-07-14',
+    ended_at: '2028-05-14',
+    last_known_url: 'https://ai.google.dev/gemini-api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'gemini-embedding-001 was a stable text embedding model provided by Google\'s Gemini API before being scheduled for shutdown in favor of gemini-embedding-2.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000020',
+        record_id: 'atha_000016',
+        date: '2028-05-14',
+        type: 'api_shutdown',
+        title: 'Gemini Embedding 001 Shutdown',
+        description: 'Google scheduled and executed the shutdown of the gemini-embedding-001 model endpoint.',
+        evidence_ids: [
+          'atha_evidence_000021'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000021',
+        record_id: 'atha_000016',
+        event_id: 'atha_event_000020',
+        title: 'Gemini API Deprecations',
+        url: 'https://ai.google.dev/gemini-api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'Google',
+        published_at: '2026-06-05',
+        accessed_at: '2026-12-05',
+        supports: [
+          'shutdown_schedule',
+          'replacement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: * `gemini-embedding-001`\n  * July 14, 2025\n  * May 14, 2028\n  * `gemini-embedding-2`\n{% /table %}'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-05'
   }
 ];
