@@ -80,8 +80,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/bard.json"
   },
   "verification": {
-    "build_commit": "30f31d06dc518c9d2b25e2a2db94bed9caa24d70",
-    "generated_at": "2026-12-05T21:34:03.938Z",
+    "build_commit": "1da3efa2ebfc110db0ee89ad8638189d573a0ee1",
+    "generated_at": "2026-12-06T21:32:19.598Z",
     "last_reviewed_at": "2026-06-05"
   }
 }

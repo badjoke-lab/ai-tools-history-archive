@@ -956,5 +956,64 @@ export const records: Record[] = [
     ],
     related_records: [],
     last_reviewed_at: '2026-12-05'
+  },
+  {
+    id: 'atha_000018',
+    slug: 'gemini-1-5-flash',
+    name: 'Gemini 1.5 Flash',
+    aliases: [
+      'gemini-1.5-flash'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'chat_assistant'
+    ],
+    operator: 'Google',
+    country: 'United States',
+    status: 'model_discontinued',
+    current_state: 'The Gemini 1.5 Flash model has been shut down.',
+    launched_at: '2024-05-10',
+    ended_at: '2025-09-29',
+    last_known_url: 'https://ai.google.dev/gemini-api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'Gemini 1.5 Flash was Google\'s lightweight multimodal model in the Gemini 1.5 family, officially shut down on September 29, 2025.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000022',
+        record_id: 'atha_000018',
+        date: '2025-09-29',
+        type: 'model_retired',
+        title: 'Gemini 1.5 Flash model shut down',
+        description: 'Google officially shut down the Gemini 1.5 Flash model as part of its model lifecycle deprecations.',
+        evidence_ids: [
+          'atha_evidence_000023'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000023',
+        record_id: 'atha_000018',
+        event_id: 'atha_event_000022',
+        title: 'Gemini API Changelog',
+        url: 'https://ai.google.dev/gemini-api/docs/changelog.md',
+        source_type: 'official_changelog',
+        publisher: 'Google',
+        published_at: '2025-09-29',
+        accessed_at: '2026-12-06',
+        supports: [
+          'shutdown',
+          'model_retired',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: *   The following Gemini 1.5 models are now shut down:\n    -   `gemini-1.5-pro`\n    -   `gemini-1.5-flash-8b`\n    -   `gemini-1.5-flash`'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-06'
   }
 ];
