@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T21:34:03.938Z",
+  "generated_at": "2026-12-06T21:32:19.598Z",
   "canonical_only": true,
   "stats_type": "ai_lifecycle_registry_stats",
   "totals": {
-    "records": 17,
-    "events": 21,
-    "evidence": 22
+    "records": 18,
+    "events": 22,
+    "evidence": 23
   },
   "distributions": {
     "by_status": {
       "rebranded": 1,
       "shutdown": 3,
       "feature_removed": 1,
-      "model_discontinued": 7,
+      "model_discontinued": 8,
       "api_discontinued": 1,
       "retired": 3,
       "deprecated": 1
@@ -22,15 +22,15 @@
       "product": 1,
       "service": 1,
       "feature": 2,
-      "model": 12,
+      "model": 13,
       "api": 1
     },
     "by_category": {
-      "chat_assistant": 9,
+      "chat_assistant": 10,
       "education": 1,
       "research": 2,
       "agent_automation": 3,
-      "api_model_infra": 11,
+      "api_model_infra": 12,
       "image_generation": 1,
       "coding_developer": 3,
       "writing_productivity": 1
@@ -39,17 +39,17 @@
       "rebrand": 1,
       "shutdown": 3,
       "feature_removed": 1,
-      "model_retired": 8,
+      "model_retired": 9,
       "api_deprecated": 2,
       "shutdown_notice": 1,
       "api_shutdown": 2,
       "model_deprecated": 3
     },
     "by_confidence": {
-      "high": 17
+      "high": 18
     },
     "by_operator": {
-      "Google": 6,
+      "Google": 7,
       "OpenAI": 5,
       "Microsoft": 1,
       "Anthropic": 5
@@ -57,18 +57,18 @@
     "by_launch_year": {
       "2020": 1,
       "2023": 6,
-      "2024": 3,
+      "2024": 4,
       "2025": 6
     },
     "by_end_year": {
       "2023": 1,
       "2024": 4,
-      "2025": 3,
+      "2025": 4,
       "2026": 7,
       "2028": 1
     },
     "lifespan_calendar_year_span": {
-      "1 calendar year": 6,
+      "1 calendar year": 7,
       "same calendar year": 3,
       "4–5 calendar years": 1,
       "2–3 calendar years": 5
@@ -78,24 +78,24 @@
       "official_announcement": 1,
       "official_support": 2,
       "official_docs": 17,
-      "official_changelog": 1
+      "official_changelog": 2
     },
     "by_evidence_reliability": {
-      "high": 22
+      "high": 23
     },
     "by_review_year": {
-      "2026": 17
+      "2026": 18
     }
   },
   "coverage": {
     "replacement_guidance_recorded": 8,
     "data_export_deadline_recorded": 0,
-    "high_reliability_evidence": 17,
+    "high_reliability_evidence": 18,
     "archived_evidence_available": 0,
-    "launch_year_recorded": 16,
-    "end_year_recorded": 16,
-    "lifespan_comparable": 15,
-    "last_reviewed_recorded": 17
+    "launch_year_recorded": 17,
+    "end_year_recorded": 17,
+    "lifespan_comparable": 16,
+    "last_reviewed_recorded": 18
   },
   "interpretation": {
     "lifespan_calendar_year_span": "computed only when both canonical launch and end/change years are recorded; not an exact duration when canonical dates are year-only",

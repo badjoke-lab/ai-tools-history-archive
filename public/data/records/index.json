@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T21:34:03.938Z",
+  "generated_at": "2026-12-06T21:32:19.598Z",
   "canonical_only": true,
-  "record_count": 17,
+  "record_count": 18,
   "records": [
     {
       "id": "atha_000006",
@@ -80,6 +80,17 @@
       "last_reviewed_at": "2026-06-05",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/copilot-gpt-builder/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/copilot-gpt-builder.json"
+    },
+    {
+      "id": "atha_000018",
+      "slug": "gemini-1-5-flash",
+      "name": "Gemini 1.5 Flash",
+      "status": "model_discontinued",
+      "entity_type": "model",
+      "operator": "Google",
+      "last_reviewed_at": "2026-12-06",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-1-5-flash/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-1-5-flash.json"
     },
     {
       "id": "atha_000015",
