@@ -80,8 +80,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/gemini-1-5-flash-8b.json"
   },
   "verification": {
-    "build_commit": "1da3efa2ebfc110db0ee89ad8638189d573a0ee1",
-    "generated_at": "2026-12-06T21:32:19.598Z",
+    "build_commit": "074016394aeb755906b7abc50774eaae816b2509",
+    "generated_at": "2026-12-07T02:55:25.920Z",
     "last_reviewed_at": "2026-12-04"
   }
 }

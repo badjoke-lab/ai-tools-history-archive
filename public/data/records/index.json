@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-06T21:32:19.598Z",
+  "generated_at": "2026-12-07T02:55:25.920Z",
   "canonical_only": true,
-  "record_count": 18,
+  "record_count": 19,
   "records": [
     {
       "id": "atha_000006",
@@ -102,6 +102,17 @@
       "last_reviewed_at": "2026-12-04",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-1-5-flash-8b/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-1-5-flash-8b.json"
+    },
+    {
+      "id": "atha_000019",
+      "slug": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "status": "deprecated",
+      "entity_type": "model",
+      "operator": "Google",
+      "last_reviewed_at": "2026-12-07",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-4-argon/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-4-argon.json"
     },
     {
       "id": "atha_000016",

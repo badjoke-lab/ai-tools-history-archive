@@ -1,9 +1,9 @@
 {
-  "build_commit": "1da3efa2ebfc110db0ee89ad8638189d573a0ee1",
+  "build_commit": "074016394aeb755906b7abc50774eaae816b2509",
   "canonical_only": true,
-  "generated_at": "2026-12-06T21:32:19.598Z",
+  "generated_at": "2026-12-07T02:55:25.920Z",
   "object_type": "record_index",
-  "record_count": 18,
+  "record_count": 19,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -103,6 +103,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "gemini-1-5-flash-8b",
       "status": "shutdown"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000019",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-4-argon/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/gemini-4-argon.json",
+      "name": "Gemini 4 Argon",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-4-argon.json",
+      "native_record_id": "atha_000019",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "gemini-4-argon",
+      "status": "deprecated"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000016",
