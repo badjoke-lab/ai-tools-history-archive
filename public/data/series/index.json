@@ -1,9 +1,9 @@
 {
-  "build_commit": "a061b8b9acc89ec18adf683265e553457e347958",
+  "build_commit": "0d69eb9ba124803e9fbb270d12584de892a5a199",
   "canonical_only": true,
-  "generated_at": "2026-12-08T04:39:59.026Z",
+  "generated_at": "2026-12-09T02:56:32.828Z",
   "object_type": "record_index",
-  "record_count": 20,
+  "record_count": 21,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -169,6 +169,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "google-text-embedding-004",
       "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000021",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/lyria-realtime-exp/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/lyria-realtime-exp.json",
+      "name": "Lyria RealTime",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/lyria-realtime-exp.json",
+      "native_record_id": "atha_000021",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "lyria-realtime-exp",
+      "status": "deprecated"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000011",

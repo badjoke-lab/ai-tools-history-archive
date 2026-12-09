@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T04:39:59.026Z",
+  "generated_at": "2026-12-09T02:56:32.828Z",
   "canonical_only": true,
-  "record_count": 20,
+  "record_count": 21,
   "records": [
     {
       "id": "atha_000006",
@@ -168,6 +168,17 @@
       "last_reviewed_at": "2026-06-08",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/google-text-embedding-004/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-text-embedding-004.json"
+    },
+    {
+      "id": "atha_000021",
+      "slug": "lyria-realtime-exp",
+      "name": "Lyria RealTime",
+      "status": "deprecated",
+      "entity_type": "model",
+      "operator": "Google",
+      "last_reviewed_at": "2026-12-09",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/lyria-realtime-exp/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/lyria-realtime-exp.json"
     },
     {
       "id": "atha_000011",

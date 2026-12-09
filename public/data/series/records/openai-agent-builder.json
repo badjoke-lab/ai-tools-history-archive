@@ -110,8 +110,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-agent-builder.json"
   },
   "verification": {
-    "build_commit": "a061b8b9acc89ec18adf683265e553457e347958",
-    "generated_at": "2026-12-08T04:39:59.026Z",
+    "build_commit": "0d69eb9ba124803e9fbb270d12584de892a5a199",
+    "generated_at": "2026-12-09T02:56:32.828Z",
     "last_reviewed_at": "2026-12-01"
   }
 }

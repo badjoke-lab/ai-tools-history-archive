@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-09T02:56:32.828Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000021",
+    "slug": "lyria-realtime-exp",
+    "name": "Lyria RealTime",
+    "aliases": [
+      "lyria-realtime-exp",
+      "Live Music API"
+    ],
+    "entity_type": "model",
+    "category": [
+      "music_audio",
+      "api_model_infra"
+    ],
+    "operator": "Google",
+    "country": "United States",
+    "status": "deprecated",
+    "current_state": "Lyria RealTime (lyria-realtime-exp) is deprecated and scheduled to shut down on December 15, 2026.",
+    "launched_at": "2025-05-20",
+    "ended_at": "2026-12-15",
+    "last_known_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "current_url_status": "live_verified",
+    "summary": "Lyria RealTime (lyria-realtime-exp) is an experimental real-time streaming music generation model in the Gemini API and Google AI Studio, slated for retirement on December 15, 2026.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000025",
+        "record_id": "atha_000021",
+        "date": "2026-12-08",
+        "type": "model_deprecated",
+        "title": "Lyria RealTime deprecation notice",
+        "description": "Google announced that lyria-realtime-exp is deprecated and will shut down on December 15, 2026.",
+        "evidence_ids": [
+          "atha_evidence_000026"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000026",
+        "record_id": "atha_000021",
+        "event_id": "atha_event_000025",
+        "title": "Gemini API changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog.md",
+        "source_type": "official_changelog",
+        "publisher": "Google",
+        "published_at": "2026-12-08",
+        "accessed_at": "2026-12-09",
+        "supports": [
+          "model_deprecated",
+          "current_state"
+        ],
+        "reliability": "high",
+        "notes": "Official source excerpt: *   **Lyria RealTime deprecation**:\n    [`lyria-realtime-exp`](/docs/models/lyria-realtime-exp) is\n    [deprecated](/docs/deprecations#lyria-preview-models) and will shut down on\n    December 15, 2026. Starting on that date, Lyria RealTime will no longer be\n    available in the Gemini API or Google AI Studio. API requests won't\n    automatically reroute. Live Music sessions will fail with WebSocket close\n    errors, and REST calls to `lyria-realtime-exp` will return HTTP `4xx`\n    errors."
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-09"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_deprecated"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/lyria-realtime-exp/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/lyria-realtime-exp.json"
+  }
+}
