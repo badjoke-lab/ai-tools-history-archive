@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-09T02:56:32.828Z",
+  "generated_at": "2026-12-09T17:29:20.677Z",
   "canonical_only": true,
-  "record_count": 21,
+  "record_count": 22,
   "records": [
     {
       "id": "atha_000006",
@@ -212,6 +212,17 @@
       "last_reviewed_at": "2026-12-01",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-assistants-api/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-assistants-api.json"
+    },
+    {
+      "id": "atha_000022",
+      "slug": "openai-dall-e-models",
+      "name": "DALL·E Model Snapshots",
+      "status": "deprecated",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-09",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-dall-e-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-dall-e-models.json"
     },
     {
       "id": "atha_000004",

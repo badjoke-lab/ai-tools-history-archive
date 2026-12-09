@@ -1,0 +1,88 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-09",
+      "operator": "OpenAI",
+      "status": "deprecated"
+    },
+    "status": "deprecated"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-05-12",
+        "description": "DALL·E model snapshots dall-e-2 and dall-e-3 were deprecated and removed from the API on May 12, 2026.",
+        "evidence_ids": [
+          "atha_evidence_000027"
+        ],
+        "id": "atha_event_000026",
+        "record_id": "atha_000022",
+        "title": "DALL·E model snapshots deprecated and removed",
+        "type": "model_deprecated"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-09",
+        "event_id": "atha_event_000026",
+        "id": "atha_evidence_000027",
+        "notes": "Official source excerpt: DALL·E model snapshots `dall-e-2` and `dall-e-3` were deprecated and removed from the API on May 12, 2026. See the [image generation guide](https://developers.openai.com/api/docs/guides/image-generation) for supported models.",
+        "published_at": "2026-05-12",
+        "publisher": "OpenAI",
+        "record_id": "atha_000022",
+        "reliability": "high",
+        "source_type": "official_changelog",
+        "supports": [
+          "model_deprecated",
+          "current_state"
+        ],
+        "title": "OpenAI API Changelog",
+        "url": "https://developers.openai.com/api/docs/changelog.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000022",
+  "identity": {
+    "aliases": [
+      "dall-e-2",
+      "dall-e-3"
+    ],
+    "name": "DALL·E Model Snapshots"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-dall-e-models.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000022",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-dall-e-models"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-dall-e-models/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-dall-e-models.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-dall-e-models.json"
+  },
+  "verification": {
+    "build_commit": "31271b9a8ae59086f0777bf190c120e81e41af19",
+    "generated_at": "2026-12-09T17:29:20.677Z",
+    "last_reviewed_at": "2026-12-09"
+  }
+}
