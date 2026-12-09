@@ -1,0 +1,88 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-09",
+      "operator": "Google",
+      "status": "deprecated"
+    },
+    "status": "deprecated"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-12-08",
+        "description": "Google announced that lyria-realtime-exp is deprecated and will shut down on December 15, 2026.",
+        "evidence_ids": [
+          "atha_evidence_000026"
+        ],
+        "id": "atha_event_000025",
+        "record_id": "atha_000021",
+        "title": "Lyria RealTime deprecation notice",
+        "type": "model_deprecated"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-09",
+        "event_id": "atha_event_000025",
+        "id": "atha_evidence_000026",
+        "notes": "Official source excerpt: *   **Lyria RealTime deprecation**:\n    [`lyria-realtime-exp`](/docs/models/lyria-realtime-exp) is\n    [deprecated](/docs/deprecations#lyria-preview-models) and will shut down on\n    December 15, 2026. Starting on that date, Lyria RealTime will no longer be\n    available in the Gemini API or Google AI Studio. API requests won't\n    automatically reroute. Live Music sessions will fail with WebSocket close\n    errors, and REST calls to `lyria-realtime-exp` will return HTTP `4xx`\n    errors.",
+        "published_at": "2026-12-08",
+        "publisher": "Google",
+        "record_id": "atha_000021",
+        "reliability": "high",
+        "source_type": "official_changelog",
+        "supports": [
+          "model_deprecated",
+          "current_state"
+        ],
+        "title": "Gemini API changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000021",
+  "identity": {
+    "aliases": [
+      "lyria-realtime-exp",
+      "Live Music API"
+    ],
+    "name": "Lyria RealTime"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/lyria-realtime-exp.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000021",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "lyria-realtime-exp"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/lyria-realtime-exp/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/lyria-realtime-exp.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/lyria-realtime-exp.json"
+  },
+  "verification": {
+    "build_commit": "0d69eb9ba124803e9fbb270d12584de892a5a199",
+    "generated_at": "2026-12-09T02:56:32.828Z",
+    "last_reviewed_at": "2026-12-09"
+  }
+}
