@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-09T17:29:20.677Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000022",
+    "slug": "openai-dall-e-models",
+    "name": "DALL·E Model Snapshots",
+    "aliases": [
+      "dall-e-2",
+      "dall-e-3"
+    ],
+    "entity_type": "model",
+    "category": [
+      "image_generation"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "deprecated",
+    "current_state": "DALL·E model snapshots dall-e-2 and dall-e-3 were deprecated and removed from the API on May 12, 2026.",
+    "launched_at": "2022",
+    "ended_at": "2026-05-12",
+    "last_known_url": "https://developers.openai.com/api/docs/changelog",
+    "current_url_status": "live_verified",
+    "summary": "DALL·E model snapshots dall-e-2 and dall-e-3 were officially deprecated and removed from the OpenAI API on May 12, 2026.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000026",
+        "record_id": "atha_000022",
+        "date": "2026-05-12",
+        "type": "model_deprecated",
+        "title": "DALL·E model snapshots deprecated and removed",
+        "description": "DALL·E model snapshots dall-e-2 and dall-e-3 were deprecated and removed from the API on May 12, 2026.",
+        "evidence_ids": [
+          "atha_evidence_000027"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000027",
+        "record_id": "atha_000022",
+        "event_id": "atha_event_000026",
+        "title": "OpenAI API Changelog",
+        "url": "https://developers.openai.com/api/docs/changelog.md",
+        "source_type": "official_changelog",
+        "publisher": "OpenAI",
+        "published_at": "2026-05-12",
+        "accessed_at": "2026-12-09",
+        "supports": [
+          "model_deprecated",
+          "current_state"
+        ],
+        "reliability": "high",
+        "notes": "Official source excerpt: DALL·E model snapshots `dall-e-2` and `dall-e-3` were deprecated and removed from the API on May 12, 2026. See the [image generation guide](https://developers.openai.com/api/docs/guides/image-generation) for supported models."
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-09"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_deprecated"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-dall-e-models/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-dall-e-models.json"
+  }
+}

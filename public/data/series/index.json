@@ -1,9 +1,9 @@
 {
-  "build_commit": "0d69eb9ba124803e9fbb270d12584de892a5a199",
+  "build_commit": "31271b9a8ae59086f0777bf190c120e81e41af19",
   "canonical_only": true,
-  "generated_at": "2026-12-09T02:56:32.828Z",
+  "generated_at": "2026-12-09T17:29:20.677Z",
   "object_type": "record_index",
-  "record_count": 21,
+  "record_count": 22,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -213,6 +213,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-assistants-api",
       "status": "api_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000022",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-dall-e-models/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-dall-e-models.json",
+      "name": "DALL·E Model Snapshots",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-dall-e-models.json",
+      "native_record_id": "atha_000022",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-dall-e-models",
+      "status": "deprecated"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000004",
