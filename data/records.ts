@@ -1248,5 +1248,61 @@ export const records: Record[] = [
     ],
     related_records: [],
     last_reviewed_at: '2026-12-09'
+  },
+  {
+    id: 'atha_000023',
+    slug: 'genie-4',
+    name: 'Genie 4',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'video_generation',
+      'music_audio',
+      'api_model_infra'
+    ],
+    operator: 'Google',
+    country: 'United States',
+    status: 'active',
+    current_state: 'Genie 4 is generally available on the Interactions API for real-time interactive world generation.',
+    launched_at: '2026-11-19',
+    last_known_url: 'https://ai.google.dev/gemini-api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'Genie 4 is a model released by Google on the Interactions API for real-time interactive world generation, streaming steerable 24 fps video with synchronized stereo audio.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000027',
+        record_id: 'atha_000023',
+        date: '2026-11-19',
+        type: 'launch',
+        title: 'Genie 4 generally available',
+        description: 'Google released Genie 4 on the Interactions API for real-time interactive world generation.',
+        evidence_ids: [
+          'atha_evidence_000028'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000028',
+        record_id: 'atha_000023',
+        event_id: 'atha_event_000027',
+        title: 'Gemini API Changelog',
+        url: 'https://ai.google.dev/gemini-api/docs/changelog.md',
+        source_type: 'official_changelog',
+        publisher: 'Google',
+        published_at: '2026-11-19',
+        accessed_at: '2026-12-11',
+        supports: [
+          'launch',
+          'current_state'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: *   **Genie 4 (`genie-4`) generally available (GA)**: Released\n    [Genie 4](/docs/models/genie-4) (`genie-4`) on the\n    [Interactions API](/docs/genie) (`v1beta`) for real-time interactive world\n    generation, streaming steerable 24 fps 16:9 video with synchronized\n    48 kHz stereo audio over WebRTC and WebSockets. Seed worlds from text, a\n    16:9 reference image, or both, and steer live with WASD/arrow keys and\n    mid-session text events. Available on the paid tier at\n    [pricing](/docs/pricing#genie-4) of $1.50 per 1M input tokens, $9.00\n    per 1M text output tokens, and $17.50 per 1M video output tokens\n    (~$0.10/sec, stereo audio included); see\n    [Interactive world generation with Genie 4](/docs/genie), the\n    [Genie 4 prompt and controls guide](/docs/genie-prompting), and\n    [rate limits](/docs/rate-limits#genie-4).'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-11'
   }
 ];
