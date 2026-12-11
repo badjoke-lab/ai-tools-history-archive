@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-09T17:29:20.677Z",
+  "generated_at": "2026-12-11T00:46:01.313Z",
   "canonical_only": true,
-  "record_count": 22,
+  "record_count": 23,
   "records": [
     {
       "id": "atha_000006",
@@ -135,6 +135,17 @@
       "last_reviewed_at": "2026-12-05",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-embedding-001/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-embedding-001.json"
+    },
+    {
+      "id": "atha_000023",
+      "slug": "genie-4",
+      "name": "Genie 4",
+      "status": "active",
+      "entity_type": "model",
+      "operator": "Google",
+      "last_reviewed_at": "2026-12-11",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/genie-4/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/genie-4.json"
     },
     {
       "id": "atha_000008",
