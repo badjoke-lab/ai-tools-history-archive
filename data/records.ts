@@ -1304,5 +1304,64 @@ export const records: Record[] = [
     ],
     related_records: [],
     last_reviewed_at: '2026-12-11'
+  },
+  {
+    id: 'atha_000024',
+    slug: 'gemini-omni-1-1-flash',
+    name: 'Gemini Omni 1.1 Flash',
+    aliases: [
+      'gemini-omni-1.1-flash'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'video_generation'
+    ],
+    operator: 'Google',
+    country: 'United States',
+    status: 'deprecated',
+    current_state: 'Gemini Omni 1.1 Flash is deprecated and requests automatically route to Gemini Omni 1.2 Flash.',
+    launched_at: '2026-08-27',
+    ended_at: '2026-12-10',
+    last_known_url: 'https://ai.google.dev/gemini-api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'Gemini Omni 1.1 Flash was a multimodal flash model from Google that was deprecated in December 2026 in favor of Gemini Omni 1.2 Flash.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000028',
+        record_id: 'atha_000024',
+        date: '2026-12-10',
+        type: 'model_deprecated',
+        title: 'Gemini Omni 1.1 Flash deprecation',
+        description: 'Google deprecated Gemini Omni 1.1 Flash and routed API requests to Gemini Omni 1.2 Flash.',
+        evidence_ids: [
+          'atha_evidence_000029'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000029',
+        record_id: 'atha_000024',
+        event_id: 'atha_event_000028',
+        title: 'Gemini API Changelog',
+        url: 'https://ai.google.dev/gemini-api/docs/changelog.md',
+        source_type: 'official_changelog',
+        publisher: 'Google',
+        published_at: '2026-12-10',
+        accessed_at: '2026-12-13',
+        supports: [
+          'model_deprecated',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: *   **Gemini Omni 1.1 Flash deprecation**: `gemini-omni-1.1-flash` is\n    [deprecated](/docs/deprecations#gemini-omni-flash-deprecated-models) and is\n    no longer available to select in Google AI Studio. Effective December 10,\n    2026, API requests to `gemini-omni-1.1-flash` route to\n    [`gemini-omni-1.2-flash`](/docs/models/gemini-omni-flash) at\n    [Gemini Omni 1.2 Flash rates](/docs/pricing#gemini-omni-1.2-flash). Update\n    your model string to `gemini-omni-1.2-flash` and review the\n    [Gemini Omni Flash guide](/docs/omni).'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-13'
   }
 ];

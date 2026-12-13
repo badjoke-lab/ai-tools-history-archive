@@ -1,9 +1,9 @@
 {
-  "build_commit": "a181cf7e1bbbc5d3fbf7fa95f87645f845e83eee",
+  "build_commit": "c2a1e7e877e72058ec9c1dc0fbfd9b1718768c9e",
   "canonical_only": true,
-  "generated_at": "2026-12-11T00:46:01.313Z",
+  "generated_at": "2026-12-13T01:37:45.826Z",
   "object_type": "record_index",
-  "record_count": 23,
+  "record_count": 24,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -136,6 +136,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "gemini-embedding-001",
       "status": "shutdown"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000024",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-omni-1-1-flash/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/gemini-omni-1-1-flash.json",
+      "name": "Gemini Omni 1.1 Flash",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-omni-1-1-flash.json",
+      "native_record_id": "atha_000024",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "gemini-omni-1-1-flash",
+      "status": "deprecated"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000023",
