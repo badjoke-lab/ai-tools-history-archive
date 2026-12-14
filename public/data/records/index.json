@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T01:37:45.826Z",
+  "generated_at": "2026-12-14T05:56:14.840Z",
   "canonical_only": true,
-  "record_count": 24,
+  "record_count": 25,
   "records": [
     {
       "id": "atha_000006",
@@ -113,6 +113,17 @@
       "last_reviewed_at": "2026-12-08",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-1-5-pro/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-1-5-pro.json"
+    },
+    {
+      "id": "atha_000025",
+      "slug": "gemini-2-5-pro",
+      "name": "Gemini 2.5 Pro",
+      "status": "deprecated",
+      "entity_type": "model",
+      "operator": "Google",
+      "last_reviewed_at": "2026-12-14",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-2-5-pro/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-2-5-pro.json"
     },
     {
       "id": "atha_000019",
