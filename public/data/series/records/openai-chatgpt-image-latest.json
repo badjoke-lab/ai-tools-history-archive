@@ -1,0 +1,85 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-14",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-12-01",
+        "description": "OpenAI lists chatgpt-image-latest in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000038"
+        ],
+        "id": "atha_event_000037",
+        "record_id": "atha_000033",
+        "title": "chatgpt-image-latest standard API shutdown",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-14",
+        "event_id": "atha_event_000037",
+        "id": "atha_evidence_000038",
+        "notes": "Official source excerpt: | **Dec 1, 2026**                                                                              | `chatgpt-image-latest`                                                                                                                                                                                | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`                                                     | Jun 2, 2026  |",
+        "publisher": "OpenAI",
+        "record_id": "atha_000033",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000033",
+  "identity": {
+    "aliases": [],
+    "name": "chatgpt-image-latest"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-image-latest.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000033",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-chatgpt-image-latest"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-image-latest/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-chatgpt-image-latest.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-image-latest.json"
+  },
+  "verification": {
+    "build_commit": "b7f71350717415e68621220d3c0e0253e81007e0",
+    "generated_at": "2026-12-14T11:36:25.674Z",
+    "last_reviewed_at": "2026-12-14"
+  }
+}

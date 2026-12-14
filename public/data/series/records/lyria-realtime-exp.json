@@ -81,8 +81,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/lyria-realtime-exp.json"
   },
   "verification": {
-    "build_commit": "3318f99b6014a6aa822bf8a2d6f349a536bb839d",
-    "generated_at": "2026-12-14T11:13:27.542Z",
+    "build_commit": "b7f71350717415e68621220d3c0e0253e81007e0",
+    "generated_at": "2026-12-14T11:36:25.674Z",
     "last_reviewed_at": "2026-12-09"
   }
 }
