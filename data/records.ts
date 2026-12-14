@@ -2013,5 +2013,119 @@ export const records: Record[] = [
     known_unknowns: [
       'Scope is standard API; dedicated capacity may differ.'
     ]
+  },
+  {
+    "id": "atha_810101",
+    "slug": "amazon-codewhisperer",
+    "name": "Amazon CodeWhisperer",
+    "aliases": [
+      "CodeWhisperer"
+    ],
+    "entity_type": "product",
+    "category": [
+      "coding_developer"
+    ],
+    "operator": "Amazon Web Services",
+    "country": "United States",
+    "status": "merged",
+    "current_state": "CodeWhisperer became part of Amazon Q Developer. AWS carried inline code suggestions and security scanning into the successor, rather than retiring those features.",
+    "ended_at": "2024-04-30",
+    "last_known_url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/doc-history.html",
+    "current_url_status": "live_verified",
+    "summary": "AWS incorporated its CodeWhisperer coding assistant into Amazon Q Developer when the latter became generally available.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_810101",
+        "record_id": "atha_810101",
+        "date": "2024-04-30",
+        "type": "merger",
+        "title": "CodeWhisperer became part of Amazon Q Developer",
+        "description": "The Amazon Q Developer release incorporated CodeWhisperer; the date marks the product transition, not the end of its core coding capabilities.",
+        "evidence_ids": [
+          "atha_evidence_810101"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_810101",
+        "record_id": "atha_810101",
+        "event_id": "atha_event_810101",
+        "title": "Document history for the Amazon Q Developer User Guide",
+        "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/doc-history.html",
+        "source_type": "official_docs",
+        "publisher": "Amazon Web Services",
+        "accessed_at": "2026-12-14",
+        "supports": [
+          "merger",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-14",
+    "known_unknowns": []
+  },
+  {
+    "id": "atha_810102",
+    "slug": "openai-sora-web-app",
+    "name": "OpenAI Sora web and app",
+    "aliases": [
+      "Sora",
+      "Sora app",
+      "sora.com"
+    ],
+    "entity_type": "product",
+    "category": [
+      "video_generation"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "shutdown",
+    "current_state": "OpenAI says the consumer Sora website and app were discontinued on April 26, 2026. The developer API had a separate lifecycle.",
+    "ended_at": "2026-04-26",
+    "last_known_url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "current_url_status": "live_verified",
+    "summary": "OpenAI discontinued the consumer interfaces for Sora video generation. This record covers only the Sora website and app, not its developer API or model endpoints.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_810102",
+        "record_id": "atha_810102",
+        "date": "2026-04-26",
+        "type": "shutdown",
+        "title": "The Sora web and app experiences ended",
+        "description": "OpenAI gives April 26, 2026 for the consumer web and app discontinuation and a distinct date for its developer API.",
+        "evidence_ids": [
+          "atha_evidence_810102"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_810102",
+        "record_id": "atha_810102",
+        "event_id": "atha_event_810102",
+        "title": "What to know about the Sora discontinuation",
+        "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+        "source_type": "official_support",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-12-14",
+        "supports": [
+          "shutdown",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-14",
+    "known_unknowns": []
   }
 ];

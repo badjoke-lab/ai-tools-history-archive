@@ -1,0 +1,88 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "product",
+      "last_reviewed_at": "2026-12-14",
+      "operator": "OpenAI",
+      "status": "shutdown"
+    },
+    "status": "shutdown"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-04-26",
+        "description": "OpenAI gives April 26, 2026 for the consumer web and app discontinuation and a distinct date for its developer API.",
+        "evidence_ids": [
+          "atha_evidence_810102"
+        ],
+        "id": "atha_event_810102",
+        "record_id": "atha_810102",
+        "title": "The Sora web and app experiences ended",
+        "type": "shutdown"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-14",
+        "event_id": "atha_event_810102",
+        "id": "atha_evidence_810102",
+        "publisher": "OpenAI",
+        "record_id": "atha_810102",
+        "reliability": "high",
+        "source_type": "official_support",
+        "supports": [
+          "shutdown",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "What to know about the Sora discontinuation",
+        "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810102",
+  "identity": {
+    "aliases": [
+      "Sora",
+      "Sora app",
+      "sora.com"
+    ],
+    "name": "OpenAI Sora web and app"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-sora-web-app.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_810102",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-sora-web-app"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-sora-web-app/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-sora-web-app.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-sora-web-app.json"
+  },
+  "verification": {
+    "build_commit": null,
+    "generated_at": "2026-12-14T13:38:47.822Z",
+    "last_reviewed_at": "2026-12-14"
+  }
+}

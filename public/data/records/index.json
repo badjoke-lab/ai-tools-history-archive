@@ -1,9 +1,20 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T11:36:25.674Z",
+  "generated_at": "2026-12-14T13:38:47.822Z",
   "canonical_only": true,
-  "record_count": 35,
+  "record_count": 37,
   "records": [
+    {
+      "id": "atha_810101",
+      "slug": "amazon-codewhisperer",
+      "name": "Amazon CodeWhisperer",
+      "status": "merged",
+      "entity_type": "product",
+      "operator": "Amazon Web Services",
+      "last_reviewed_at": "2026-12-14",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/amazon-codewhisperer/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/amazon-codewhisperer.json"
+    },
     {
       "id": "atha_000006",
       "slug": "anthropic-claude-1-and-instant-models",
@@ -388,6 +399,17 @@
       "last_reviewed_at": "2026-12-14",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1-mini/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1-mini.json"
+    },
+    {
+      "id": "atha_810102",
+      "slug": "openai-sora-web-app",
+      "name": "OpenAI Sora web and app",
+      "status": "shutdown",
+      "entity_type": "product",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-14",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-sora-web-app/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-sora-web-app.json"
     }
   ]
 }
