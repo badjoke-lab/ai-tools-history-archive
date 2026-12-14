@@ -15,7 +15,8 @@ const evidenceMatches=(quote,names)=>{const hay=' '+evidenceNorm(quote)+' ';retu
 const additionalUrls=["https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation","https://humanloop.com/docs/changelog/2025/08","https://blog.cloudflare.com/why-replicate-joining-cloudflare/","https://helpx.adobe.com/jp/creative-cloud/apps/generative-ai/model-deprecation.html","https://humanloop.com/docs/guides/migrating-from-humanloop"];
 const slot=Math.floor(Date.now()/7200000);
 const select=(list,count)=>Array.from({length:Math.min(count,list.length)},(_,i)=>list[(slot+i)%list.length]);
-const selectedUrls=[...select(urls,5),...select(additionalUrls,3)];
+const claudeUrl='https://platform.claude.com/docs/en/about-claude/model-deprecations.md';
+const selectedUrls=[claudeUrl,...select(urls.filter(u=>u!==claudeUrl),4),...select(additionalUrls,3)];
 const sources=[];
 for(const url of selectedUrls){
   try{
@@ -62,9 +63,10 @@ if(!api){
 
 prompt=prompt.replace(/exactly ONE|Find ONE/g,'up to FIVE distinct');
 prompt+='\nBATCH CONTRACT: return {"candidates":[...]} with at most 5 objects, each using the exact single-candidate schema above. Return an empty array if no supported new record exists. Use distinct missing slugs and independent official evidence. Use exact supplied URL in evidence.url. Select an excerpt containing the event date as well as the target name; if it does not contain the date, select another supported candidate. Never infer retirement from an elapsed planned date. Prefer different providers and source documents.';
-let plans;
+0let plans=structuredCandidates();
+if(plans.length)console.log('Structured official candidates:',plans.length);
 let feedback='';
-for(let candidateAttempt=0;candidateAttempt<2;candidateAttempt++){
+for(let candidateAttempt=0;!plans.length&&candidateAttempt<2;candidateAttempt++){
 let r;
 for(let attempt=0;attempt<3;attempt++){
 r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt+feedback}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:32768}}),signal:AbortSignal.timeout(180000)});
