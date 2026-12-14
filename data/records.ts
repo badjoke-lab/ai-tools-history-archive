@@ -1721,5 +1721,297 @@ export const records: Record[] = [
     known_unknowns: [
       'Partner-operated platforms may have different retirement dates.'
     ]
+  },
+  {
+    id: 'atha_000031',
+    slug: 'openai-gpt-image-1-mini',
+    name: 'gpt-image-1-mini',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-image-1-mini in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+    ended_at: '2026-12-01',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-image-1-mini in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000035',
+        record_id: 'atha_000031',
+        date: '2026-12-01',
+        type: 'model_retired',
+        title: 'gpt-image-1-mini standard API shutdown',
+        description: 'OpenAI lists gpt-image-1-mini in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000036'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000036',
+        record_id: 'atha_000031',
+        event_id: 'atha_event_000035',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Dec 1, 2026**                                                                              | <a id="2026-06-02-gpt-image-model-deprecations"></a>`gpt-image-1-mini`                                                                                                                          | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`                                                     | Jun 2, 2026  |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000032',
+    slug: 'openai-gpt-image-1-5',
+    name: 'gpt-image-1.5',
+    aliases: [
+      'gpt-image-1.5-2025-12-16'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-image-1.5, gpt-image-1.5-2025-12-16 in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+    ended_at: '2026-12-01',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-image-1.5, gpt-image-1.5-2025-12-16 in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000036',
+        record_id: 'atha_000032',
+        date: '2026-12-01',
+        type: 'model_retired',
+        title: 'gpt-image-1.5 standard API shutdown',
+        description: 'OpenAI lists gpt-image-1.5, gpt-image-1.5-2025-12-16 in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000037'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000037',
+        record_id: 'atha_000032',
+        event_id: 'atha_event_000036',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Dec 1, 2026**                                                                              | `gpt-image-1.5`, `gpt-image-1.5-2025-12-16`                                                                                                                                                           | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`                                                     | Jun 2, 2026  |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000033',
+    slug: 'openai-chatgpt-image-latest',
+    name: 'chatgpt-image-latest',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists chatgpt-image-latest in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+    ended_at: '2026-12-01',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists chatgpt-image-latest in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000037',
+        record_id: 'atha_000033',
+        date: '2026-12-01',
+        type: 'model_retired',
+        title: 'chatgpt-image-latest standard API shutdown',
+        description: 'OpenAI lists chatgpt-image-latest in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000038'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000038',
+        record_id: 'atha_000033',
+        event_id: 'atha_event_000037',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Dec 1, 2026**                                                                              | `chatgpt-image-latest`                                                                                                                                                                                | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`                                                     | Jun 2, 2026  |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000034',
+    slug: 'openai-gpt-3-5-turbo-0125',
+    name: 'gpt-3.5-turbo-0125',
+    aliases: [
+      'gpt-3.5-turbo',
+      'gpt-3.5-turbo-completions'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-3.5-turbo-0125, gpt-3.5-turbo, gpt-3.5-turbo-completions in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    ended_at: '2026-10-23',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-3.5-turbo-0125, gpt-3.5-turbo, gpt-3.5-turbo-completions in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000038',
+        record_id: 'atha_000034',
+        date: '2026-10-23',
+        type: 'model_retired',
+        title: 'gpt-3.5-turbo-0125 standard API shutdown',
+        description: 'OpenAI lists gpt-3.5-turbo-0125, gpt-3.5-turbo, gpt-3.5-turbo-completions in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000039'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000039',
+        record_id: 'atha_000034',
+        event_id: 'atha_event_000038',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 23, 2026**                                                                             | <a id="2026-04-22-legacy-gpt-model-snapshots"></a>`gpt-3.5-turbo-0125`, `gpt-3.5-turbo`, `gpt-3.5-turbo-completions`                                                                            | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000035',
+    slug: 'openai-gpt-4-1-nano',
+    name: 'gpt-4.1-nano',
+    aliases: [
+      'gpt-4.1-nano-2025-04-14'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-4.1-nano, gpt-4.1-nano-2025-04-14 in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    ended_at: '2026-10-23',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-4.1-nano, gpt-4.1-nano-2025-04-14 in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000039',
+        record_id: 'atha_000035',
+        date: '2026-10-23',
+        type: 'model_retired',
+        title: 'gpt-4.1-nano standard API shutdown',
+        description: 'OpenAI lists gpt-4.1-nano, gpt-4.1-nano-2025-04-14 in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000040'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000040',
+        record_id: 'atha_000035',
+        event_id: 'atha_event_000039',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 23, 2026**                                                                             | `gpt-4.1-nano`, `gpt-4.1-nano-2025-04-14`                                                                                                                                                             | `gpt-5.6-luna`                                                                                        | Apr 22, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
   }
 ];

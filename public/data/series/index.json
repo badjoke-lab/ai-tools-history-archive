@@ -1,9 +1,9 @@
 {
-  "build_commit": "3318f99b6014a6aa822bf8a2d6f349a536bb839d",
+  "build_commit": "b7f71350717415e68621220d3c0e0253e81007e0",
   "canonical_only": true,
-  "generated_at": "2026-12-14T11:13:27.542Z",
+  "generated_at": "2026-12-14T11:36:25.674Z",
   "object_type": "record_index",
-  "record_count": 30,
+  "record_count": 35,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -303,6 +303,17 @@
       "status": "api_discontinued"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000033",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-image-latest/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-chatgpt-image-latest.json",
+      "name": "chatgpt-image-latest",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-image-latest.json",
+      "native_record_id": "atha_000033",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-chatgpt-image-latest",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000022",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-dall-e-models/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-dall-e-models.json",
@@ -312,6 +323,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-dall-e-models",
       "status": "deprecated"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000034",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-5-turbo-0125/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-3-5-turbo-0125.json",
+      "name": "gpt-3.5-turbo-0125",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-5-turbo-0125.json",
+      "native_record_id": "atha_000034",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-3-5-turbo-0125",
+      "status": "retired"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000004",
@@ -325,6 +347,17 @@
       "status": "model_discontinued"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000035",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-1-nano/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4-1-nano.json",
+      "name": "gpt-4.1-nano",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-1-nano.json",
+      "native_record_id": "atha_000035",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-4-1-nano",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000012",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-and-gpt-4-turbo/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4-and-gpt-4-turbo.json",
@@ -334,6 +367,28 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-gpt-4-and-gpt-4-turbo",
       "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000032",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1-5/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-image-1-5.json",
+      "name": "gpt-image-1.5",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1-5.json",
+      "native_record_id": "atha_000032",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-image-1-5",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000031",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1-mini/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-image-1-mini.json",
+      "name": "gpt-image-1-mini",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1-mini.json",
+      "native_record_id": "atha_000031",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-image-1-mini",
+      "status": "retired"
     }
   ],
   "registry_id": "ai-tools-history-archive",
