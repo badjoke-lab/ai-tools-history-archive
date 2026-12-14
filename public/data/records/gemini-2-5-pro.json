@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-14T05:56:14.840Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000025",
+    "slug": "gemini-2-5-pro",
+    "name": "Gemini 2.5 Pro",
+    "aliases": [
+      "gemini-2.5-pro"
+    ],
+    "entity_type": "model",
+    "category": [
+      "api_model_infra",
+      "chat_assistant"
+    ],
+    "operator": "Google",
+    "country": "United States",
+    "status": "deprecated",
+    "current_state": "Gemini 2.5 Pro is deprecated and is no longer available to select in Google AI Studio. API requests to gemini-2.5-pro automatically route to the replacement model, gemini-3.8-flash.",
+    "launched_at": "2025-06-17",
+    "ended_at": "2026-12-01",
+    "last_known_url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+    "current_url_status": "live_verified",
+    "summary": "Gemini 2.5 Pro was a powerful multimodal model by Google that was officially deprecated, with requests automatically routing to gemini-3.8-flash starting December 1, 2026.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000029",
+        "record_id": "atha_000025",
+        "date": "2026-12-01",
+        "type": "model_deprecated",
+        "title": "Gemini 2.5 Pro deprecation and automatic routing",
+        "description": "Google officially deprecated gemini-2.5-pro, routing all API requests automatically to gemini-3.8-flash effective December 1, 2026.",
+        "evidence_ids": [
+          "atha_evidence_000030"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000030",
+        "record_id": "atha_000025",
+        "event_id": "atha_event_000029",
+        "title": "Gemini API Deprecations",
+        "url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+        "source_type": "official_docs",
+        "publisher": "Google",
+        "published_at": "2026-12-01",
+        "accessed_at": "2026-12-14",
+        "supports": [
+          "model_deprecated",
+          "current_state"
+        ],
+        "reliability": "high",
+        "notes": "Official source excerpt: > **Caution:**\n> \n> `gemini-2.5-pro` is deprecated and is no longer available to select in Google AI\n> Studio. API requests to `gemini-2.5-pro` automatically route to the replacement\n> model, [`gemini-3.8-flash`](/docs/models/gemini-3.8-flash), at\n> [Gemini 3.8 Flash rates](/docs/pricing#gemini-3.8-flash). Update your model\n> string to `gemini-3.8-flash` and review the breaking API changes in the\n> [Gemini 3.8 Flash migration guide](/docs/whats-new-gemini-3.8#migrate-to-gemini-3-8-flash)."
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-14"
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_deprecated"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/gemini-2-5-pro/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/gemini-2-5-pro.json"
+  }
+}

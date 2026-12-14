@@ -1,9 +1,9 @@
 {
-  "build_commit": "c2a1e7e877e72058ec9c1dc0fbfd9b1718768c9e",
+  "build_commit": "19d6d4a09e088068bd440cbb8a56e9d014dde595",
   "canonical_only": true,
-  "generated_at": "2026-12-13T01:37:45.826Z",
+  "generated_at": "2026-12-14T05:56:14.840Z",
   "object_type": "record_index",
-  "record_count": 24,
+  "record_count": 25,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -114,6 +114,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "gemini-1-5-pro",
       "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000025",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-2-5-pro/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/gemini-2-5-pro.json",
+      "name": "Gemini 2.5 Pro",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-2-5-pro.json",
+      "native_record_id": "atha_000025",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "gemini-2-5-pro",
+      "status": "deprecated"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000019",
