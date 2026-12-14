@@ -44,7 +44,7 @@ export default function TransitionSamplePage() {
         <section className="card static-card">
           <h2>What this does not verify</h2>
           <p>Actual account access, export success, contract rights, supported internal configurations, and the suitability of another vendor for your data are outside this sample.</p>
-          <div className="actions"><a className="button secondary" href="/transition-evidence-sample.csv" download>Download evidence sample (CSV)</a><a className="button" href="/partners/#contact">See scope and request a quote</a></div>
+          <div className="actions"><a className="button secondary" href="/transition-evidence-sample.csv" download>Download evidence sample (CSV)</a><a className="button" href="/partners/#contact">See scope and ask about availability</a></div>
         </section>
       </div>
     </main>

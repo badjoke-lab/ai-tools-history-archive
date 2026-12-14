@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/partners/' }
 };
 
-const contact = 'https://docs.google.com/forms/d/13T-FA-pcN8DtE9PaEbrESCOoub2xOpK-NZ6BAfUIYx0/viewform?utm_source=ai-tools-history-archive&utm_medium=website&utm_campaign=partnerships';
+const contact = 'https://github.com/badjoke-lab/ai-tools-history-archive/issues/new?title=Transition%20brief%20availability';
 
 export default function PartnersPage() {
   return (
@@ -46,12 +46,10 @@ export default function PartnersPage() {
         <section className="card static-card" id="contact">
           <h2>Contact</h2>
           <p>
-            For a research brief, include the tools or category, the date range, and the
-            question you need to answer. Please do not share private documents or credentials.
-            This is an inquiry, not an order or payment page.
+            Private quote requests are temporarily unavailable. You can ask about availability in a public GitHub issue. Do not include a client tool list, contact details, private documents, or credentials.
           </p>
           <a className="button" href={contact} target="_blank" rel="noopener noreferrer">
-            Request a transition brief quote or ask about sponsorship
+            Ask on GitHub (public)
           </a>
         </section>
       </div>
