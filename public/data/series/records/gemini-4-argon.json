@@ -81,8 +81,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/gemini-4-argon.json"
   },
   "verification": {
-    "build_commit": "19d6d4a09e088068bd440cbb8a56e9d014dde595",
-    "generated_at": "2026-12-14T05:56:14.840Z",
+    "build_commit": "3318f99b6014a6aa822bf8a2d6f349a536bb839d",
+    "generated_at": "2026-12-14T11:13:27.542Z",
     "last_reviewed_at": "2026-12-07"
   }
 }

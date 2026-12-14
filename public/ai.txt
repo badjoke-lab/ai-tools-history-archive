@@ -1,8 +1,8 @@
 AI Tools History Archive canonical lifecycle registry
 Canonical only: true
-Records: 25
-Events: 29
-Evidence: 30
+Records: 30
+Events: 34
+Evidence: 35
 Manifest: https://ai-tools-history-archive.pages.dev/data/manifest.json
 Stats: https://ai-tools-history-archive.pages.dev/data/stats.json
 Record index: https://ai-tools-history-archive.pages.dev/data/records/index.json

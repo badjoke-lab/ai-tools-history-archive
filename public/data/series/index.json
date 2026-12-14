@@ -1,9 +1,9 @@
 {
-  "build_commit": "19d6d4a09e088068bd440cbb8a56e9d014dde595",
+  "build_commit": "3318f99b6014a6aa822bf8a2d6f349a536bb839d",
   "canonical_only": true,
-  "generated_at": "2026-12-14T05:56:14.840Z",
+  "generated_at": "2026-12-14T11:13:27.542Z",
   "object_type": "record_index",
-  "record_count": 25,
+  "record_count": 30,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
@@ -28,6 +28,50 @@
       "status": "model_discontinued"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000029",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-3-5-haiku/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-3-5-haiku.json",
+      "name": "claude-3-5-haiku-20241022",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-3-5-haiku.json",
+      "native_record_id": "atha_000029",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-3-5-haiku",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000028",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-3-7-sonnet/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-3-7-sonnet.json",
+      "name": "claude-3-7-sonnet-20250219",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-3-7-sonnet.json",
+      "native_record_id": "atha_000028",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-3-7-sonnet",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000030",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-3-haiku/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-3-haiku.json",
+      "name": "claude-3-haiku-20240307",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-3-haiku.json",
+      "native_record_id": "atha_000030",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-3-haiku",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000026",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-opus-4.json",
+      "name": "claude-opus-4-20250514",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4.json",
+      "native_record_id": "atha_000026",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-opus-4",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000014",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4-1/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-opus-4-1.json",
@@ -48,6 +92,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "anthropic-claude-opus-4-5",
       "status": "deprecated"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000027",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-sonnet-4/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-sonnet-4.json",
+      "name": "claude-sonnet-4-20250514",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-sonnet-4.json",
+      "native_record_id": "atha_000027",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "anthropic-claude-sonnet-4",
+      "status": "retired"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000017",

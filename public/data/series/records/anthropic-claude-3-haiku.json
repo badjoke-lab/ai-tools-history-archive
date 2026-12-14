@@ -1,0 +1,87 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-14",
+      "operator": "Anthropic",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-04-20",
+        "description": "claude-3-haiku-20240307 is explicitly listed as Retired by Anthropic on 2026-04-20, after deprecation on 2026-02-19. Scope: Anthropic-operated platforms.",
+        "evidence_ids": [
+          "atha_evidence_000035"
+        ],
+        "id": "atha_event_000034",
+        "record_id": "atha_000030",
+        "title": "claude-3-haiku-20240307 retired",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-14",
+        "event_id": "atha_event_000034",
+        "id": "atha_evidence_000035",
+        "notes": "Official source excerpt: | claude-3-haiku-20240307 | Retired | February 19, 2026 | April 20, 2026 |",
+        "publisher": "Anthropic",
+        "record_id": "atha_000030",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000030",
+  "identity": {
+    "aliases": [
+      "claude-3-haiku"
+    ],
+    "name": "claude-3-haiku-20240307"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-3-haiku.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000030",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "anthropic-claude-3-haiku"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-3-haiku/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/anthropic-claude-3-haiku.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-3-haiku.json"
+  },
+  "verification": {
+    "build_commit": "3318f99b6014a6aa822bf8a2d6f349a536bb839d",
+    "generated_at": "2026-12-14T11:13:27.542Z",
+    "last_reviewed_at": "2026-12-14"
+  }
+}

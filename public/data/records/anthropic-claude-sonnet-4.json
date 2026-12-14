@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-14T11:13:27.542Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000027",
+    "slug": "anthropic-claude-sonnet-4",
+    "name": "claude-sonnet-4-20250514",
+    "aliases": [
+      "claude-sonnet-4"
+    ],
+    "entity_type": "model",
+    "category": [
+      "api_model_infra",
+      "chat_assistant"
+    ],
+    "operator": "Anthropic",
+    "country": "United States",
+    "status": "retired",
+    "current_state": "claude-sonnet-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.",
+    "ended_at": "2026-06-15",
+    "last_known_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "current_url_status": "live_verified",
+    "summary": "claude-sonnet-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000031",
+        "record_id": "atha_000027",
+        "date": "2026-06-15",
+        "type": "model_retired",
+        "title": "claude-sonnet-4-20250514 retired",
+        "description": "claude-sonnet-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.",
+        "evidence_ids": [
+          "atha_evidence_000032"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000032",
+        "record_id": "atha_000027",
+        "event_id": "atha_event_000031",
+        "title": "Model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+        "source_type": "official_docs",
+        "publisher": "Anthropic",
+        "accessed_at": "2026-12-14",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high",
+        "notes": "Official source excerpt: | claude-sonnet-4-20250514 | Retired | April 14, 2026 | June 15, 2026 |"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-14",
+    "known_unknowns": [
+      "Partner-operated platforms may have different retirement dates."
+    ]
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_retired"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-sonnet-4/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-sonnet-4.json"
+  }
+}
