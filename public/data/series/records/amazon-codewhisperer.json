@@ -1,0 +1,86 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "product",
+      "last_reviewed_at": "2026-12-14",
+      "operator": "Amazon Web Services",
+      "status": "merged"
+    },
+    "status": "merged"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2024-04-30",
+        "description": "The Amazon Q Developer release incorporated CodeWhisperer; the date marks the product transition, not the end of its core coding capabilities.",
+        "evidence_ids": [
+          "atha_evidence_810101"
+        ],
+        "id": "atha_event_810101",
+        "record_id": "atha_810101",
+        "title": "CodeWhisperer became part of Amazon Q Developer",
+        "type": "merger"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-14",
+        "event_id": "atha_event_810101",
+        "id": "atha_evidence_810101",
+        "publisher": "Amazon Web Services",
+        "record_id": "atha_810101",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "merger",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "Document history for the Amazon Q Developer User Guide",
+        "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/doc-history.html"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
+  "identity": {
+    "aliases": [
+      "CodeWhisperer"
+    ],
+    "name": "Amazon CodeWhisperer"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/amazon-codewhisperer.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_810101",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "amazon-codewhisperer"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/amazon-codewhisperer/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/amazon-codewhisperer.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/amazon-codewhisperer.json"
+  },
+  "verification": {
+    "build_commit": null,
+    "generated_at": "2026-12-14T13:38:47.822Z",
+    "last_reviewed_at": "2026-12-14"
+  }
+}

@@ -1,10 +1,21 @@
 {
-  "build_commit": "b7f71350717415e68621220d3c0e0253e81007e0",
+  "build_commit": null,
   "canonical_only": true,
-  "generated_at": "2026-12-14T11:36:25.674Z",
+  "generated_at": "2026-12-14T13:38:47.822Z",
   "object_type": "record_index",
-  "record_count": 35,
+  "record_count": 37,
   "records": [
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/amazon-codewhisperer/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/amazon-codewhisperer.json",
+      "name": "Amazon CodeWhisperer",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/amazon-codewhisperer.json",
+      "native_record_id": "atha_810101",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "amazon-codewhisperer",
+      "status": "merged"
+    },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000006",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-1-and-instant-models/",
@@ -389,6 +400,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-gpt-image-1-mini",
       "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810102",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-sora-web-app/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-sora-web-app.json",
+      "name": "OpenAI Sora web and app",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-sora-web-app.json",
+      "native_record_id": "atha_810102",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-sora-web-app",
+      "status": "shutdown"
     }
   ],
   "registry_id": "ai-tools-history-archive",

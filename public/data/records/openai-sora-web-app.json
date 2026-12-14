@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-14T13:38:47.822Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_810102",
+    "slug": "openai-sora-web-app",
+    "name": "OpenAI Sora web and app",
+    "aliases": [
+      "Sora",
+      "Sora app",
+      "sora.com"
+    ],
+    "entity_type": "product",
+    "category": [
+      "video_generation"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "shutdown",
+    "current_state": "OpenAI says the consumer Sora website and app were discontinued on April 26, 2026. The developer API had a separate lifecycle.",
+    "ended_at": "2026-04-26",
+    "last_known_url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "current_url_status": "live_verified",
+    "summary": "OpenAI discontinued the consumer interfaces for Sora video generation. This record covers only the Sora website and app, not its developer API or model endpoints.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_810102",
+        "record_id": "atha_810102",
+        "date": "2026-04-26",
+        "type": "shutdown",
+        "title": "The Sora web and app experiences ended",
+        "description": "OpenAI gives April 26, 2026 for the consumer web and app discontinuation and a distinct date for its developer API.",
+        "evidence_ids": [
+          "atha_evidence_810102"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_810102",
+        "record_id": "atha_810102",
+        "event_id": "atha_event_810102",
+        "title": "What to know about the Sora discontinuation",
+        "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+        "source_type": "official_support",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-12-14",
+        "supports": [
+          "shutdown",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-14",
+    "known_unknowns": []
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "shutdown"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-sora-web-app/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-sora-web-app.json"
+  }
+}
