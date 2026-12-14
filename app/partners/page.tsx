@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Dataset licensing and sponsorship',
-  description: 'Contact AI Tools History Archive about source-linked AI lifecycle datasets, research exports, and clearly labeled sponsorship opportunities.',
+  title: 'Custom AI lifecycle research and sponsorship',
+  description: 'See what a scoped AI product lifecycle research brief can cover: dated events, source links, and gaps for a defined tool list or category.',
   alternates: { canonical: '/partners/' }
 };
 
@@ -13,10 +13,10 @@ export default function PartnersPage() {
     <main className="section static-page">
       <div className="container narrow-container">
         <p className="kicker">Data access and partnerships</p>
-        <h1>Structured AI lifecycle data and sponsorship inquiries</h1>
+        <h1>Research AI product changes across a defined tool list</h1>
         <p className="lede small">
-          Explore public records first. Organizations can inquire about custom exports,
-          evidence-linked lifecycle research, or clearly identified sponsorship placements.
+          The public archive is free to browse. If you are writing a report or reviewing a market,
+          ask about a research brief scoped to a list of tools, a category, or a time period.
         </p>
         <section className="card static-card">
           <h2>Public information stays available</h2>
@@ -30,13 +30,14 @@ export default function PartnersPage() {
           </div>
         </section>
         <section className="card static-card">
-          <h2>Possible data services</h2>
+          <h2>What a custom brief can cover</h2>
           <p>
-            Ask about scoped research exports, normalization of historical events,
-            source verification, or organization-specific monitoring requirements.
-            Availability, delivery terms, and any price are discussed individually;
-            no paid feed or subscription is activated by visiting this page.
+            A brief can bring together dated shutdowns, acquisitions, rebrands, or model
+            retirements, with links to the public evidence and notes on what could not
+            be verified. The <a href="/records/openai-assistants-api/">Assistants API record</a> shows
+            how the archive separates dated events from sources.
           </p>
+          <p>Scope, availability, timing, and any price are discussed before any work is agreed.</p>
         </section>
         <section className="card static-card">
           <h2>Sponsorship principles</h2>
@@ -49,11 +50,12 @@ export default function PartnersPage() {
         <section className="card static-card">
           <h2>Contact</h2>
           <p>
-            Describe the dataset scope, intended use, or placement you are interested in.
-            This is an inquiry channel, not an order or payment page.
+            For a research brief, include the tools or category, the date range, and the
+            question you need to answer. Please do not share private documents or credentials.
+            This is an inquiry, not an order or payment page.
           </p>
           <a className="button" href={contact} target="_blank" rel="noopener noreferrer">
-            Send a partnership inquiry
+            Ask about a custom brief or sponsorship
           </a>
         </section>
       </div>
