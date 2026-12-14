@@ -21,7 +21,8 @@ const staticRoutes = [
   'glossary',
   'submit',
   'about',
-  'partners'
+  'partners',
+  'partners/transition-sample'
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
