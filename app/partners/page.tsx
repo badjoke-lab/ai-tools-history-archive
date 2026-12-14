@@ -30,14 +30,10 @@ export default function PartnersPage() {
           </div>
         </section>
         <section className="card static-card">
-          <h2>What a custom brief can cover</h2>
-          <p>
-            A brief can bring together dated shutdowns, acquisitions, rebrands, or model
-            retirements, with links to the public evidence and notes on what could not
-            be verified. The <a href="/records/openai-assistants-api/">Assistants API record</a> shows
-            how the archive separates dated events from sources.
-          </p>
-          <p>Scope, availability, timing, and any price are discussed before any work is agreed.</p>
+          <h2>One-time AI tool transition brief</h2>
+          <p><strong>Indicative pilot price: US$99 for up to three public AI tools or product surfaces.</strong> Receive an HTML brief and evidence CSV separating what ended, what moved into a successor, and what still needs account-level verification. Includes next steps for the workflows you describe.</p>
+          <p>Final price, scope and delivery date are confirmed before an order. No monitoring, account access, data recovery, or compliance certification is included.</p>
+          <div className="actions"><a className="button secondary" href="/partners/transition-sample/">Read the sample transition brief</a></div>
         </section>
         <section className="card static-card">
           <h2>Sponsorship principles</h2>
@@ -47,7 +43,7 @@ export default function PartnersPage() {
             evidence claim, or a change to the archive's factual history.
           </p>
         </section>
-        <section className="card static-card">
+        <section className="card static-card" id="contact">
           <h2>Contact</h2>
           <p>
             For a research brief, include the tools or category, the date range, and the
@@ -55,7 +51,7 @@ export default function PartnersPage() {
             This is an inquiry, not an order or payment page.
           </p>
           <a className="button" href={contact} target="_blank" rel="noopener noreferrer">
-            Ask about a custom brief or sponsorship
+            Request a transition brief quote or ask about sponsorship
           </a>
         </section>
       </div>
