@@ -43,6 +43,7 @@ export default function Home() {
             <div className="actions primary-actions">
               <a className="button" href="/records/">Browse records</a>
               <a className="button secondary" href="/events/">View timeline</a>
+              <a className="button secondary" href="/partners/">Ask about custom research</a>
             </div>
           </div>
 
