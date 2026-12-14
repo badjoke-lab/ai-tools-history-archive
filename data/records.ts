@@ -1421,5 +1421,305 @@ export const records: Record[] = [
     ],
     related_records: [],
     last_reviewed_at: '2026-12-14'
+  },
+  {
+    id: 'atha_000026',
+    slug: 'anthropic-claude-opus-4',
+    name: 'claude-opus-4-20250514',
+    aliases: [
+      'claude-opus-4'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'chat_assistant'
+    ],
+    operator: 'Anthropic',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'claude-opus-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.',
+    ended_at: '2026-06-15',
+    last_known_url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations',
+    current_url_status: 'live_verified',
+    summary: 'claude-opus-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000030',
+        record_id: 'atha_000026',
+        date: '2026-06-15',
+        type: 'model_retired',
+        title: 'claude-opus-4-20250514 retired',
+        description: 'claude-opus-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.',
+        evidence_ids: [
+          'atha_evidence_000031'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000031',
+        record_id: 'atha_000026',
+        event_id: 'atha_event_000030',
+        title: 'Model deprecations',
+        url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'Anthropic',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | claude-opus-4-20250514 | Retired | April 14, 2026 | June 15, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Partner-operated platforms may have different retirement dates.'
+    ]
+  },
+  {
+    id: 'atha_000027',
+    slug: 'anthropic-claude-sonnet-4',
+    name: 'claude-sonnet-4-20250514',
+    aliases: [
+      'claude-sonnet-4'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'chat_assistant'
+    ],
+    operator: 'Anthropic',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'claude-sonnet-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.',
+    ended_at: '2026-06-15',
+    last_known_url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations',
+    current_url_status: 'live_verified',
+    summary: 'claude-sonnet-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000031',
+        record_id: 'atha_000027',
+        date: '2026-06-15',
+        type: 'model_retired',
+        title: 'claude-sonnet-4-20250514 retired',
+        description: 'claude-sonnet-4-20250514 is explicitly listed as Retired by Anthropic on 2026-06-15, after deprecation on 2026-04-14. Scope: Anthropic-operated platforms.',
+        evidence_ids: [
+          'atha_evidence_000032'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000032',
+        record_id: 'atha_000027',
+        event_id: 'atha_event_000031',
+        title: 'Model deprecations',
+        url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'Anthropic',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | claude-sonnet-4-20250514 | Retired | April 14, 2026 | June 15, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Partner-operated platforms may have different retirement dates.'
+    ]
+  },
+  {
+    id: 'atha_000028',
+    slug: 'anthropic-claude-3-7-sonnet',
+    name: 'claude-3-7-sonnet-20250219',
+    aliases: [
+      'claude-3-7-sonnet'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'chat_assistant'
+    ],
+    operator: 'Anthropic',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'claude-3-7-sonnet-20250219 is explicitly listed as Retired by Anthropic on 2026-02-19, after deprecation on 2025-10-28. Scope: Anthropic-operated platforms.',
+    ended_at: '2026-02-19',
+    last_known_url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations',
+    current_url_status: 'live_verified',
+    summary: 'claude-3-7-sonnet-20250219 is explicitly listed as Retired by Anthropic on 2026-02-19, after deprecation on 2025-10-28. Scope: Anthropic-operated platforms.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000032',
+        record_id: 'atha_000028',
+        date: '2026-02-19',
+        type: 'model_retired',
+        title: 'claude-3-7-sonnet-20250219 retired',
+        description: 'claude-3-7-sonnet-20250219 is explicitly listed as Retired by Anthropic on 2026-02-19, after deprecation on 2025-10-28. Scope: Anthropic-operated platforms.',
+        evidence_ids: [
+          'atha_evidence_000033'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000033',
+        record_id: 'atha_000028',
+        event_id: 'atha_event_000032',
+        title: 'Model deprecations',
+        url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'Anthropic',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | claude-3-7-sonnet-20250219 | Retired | October 28, 2025 | February 19, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Partner-operated platforms may have different retirement dates.'
+    ]
+  },
+  {
+    id: 'atha_000029',
+    slug: 'anthropic-claude-3-5-haiku',
+    name: 'claude-3-5-haiku-20241022',
+    aliases: [
+      'claude-3-5-haiku'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'chat_assistant'
+    ],
+    operator: 'Anthropic',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'claude-3-5-haiku-20241022 is explicitly listed as Retired by Anthropic on 2026-02-19, after deprecation on 2025-12-19. Scope: Anthropic-operated platforms.',
+    ended_at: '2026-02-19',
+    last_known_url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations',
+    current_url_status: 'live_verified',
+    summary: 'claude-3-5-haiku-20241022 is explicitly listed as Retired by Anthropic on 2026-02-19, after deprecation on 2025-12-19. Scope: Anthropic-operated platforms.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000033',
+        record_id: 'atha_000029',
+        date: '2026-02-19',
+        type: 'model_retired',
+        title: 'claude-3-5-haiku-20241022 retired',
+        description: 'claude-3-5-haiku-20241022 is explicitly listed as Retired by Anthropic on 2026-02-19, after deprecation on 2025-12-19. Scope: Anthropic-operated platforms.',
+        evidence_ids: [
+          'atha_evidence_000034'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000034',
+        record_id: 'atha_000029',
+        event_id: 'atha_event_000033',
+        title: 'Model deprecations',
+        url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'Anthropic',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | claude-3-5-haiku-20241022 | Retired | December 19, 2025 | February 19, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Partner-operated platforms may have different retirement dates.'
+    ]
+  },
+  {
+    id: 'atha_000030',
+    slug: 'anthropic-claude-3-haiku',
+    name: 'claude-3-haiku-20240307',
+    aliases: [
+      'claude-3-haiku'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra',
+      'chat_assistant'
+    ],
+    operator: 'Anthropic',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'claude-3-haiku-20240307 is explicitly listed as Retired by Anthropic on 2026-04-20, after deprecation on 2026-02-19. Scope: Anthropic-operated platforms.',
+    ended_at: '2026-04-20',
+    last_known_url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations',
+    current_url_status: 'live_verified',
+    summary: 'claude-3-haiku-20240307 is explicitly listed as Retired by Anthropic on 2026-04-20, after deprecation on 2026-02-19. Scope: Anthropic-operated platforms.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000034',
+        record_id: 'atha_000030',
+        date: '2026-04-20',
+        type: 'model_retired',
+        title: 'claude-3-haiku-20240307 retired',
+        description: 'claude-3-haiku-20240307 is explicitly listed as Retired by Anthropic on 2026-04-20, after deprecation on 2026-02-19. Scope: Anthropic-operated platforms.',
+        evidence_ids: [
+          'atha_evidence_000035'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000035',
+        record_id: 'atha_000030',
+        event_id: 'atha_event_000034',
+        title: 'Model deprecations',
+        url: 'https://platform.claude.com/docs/en/about-claude/model-deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'Anthropic',
+        accessed_at: '2026-12-14',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | claude-3-haiku-20240307 | Retired | February 19, 2026 | April 20, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-14',
+    known_unknowns: [
+      'Partner-operated platforms may have different retirement dates.'
+    ]
   }
 ];
