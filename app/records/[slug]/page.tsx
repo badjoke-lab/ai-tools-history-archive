@@ -7,6 +7,17 @@ import { getAllRecords, getRecordBySlug } from '@/lib/records';
 
 const siteUrl = 'https://ai-tools-history-archive.pages.dev';
 
+const analysisPreviews: Record<string, { title: string; excerpt: string }> = {
+  'openai-sora-web-app': {
+    title: 'Replacing Sora for a storyboard deadline?',
+    excerpt: 'For a sample workload of 18 five-second attempts, Runway Standard with Gen-4.5 fits the initial pilot, not the full workload. The free example compares another option and estimates staff effort, with assumptions shown.'
+  },
+  'amazon-codewhisperer': {
+    title: 'Do your IDE instructions still work after the change?',
+    excerpt: 'Product integration does not prove your team still has the same access. Pilot the successor on one supported workstation and test the sign-in path, inline suggestions, and the setup steps a new teammate would follow.'
+  }
+};
+
 export function generateStaticParams() {
   return getAllRecords().map((record) => ({ slug: record.slug }));
 }
@@ -67,6 +78,7 @@ export default async function RecordDetailPage({ params }: { params: Promise<{ s
     );
   }
 
+  const preview = analysisPreviews[record.slug];
   const primaryEvidence = record.evidence[0];
   const relatedRecords = record.related_records
     .map((slug) => getRecordBySlug(slug))
@@ -198,6 +210,15 @@ export default async function RecordDetailPage({ params }: { params: Promise<{ s
                 <a href={`/records/${related.slug}/`} key={related.slug}>{related.name}</a>
               ) : null)}
             </div>
+          </section>
+        ) : null}
+
+        {preview ? (
+          <section className="card detail-card" aria-labelledby="analysis-preview-title">
+            <p className="kicker">Free analysis excerpt · paid review prepared to order</p>
+            <h2 id="analysis-preview-title">{preview.title}</h2>
+            <p>{preview.excerpt}</p>
+            <a className="button secondary" href={`/partners/transition-sample/?from=${encodeURIComponent(record.slug)}#${record.slug === 'openai-sora-web-app' ? 'storyboard-decision' : record.slug}`}>Read the related analysis and see pilot pricing</a>
           </section>
         ) : null}
 

@@ -33,16 +33,20 @@ export default function TransitionSamplePage() {
         <h1>AI tool transition brief: sample</h1>
         <p className="lede small">A shutdown and a product integration call for different decisions. This sample shows how a review turns public lifecycle evidence into a workflow handoff, without claiming access to a customer’s accounts.</p>
         {examples.map((item) => (
-          <section className="card static-card" key={item.record}>
+          <section className="card static-card" key={item.record} id={item.record}>
             <h2>{item.title}</h2>
             <p><strong>Example workflow:</strong> {item.workflow}</p>
             <p><strong>Verified change:</strong> {item.finding}</p>
             <p><strong>Next step:</strong> {item.action}</p>
+            {item.record === 'amazon-codewhisperer' ? (
+              <p><strong>Release gate:</strong> before changing onboarding for every developer, ask one new user to install the supported tooling, sign in through the team’s approved path, and reproduce the inline-suggestion workflow on a non-sensitive project. Track installation, identity and feature failures separately. No account behavior is verified by this sample.</p>
+            ) : null}
             <p><a href={`/records/${item.record}/`}>Archive record</a> · <a href={item.source}>Provider evidence</a></p>
+            <p><a href="#pilot-summary">See the pilot scope and price</a></p>
           </section>
         ))}
         <section className="card static-card">
-          <h2>Example decision: replace one storyboard workflow</h2>
+          <h2 id="storyboard-decision">Example decision: replace one storyboard workflow</h2>
           <p>Illustrative brief, not a customer case. A studio needs six five-second storyboard clips, budgeting three attempts per clip (18 attempts). It has local exports and edits outside the generation tool.</p>
           <ul>
             <li><strong>Adobe Firefly Standard:</strong> <a href="https://www.adobe.com/products/firefly/plans.html?loc=en_US">US list price US$9.99 per month</a> and up to 20 five-second videos under the advertised assumptions. Verify the chosen model, billing commitment, region, and rights. First pilot if the workflow already uses Adobe.</li>
@@ -50,12 +54,15 @@ export default function TransitionSamplePage() {
             <li><strong>Keep the existing editorial workflow:</strong> use local exports or storyboard stills as the deadline fallback. No new generation subscription is needed for this option; motion may not meet the original brief.</li>
           </ul>
           <p><strong>Migration effort:</strong> allow 3.5–7 staff hours for asset inventory, prompt recreation, clip checks and handoff. At an assumed US$60 per hour that is US$210–420 in labor, before tool fees, overages and taxes. This is an illustrative estimate, not measured customer work or the price of the brief.</p>
+          <p><a href="#pilot-summary">See the pilot scope and price</a></p>
           <p><strong>Business impact &amp; decision gate:</strong> the producer preserves the existing cut while the editor tests two replacement clips for matching aspect ratio and frame rate, import, and brand consistency. If either fails, use the editorial fallback for the next review rather than delaying it. Confirm commercial-use terms before client delivery.</p>
         </section>
-        <section className="card static-card">
+        <section className="card static-card" id="pilot-summary">
+          <h2>One-time review: US$99 indicative price</h2>
+          <p>Up to three public AI products or surfaces, with a tailored comparison, migration costs and evidence. The preview is ready to read; the customer-specific report is prepared to order. Private quote requests are not yet available.</p>
           <h2>What this does not verify</h2>
           <p>Actual account access, export success, contract rights, supported internal configurations, and the suitability of another vendor for your data are outside this sample.</p>
-          <div className="actions"><a className="button secondary" href="/transition-evidence-sample.csv" download>Download evidence sample (CSV)</a><a className="button" href="/partners/#contact">See scope and ask about availability</a></div>
+          <div className="actions"><a className="button secondary" href="/transition-evidence-sample.csv" download>Download evidence sample (CSV)</a><a className="button" href="/partners/#pilot-scope">See scope and US$99 pilot pricing</a></div>
         </section>
       </div>
     </main>
