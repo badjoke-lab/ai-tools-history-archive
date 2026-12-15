@@ -1,9 +1,9 @@
 {
-  "build_commit": null,
+  "build_commit": "c42929442df8327f7c854ad74172ced9b08dd547",
   "canonical_only": true,
-  "generated_at": "2026-12-14T13:38:47.822Z",
+  "generated_at": "2026-12-15T04:06:35.385Z",
   "object_type": "record_index",
-  "record_count": 37,
+  "record_count": 41,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -378,6 +378,50 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-gpt-4-and-gpt-4-turbo",
       "status": "model_discontinued"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000036",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5.json",
+      "name": "gpt-5",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5.json",
+      "native_record_id": "atha_000036",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000037",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-mini/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5-mini.json",
+      "name": "gpt-5-mini",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-mini.json",
+      "native_record_id": "atha_000037",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5-mini",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000038",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-nano/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5-nano.json",
+      "name": "gpt-5-nano",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-nano.json",
+      "native_record_id": "atha_000038",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5-nano",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000039",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-pro/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5-pro.json",
+      "name": "gpt-5-pro",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-pro.json",
+      "native_record_id": "atha_000039",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5-pro",
+      "status": "retired"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000032",
