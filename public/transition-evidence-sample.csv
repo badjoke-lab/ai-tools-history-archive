@@ -1,3 +1,4 @@
 tool,surface,event,event_date,next_check,provider_evidence
 OpenAI Sora,Consumer web and app,Discontinued,2026-04-26,Verify owner export access and existing backups,https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation
 Amazon CodeWhisperer,Coding assistant,Integrated into Amazon Q Developer,2024-04-30,Pilot IDE setup and verify organization access,https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/doc-history.html
+OpenAI Sora,Developer API,Discontinued on separate product timeline,2026-09-24,Do not use the API as the consumer replacement,https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation

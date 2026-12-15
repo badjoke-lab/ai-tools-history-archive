@@ -31,8 +31,8 @@ export default function PartnersPage() {
         </section>
         <section className="card static-card">
           <h2>One-time AI tool transition brief</h2>
-          <p><strong>Indicative pilot price: US$99 for up to three public AI tools or product surfaces.</strong> Receive an HTML brief and evidence CSV separating what ended, what moved into a successor, and what still needs account-level verification. Includes next steps for the workflows you describe.</p>
-          <p>Final price, scope and delivery date are confirmed before an order. No monitoring, account access, data recovery, or compliance certification is included.</p>
+          <p><strong>Indicative pilot price: US$99 for up to three public AI tools or product surfaces.</strong> Receive an HTML decision brief and evidence CSV: compare alternatives against your workflow, see estimated migration effort and operating costs with stated assumptions, and identify affected deliverables, owners, and go/no-go checks. We distinguish provider facts from estimates and account-level unknowns.</p>
+          <p>Final price, scope and delivery date are confirmed before an order. No monitoring, implementation, account access, data recovery, or compliance certification is included. Vendor costs are separate from the review price.</p>
           <div className="actions"><a className="button secondary" href="/partners/transition-sample/">Read the sample transition brief</a></div>
         </section>
         <section className="card static-card">
