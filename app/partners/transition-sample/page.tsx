@@ -10,7 +10,7 @@ const examples = [
   {
     title: 'OpenAI Sora web and app',
     workflow: 'An editorial team needs copies of clips it previously created.',
-    finding: 'Consumer web and app discontinued April 26, 2026. The developer API had a separate timeline and is not part of this finding.',
+    finding: 'Consumer web and app discontinued April 26, 2026. The separate developer API ended September 24, 2026, according to OpenAI. Neither is a replacement for the other.',
     action: 'Inventory existing local exports and review the provider’s remaining export instructions. If a clip is not already backed up, verify that the owning account can still export it; do not promise recovery or a fixed export window.',
     record: 'openai-sora-web-app',
     source: 'https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation'
@@ -41,6 +41,17 @@ export default function TransitionSamplePage() {
             <p><a href={`/records/${item.record}/`}>Archive record</a> · <a href={item.source}>Provider evidence</a></p>
           </section>
         ))}
+        <section className="card static-card">
+          <h2>Example decision: replace one storyboard workflow</h2>
+          <p>Illustrative brief, not a customer case. A studio needs six five-second storyboard clips, budgeting three attempts per clip (18 attempts). It has local exports and edits outside the generation tool.</p>
+          <ul>
+            <li><strong>Adobe Firefly Standard:</strong> <a href="https://www.adobe.com/products/firefly/plans.html?loc=en_US">US list price US$9.99 per month</a> and up to 20 five-second videos under the advertised assumptions. Verify the chosen model, billing commitment, region, and rights. First pilot if the workflow already uses Adobe.</li>
+            <li><strong>Runway Standard with Gen-4.5:</strong> <a href="https://runway.com/pricing">US$15 on monthly billing and 625 monthly credits</a>; <a href="https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work">60 credits per five seconds</a>. Ten whole attempts fit; 18 would need 1,080 credits before other usage. Suitable for a small pilot, not the full workload on that allocation.</li>
+            <li><strong>Keep the existing editorial workflow:</strong> use local exports or storyboard stills as the deadline fallback. No new generation subscription is needed for this option; motion may not meet the original brief.</li>
+          </ul>
+          <p><strong>Migration effort:</strong> allow 3.5–7 staff hours for asset inventory, prompt recreation, clip checks and handoff. At an assumed US$60 per hour that is US$210–420 in labor, before tool fees, overages and taxes. This is an illustrative estimate, not measured customer work or the price of the brief.</p>
+          <p><strong>Business impact &amp; decision gate:</strong> the producer preserves the existing cut while the editor tests two replacement clips for matching aspect ratio and frame rate, import, and brand consistency. If either fails, use the editorial fallback for the next review rather than delaying it. Confirm commercial-use terms before client delivery.</p>
+        </section>
         <section className="card static-card">
           <h2>What this does not verify</h2>
           <p>Actual account access, export success, contract rights, supported internal configurations, and the suitability of another vendor for your data are outside this sample.</p>
