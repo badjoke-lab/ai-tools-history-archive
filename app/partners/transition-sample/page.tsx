@@ -57,6 +57,20 @@ export default function TransitionSamplePage() {
           <p><a href="#pilot-summary">See the pilot scope and price</a></p>
           <p><strong>Business impact &amp; decision gate:</strong> the producer preserves the existing cut while the editor tests two replacement clips for matching aspect ratio and frame rate, import, and brand consistency. If either fails, use the editorial fallback for the next review rather than delaying it. Confirm commercial-use terms before client delivery.</p>
         </section>
+        <section className="card static-card" id="production-volume-example">
+          <h2>Free comparison excerpt: budget by accepted clip</h2>
+          <p>One US creator needs 80 accepted five-second clips per month. At four attempts per accepted clip, both alternatives must be evaluated against 320 attempts. This is a planning example, not a generation benchmark or a vendor quote.</p>
+          <table>
+            <caption>Same workload; verify contract and model before comparing prices</caption>
+            <thead><tr><th scope="col">Option</th><th scope="col">What changes the effective cost</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Runway</th><td>Count separately the attempts eligible for <a href="https://help.runwayml.com/hc/en-us/articles/54428296933011-Generating-in-Unlimited-Mode">Unlimited Mode</a> and those metered at the selected model rate.</td></tr>
+              <tr><th scope="row">Adobe Firefly</th><td>Check whether the selected video model is covered by the <a href="https://www.adobe.com/products/firefly/plans.html?country=US">plan</a> or metered; do not treat a partner model as the native Firefly Video Model.</td></tr>
+            </tbody>
+          </table>
+          <p>Price per accepted clip depends on retry rates and comparable output. Check cancellation costs, tool eligibility and usage rights before choosing. No clearance or identical quality is implied.</p>
+          <p><a href="#pilot-summary">See the review scope and pilot price</a></p>
+        </section>
         <section className="card static-card" id="pilot-summary">
           <h2>One-time review: US$99 indicative price</h2>
           <p>Up to three public AI products or surfaces, with a tailored comparison, migration costs and evidence. The preview is ready to read; the customer-specific report is prepared to order. Private quote requests are not yet available.</p>
