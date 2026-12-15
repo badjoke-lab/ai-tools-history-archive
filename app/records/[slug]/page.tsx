@@ -10,7 +10,7 @@ const siteUrl = 'https://ai-tools-history-archive.pages.dev';
 const analysisPreviews: Record<string, { title: string; excerpt: string }> = {
   'openai-sora-web-app': {
     title: 'Replacing Sora for a storyboard deadline?',
-    excerpt: 'For a sample workload of 18 five-second attempts, Runway Standard with Gen-4.5 fits the initial pilot, not the full workload. The free example compares another option and estimates staff effort, with assumptions shown.'
+    excerpt: 'For a sample workload of 18 five-second attempts, Runway Standard with Gen-4.5 fits the initial pilot, not the full workload. The free example compares another option and estimates staff effort. A second example shows how a 320-attempt workload changes the comparison.'
   },
   'amazon-codewhisperer': {
     title: 'Do your IDE instructions still work after the change?',
