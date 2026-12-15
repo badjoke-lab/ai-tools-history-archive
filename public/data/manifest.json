@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T13:38:47.822Z",
+  "generated_at": "2026-12-15T04:06:35.385Z",
   "canonical_only": true,
   "project_id": "atha",
   "registry_type": "ai_tool_lifecycle_history",
   "record_counts": {
-    "records": 37,
-    "events": 41,
-    "evidence": 42
+    "records": 41,
+    "events": 45,
+    "evidence": 46
   },
   "source_of_truth": "data/records.ts",
   "public_files": {
@@ -18,7 +18,7 @@
   },
   "record_level": {
     "enabled": true,
-    "record_count": 37,
+    "record_count": 41,
     "route_template": "/data/records/{slug}.json",
     "human_route_template": "/records/{slug}/"
   },

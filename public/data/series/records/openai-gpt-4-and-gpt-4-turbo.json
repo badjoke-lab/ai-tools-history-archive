@@ -100,8 +100,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-and-gpt-4-turbo.json"
   },
   "verification": {
-    "build_commit": null,
-    "generated_at": "2026-12-14T13:38:47.822Z",
+    "build_commit": "c42929442df8327f7c854ad74172ced9b08dd547",
+    "generated_at": "2026-12-15T04:06:35.385Z",
     "last_reviewed_at": "2026-12-01"
   }
 }
