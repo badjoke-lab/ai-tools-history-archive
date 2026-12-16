@@ -3,10 +3,10 @@
 Evidence-backed lifecycle registry for AI tools, services, products, APIs, models, features, and hardware.
 
 Canonical only: true
-Records: 47
-Events: 51
-Evidence: 52
-Generated: 2026-12-16T12:55:06.518Z
+Records: 50
+Events: 54
+Evidence: 55
+Generated: 2026-12-16T21:57:18.567Z
 
 Machine-readable files:
 - https://ai-tools-history-archive.pages.dev/version.json

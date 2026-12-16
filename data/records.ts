@@ -2711,5 +2711,178 @@ export const records: Record[] = [
     known_unknowns: [
       'Scope is standard API; dedicated capacity may differ.'
     ]
+  },
+  {
+    id: 'atha_000046',
+    slug: 'openai-o4-mini',
+    name: 'o4-mini',
+    aliases: [
+      'o4-mini-2025-04-16'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists o4-mini-2025-04-16, o4-mini in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    ended_at: '2026-10-23',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists o4-mini-2025-04-16, o4-mini in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000050',
+        record_id: 'atha_000046',
+        date: '2026-10-23',
+        type: 'model_retired',
+        title: 'o4-mini standard API shutdown',
+        description: 'OpenAI lists o4-mini-2025-04-16, o4-mini in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000051'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000051',
+        record_id: 'atha_000046',
+        event_id: 'atha_event_000050',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-16',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 23, 2026**                                                                             | `o4-mini-2025-04-16`, `o4-mini`                                                                                                                                                                       | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-16',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000047',
+    slug: 'openai-gpt-5-4-cyber',
+    name: 'gpt-5.4-cyber',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-5.4-cyber in its past API deprecations, with a shutdown date of 2026-10-01 and notice date 2026-09-11. Scope: standard OpenAI API.',
+    ended_at: '2026-10-01',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-5.4-cyber in its past API deprecations, with a shutdown date of 2026-10-01 and notice date 2026-09-11. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000051',
+        record_id: 'atha_000047',
+        date: '2026-10-01',
+        type: 'model_retired',
+        title: 'gpt-5.4-cyber standard API shutdown',
+        description: 'OpenAI lists gpt-5.4-cyber in its past API deprecations, with a shutdown date of 2026-10-01 and notice date 2026-09-11. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000052'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000052',
+        record_id: 'atha_000047',
+        event_id: 'atha_event_000051',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-16',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 1, 2026**                                                                              | <a id="2026-09-11-gpt-54-cyber"></a>`gpt-5.4-cyber`                                                                                                                                             | The most capable cyber model available to you.                                                        | Sep 11, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-16',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000048',
+    slug: 'openai-gpt-3-5-turbo-instruct',
+    name: 'gpt-3.5-turbo-instruct',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-3.5-turbo-instruct in its past API deprecations, with a shutdown date of 2026-09-28 and notice date 2025-09-26. Scope: standard OpenAI API.',
+    ended_at: '2026-09-28',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-3.5-turbo-instruct in its past API deprecations, with a shutdown date of 2026-09-28 and notice date 2025-09-26. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000052',
+        record_id: 'atha_000048',
+        date: '2026-09-28',
+        type: 'model_retired',
+        title: 'gpt-3.5-turbo-instruct standard API shutdown',
+        description: 'OpenAI lists gpt-3.5-turbo-instruct in its past API deprecations, with a shutdown date of 2026-09-28 and notice date 2025-09-26. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000053'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000053',
+        record_id: 'atha_000048',
+        event_id: 'atha_event_000052',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-16',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Sep 28, 2026**                                                                             | <a id="2025-09-26-legacy-gpt-model-snapshots"></a>`gpt-3.5-turbo-instruct`                                                                                                                      | `gpt-5.6-terra`                                                                                       | Sep 26, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-16',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
   }
 ];

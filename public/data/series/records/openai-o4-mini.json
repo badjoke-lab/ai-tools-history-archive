@@ -1,0 +1,87 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-16",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-10-23",
+        "description": "OpenAI lists o4-mini-2025-04-16, o4-mini in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000051"
+        ],
+        "id": "atha_event_000050",
+        "record_id": "atha_000046",
+        "title": "o4-mini standard API shutdown",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-16",
+        "event_id": "atha_event_000050",
+        "id": "atha_evidence_000051",
+        "notes": "Official source excerpt: | **Oct 23, 2026**                                                                             | `o4-mini-2025-04-16`, `o4-mini`                                                                                                                                                                       | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |",
+        "publisher": "OpenAI",
+        "record_id": "atha_000046",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000046",
+  "identity": {
+    "aliases": [
+      "o4-mini-2025-04-16"
+    ],
+    "name": "o4-mini"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-o4-mini.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000046",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-o4-mini"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-o4-mini/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-o4-mini.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-o4-mini.json"
+  },
+  "verification": {
+    "build_commit": "37190cd6133734542f86aa91727ea4caa0ef38a0",
+    "generated_at": "2026-12-16T21:57:18.567Z",
+    "last_reviewed_at": "2026-12-16"
+  }
+}
