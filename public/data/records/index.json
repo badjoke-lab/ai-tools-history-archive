@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T04:06:35.385Z",
+  "generated_at": "2026-12-16T12:55:06.518Z",
   "canonical_only": true,
-  "record_count": 41,
+  "record_count": 47,
   "records": [
     {
       "id": "atha_810101",
@@ -335,6 +335,17 @@
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-dall-e-models.json"
     },
     {
+      "id": "atha_000045",
+      "slug": "openai-ft-o4-mini-2025-04-16",
+      "name": "ft-o4-mini-2025-04-16",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-ft-o4-mini-2025-04-16/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-ft-o4-mini-2025-04-16.json"
+    },
+    {
       "id": "atha_000034",
       "slug": "openai-gpt-3-5-turbo-0125",
       "name": "gpt-3.5-turbo-0125",
@@ -377,6 +388,17 @@
       "last_reviewed_at": "2026-12-01",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-and-gpt-4-turbo/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-and-gpt-4-turbo.json"
+    },
+    {
+      "id": "atha_000041",
+      "slug": "openai-gpt-4o-2024-05-13",
+      "name": "gpt-4o-2024-05-13",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-2024-05-13/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-2024-05-13.json"
     },
     {
       "id": "atha_000036",
@@ -423,6 +445,17 @@
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-pro.json"
     },
     {
+      "id": "atha_000042",
+      "slug": "openai-gpt-image-1",
+      "name": "gpt-image-1",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1.json"
+    },
+    {
       "id": "atha_000032",
       "slug": "openai-gpt-image-1-5",
       "name": "gpt-image-1.5",
@@ -443,6 +476,39 @@
       "last_reviewed_at": "2026-12-14",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1-mini/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1-mini.json"
+    },
+    {
+      "id": "atha_000043",
+      "slug": "openai-o1-pro",
+      "name": "o1-pro",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o1-pro/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o1-pro.json"
+    },
+    {
+      "id": "atha_000044",
+      "slug": "openai-o3-mini",
+      "name": "o3-mini",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o3-mini/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-mini.json"
+    },
+    {
+      "id": "atha_000040",
+      "slug": "openai-o3-pro",
+      "name": "o3-pro",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o3-pro/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-pro.json"
     },
     {
       "id": "atha_810102",

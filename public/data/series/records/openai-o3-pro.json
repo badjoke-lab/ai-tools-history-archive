@@ -1,0 +1,87 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-16",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-12-11",
+        "description": "OpenAI lists o3-pro, o3-pro-2025-06-10 in its past API deprecations, with a shutdown date of 2026-12-11 and notice date 2026-06-11. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000045"
+        ],
+        "id": "atha_event_000044",
+        "record_id": "atha_000040",
+        "title": "o3-pro standard API shutdown",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-16",
+        "event_id": "atha_event_000044",
+        "id": "atha_evidence_000045",
+        "notes": "Official source excerpt: | **Dec 11, 2026**                                                                             | `o3-pro`, `o3-pro-2025-06-10`                                                                                                                                                                         | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API                                            | Jun 11, 2026 |",
+        "publisher": "OpenAI",
+        "record_id": "atha_000040",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000040",
+  "identity": {
+    "aliases": [
+      "o3-pro-2025-06-10"
+    ],
+    "name": "o3-pro"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-pro.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000040",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-o3-pro"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-o3-pro/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-o3-pro.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-pro.json"
+  },
+  "verification": {
+    "build_commit": "71ba6edace167cda445bb5c873b2500f99907a71",
+    "generated_at": "2026-12-16T12:55:06.518Z",
+    "last_reviewed_at": "2026-12-16"
+  }
+}

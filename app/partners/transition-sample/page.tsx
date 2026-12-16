@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   alternates: { canonical: '/partners/transition-sample/' }
 };
 
+const quoteLinks = {
+  'openai-sora-web-app': 'https://docs.google.com/forms/d/e/1FAIpQLSfhYReFmg6-o6YUM6F8f_6z6UuVdcA1ZuAevmOn8gDHrUby7Q/viewform?usp=pp_url&entry.451968481=AI%20Tools%20History%20Archive&entry.1173713240=openai-sora-web-app',
+  'amazon-codewhisperer': 'https://docs.google.com/forms/d/e/1FAIpQLSfhYReFmg6-o6YUM6F8f_6z6UuVdcA1ZuAevmOn8gDHrUby7Q/viewform?usp=pp_url&entry.451968481=AI%20Tools%20History%20Archive&entry.1173713240=amazon-codewhisperer'
+} as const;
+const directQuote = 'https://docs.google.com/forms/d/e/1FAIpQLSfhYReFmg6-o6YUM6F8f_6z6UuVdcA1ZuAevmOn8gDHrUby7Q/viewform?usp=pp_url&entry.451968481=AI%20Tools%20History%20Archive&entry.1173713240=ai-preview-direct';
+
 const examples = [
   {
     title: 'OpenAI Sora web and app',
@@ -42,7 +48,7 @@ export default function TransitionSamplePage() {
               <p><strong>Release gate:</strong> before changing onboarding for every developer, ask one new user to install the supported tooling, sign in through the team’s approved path, and reproduce the inline-suggestion workflow on a non-sensitive project. Track installation, identity and feature failures separately. No account behavior is verified by this sample.</p>
             ) : null}
             <p><a href={`/records/${item.record}/`}>Archive record</a> · <a href={item.source}>Provider evidence</a></p>
-            <p><a href="#pilot-summary">See the pilot scope and price</a></p>
+            <p><a href="#pilot-summary">See the pilot scope and price</a> · <a href={quoteLinks[item.record]} target="_blank" rel="noopener noreferrer">Request a private quote</a></p>
           </section>
         ))}
         <section className="card static-card">
@@ -73,10 +79,10 @@ export default function TransitionSamplePage() {
         </section>
         <section className="card static-card" id="pilot-summary">
           <h2>One-time review: US$99 indicative price</h2>
-          <p>Up to three public AI products or surfaces, with a tailored comparison, migration costs and evidence. The preview is ready to read; the customer-specific report is prepared to order. Private quote requests are not yet available.</p>
+          <p>Up to three public AI products or surfaces, with a tailored comparison, migration costs and evidence. The preview is ready to read; the customer-specific report is prepared to order. The private form requests a quote only and does not take payment. Share only public product names and non-sensitive requirements. If you are expecting a reply, check your spam folder.</p>
           <h2>What this does not verify</h2>
           <p>Actual account access, export success, contract rights, supported internal configurations, and the suitability of another vendor for your data are outside this sample.</p>
-          <div className="actions"><a className="button secondary" href="/transition-evidence-sample.csv" download>Download evidence sample (CSV)</a><a className="button" href="/partners/#pilot-scope">See scope and US$99 pilot pricing</a></div>
+          <div className="actions"><a className="button secondary" href="/transition-evidence-sample.csv" download>Download evidence sample (CSV)</a><a className="button" href="/partners/#pilot-scope">See scope and US$99 pilot pricing</a><a className="button" href={directQuote} target="_blank" rel="noopener noreferrer">Request a private quote</a></div>
         </section>
       </div>
     </main>

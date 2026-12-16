@@ -80,8 +80,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-ai-text-classifier.json"
   },
   "verification": {
-    "build_commit": "c42929442df8327f7c854ad74172ced9b08dd547",
-    "generated_at": "2026-12-15T04:06:35.385Z",
+    "build_commit": "71ba6edace167cda445bb5c873b2500f99907a71",
+    "generated_at": "2026-12-16T12:55:06.518Z",
     "last_reviewed_at": "2026-06-05"
   }
 }
