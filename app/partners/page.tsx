@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/partners/' }
 };
 
-const contact = 'https://github.com/badjoke-lab/ai-tools-history-archive/issues/new?title=Transition%20brief%20availability';
+const contact = 'https://docs.google.com/forms/d/e/1FAIpQLSfhYReFmg6-o6YUM6F8f_6z6UuVdcA1ZuAevmOn8gDHrUby7Q/viewform?usp=pp_url&entry.451968481=AI%20Tools%20History%20Archive&entry.1173713240=ai-preview-direct';
 
 export default function PartnersPage() {
   return (
@@ -46,10 +46,10 @@ export default function PartnersPage() {
         <section className="card static-card" id="contact">
           <h2>Contact</h2>
           <p>
-            Private quote requests are temporarily unavailable. You can ask about availability in a public GitHub issue. Do not include a client tool list, contact details, private documents, or credentials.
+            Use the private form to request a quote, not to place an order or make a payment. Share only public product names and non-sensitive requirements. Do not post contact details or project information in public GitHub issues. If you are expecting a reply, check your spam folder.
           </p>
           <a className="button" href={contact} target="_blank" rel="noopener noreferrer">
-            Ask on GitHub (public)
+            Request a private quote
           </a>
         </section>
       </div>
