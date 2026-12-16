@@ -171,8 +171,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-assistants-api.json"
   },
   "verification": {
-    "build_commit": "6a1b4ab33cbfbb3bcc034b55442d459879a081be",
-    "generated_at": "2026-12-16T01:37:05.707Z",
+    "build_commit": "71ba6edace167cda445bb5c873b2500f99907a71",
+    "generated_at": "2026-12-16T12:55:06.518Z",
     "last_reviewed_at": "2026-12-01"
   }
 }

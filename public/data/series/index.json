@@ -1,9 +1,9 @@
 {
-  "build_commit": "6a1b4ab33cbfbb3bcc034b55442d459879a081be",
+  "build_commit": "71ba6edace167cda445bb5c873b2500f99907a71",
   "canonical_only": true,
-  "generated_at": "2026-12-16T01:37:05.707Z",
+  "generated_at": "2026-12-16T12:55:06.518Z",
   "object_type": "record_index",
-  "record_count": 44,
+  "record_count": 47,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -336,6 +336,17 @@
       "status": "deprecated"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000045",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-ft-o4-mini-2025-04-16/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-ft-o4-mini-2025-04-16.json",
+      "name": "ft-o4-mini-2025-04-16",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-ft-o4-mini-2025-04-16.json",
+      "native_record_id": "atha_000045",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-ft-o4-mini-2025-04-16",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000034",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-5-turbo-0125/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-3-5-turbo-0125.json",
@@ -465,6 +476,28 @@
       "native_record_id": "atha_000031",
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-gpt-image-1-mini",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000043",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o1-pro/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-o1-pro.json",
+      "name": "o1-pro",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o1-pro.json",
+      "native_record_id": "atha_000043",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-o1-pro",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000044",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o3-mini/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-o3-mini.json",
+      "name": "o3-mini",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-mini.json",
+      "native_record_id": "atha_000044",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-o3-mini",
       "status": "retired"
     },
     {
