@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T12:55:06.518Z",
+  "generated_at": "2026-12-16T21:57:18.567Z",
   "canonical_only": true,
-  "record_count": 47,
+  "record_count": 50,
   "records": [
     {
       "id": "atha_810101",
@@ -357,6 +357,17 @@
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-5-turbo-0125.json"
     },
     {
+      "id": "atha_000048",
+      "slug": "openai-gpt-3-5-turbo-instruct",
+      "name": "gpt-3.5-turbo-instruct",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-5-turbo-instruct/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-5-turbo-instruct.json"
+    },
+    {
       "id": "atha_000004",
       "slug": "openai-gpt-3-base-models",
       "name": "OpenAI GPT-3 base models",
@@ -410,6 +421,17 @@
       "last_reviewed_at": "2026-12-15",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5.json"
+    },
+    {
+      "id": "atha_000047",
+      "slug": "openai-gpt-5-4-cyber",
+      "name": "gpt-5.4-cyber",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-4-cyber/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-4-cyber.json"
     },
     {
       "id": "atha_000037",
@@ -509,6 +531,17 @@
       "last_reviewed_at": "2026-12-16",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o3-pro/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-pro.json"
+    },
+    {
+      "id": "atha_000046",
+      "slug": "openai-o4-mini",
+      "name": "o4-mini",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-16",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o4-mini/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o4-mini.json"
     },
     {
       "id": "atha_810102",

@@ -80,8 +80,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-pro.json"
   },
   "verification": {
-    "build_commit": "71ba6edace167cda445bb5c873b2500f99907a71",
-    "generated_at": "2026-12-16T12:55:06.518Z",
+    "build_commit": "37190cd6133734542f86aa91727ea4caa0ef38a0",
+    "generated_at": "2026-12-16T21:57:18.567Z",
     "last_reviewed_at": "2026-12-16"
   }
 }
