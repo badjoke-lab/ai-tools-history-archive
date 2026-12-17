@@ -22,7 +22,8 @@ const staticRoutes = [
   'submit',
   'about',
   'partners',
-  'partners/transition-sample'
+  'partners/transition-sample',
+  'accepted-cut-calculator'
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
