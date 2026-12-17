@@ -219,6 +219,9 @@ export default async function RecordDetailPage({ params }: { params: Promise<{ s
             <h2 id="analysis-preview-title">{preview.title}</h2>
             <p>{preview.excerpt}</p>
             <a className="button secondary" href={`/partners/transition-sample/?from=${encodeURIComponent(record.slug)}#${record.slug === 'openai-sora-web-app' ? 'storyboard-decision' : record.slug}`}>Read the related analysis and see pilot pricing</a>
+            {record.slug === 'openai-sora-web-app' ? (
+              <p><a href="/accepted-cut-calculator/">Estimate the cost per accepted clip</a> before choosing a replacement for a storyboard workflow. Inputs stay in this browser.</p>
+            ) : null}
           </section>
         ) : null}
 
