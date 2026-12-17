@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'AI tool transition brief: sample',
-  description: 'An example of the evidence and workflow decisions in a scoped AI tool transition brief.',
+  description: 'AI tool migration brief examples: compare alternatives, estimate AI video cost per accepted clip, and check export, format, and workflow risks.',
   alternates: { canonical: '/partners/transition-sample/' }
 };
 
@@ -65,16 +65,25 @@ export default function TransitionSamplePage() {
         </section>
         <section className="card static-card" id="production-volume-example">
           <h2>Free comparison excerpt: budget by accepted clip</h2>
+          <p><a href="/accepted-cut-calculator/">Calculate the cost of your own accepted clips</a> with your generation attempts, acceptance rate and editing time.</p>
           <p>One US creator needs 80 accepted five-second clips per month. At four attempts per accepted clip, both alternatives must be evaluated against 320 attempts. This is a planning example, not a generation benchmark or a vendor quote.</p>
           <table>
             <caption>Same workload; verify contract and model before comparing prices</caption>
             <thead><tr><th scope="col">Option</th><th scope="col">What changes the effective cost</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Runway</th><td>Count separately the attempts eligible for <a href="https://help.runwayml.com/hc/en-us/articles/54428296933011-Generating-in-Unlimited-Mode">Unlimited Mode</a> and those metered at the selected model rate.</td></tr>
+              <tr><th scope="row">Runway Max (web)</th><td><a href="https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5">Gen-4.5 uses 12 credits per second</a>: a five-second attempt uses 60 credits, so 320 attempts require 19,200 credits. The <a href="https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max">Max monthly allowance of 9,500 credits</a> covers 158 whole attempts, leaving a nominal gap of 9,700 credits before rollover, extra credits, or other usage. Max has no Explore Mode.</td></tr>
               <tr><th scope="row">Adobe Firefly</th><td>Check whether the selected video model is covered by the <a href="https://www.adobe.com/products/firefly/plans.html?country=US">plan</a> or metered; do not treat a partner model as the native Firefly Video Model.</td></tr>
             </tbody>
           </table>
-          <p>Price per accepted clip depends on retry rates and comparable output. Check cancellation costs, tool eligibility and usage rights before choosing. No clearance or identical quality is implied.</p>
+          <p>The <a href="https://help.runwayml.com/hc/en-us/articles/18053095835795-Unlimited-plan-details-Legacy">legacy Unlimited subscription</a> is moving to Max in stages from December 1, 2026. Runway describes the slower, no-credit legacy option as Unlimited Mode and also uses Explore Mode in its instructions and FAQ. Do not count them as two allowances: check what the specific account and tool display. The legacy plan includes 2,250 credits for credit-priced work; Credits Mode is faster and has higher limits. Veo 3 and 3.1 require credits. The figures above are only for credit-priced five-second Gen-4.5 jobs on Max web, not the API, enterprise terms, longer clips or other models.</p>
+          <h3>Calculate AI video cost per usable clip before switching</h3>
+          <ol>
+            <li>Pick one repeatable shot type and write down duration, aspect ratio, codec and the checks an editor must pass. A generated preview is not yet an accepted cut.</li>
+            <li>Count accepted outputs, rejected outputs, failed jobs and policy blocks separately. Check which attempts were billed, and include the time spent preparing prompts, sorting takes and reworking failed shots.</li>
+            <li>Divide the sum of verified charges and labor by accepted cuts. List one-off migration costs separately. If no cut passes or a material rate is unknown, leave the all-in number unknown.</li>
+          </ol>
+          <p><strong>Worked example (illustrative):</strong> 24 attempts yield six accepted cuts. If 18 attempts cost US$0.50 each and handling took 45 minutes at US$60 per hour, usage and labor total US$54, or US$9 per accepted cut before subscriptions, taxes or switching costs. The 50-cent assumption is not a vendor rate.</p>
+          <p>When replacing a video generator, compare the same delivery specification first. <a href="https://docs.dev.runwayml.com/guides/pricing/">Runway developer API pricing</a> is separate from its web subscription; <a href="https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html">Adobe's model and format credit table</a> lists consumption, not a customer’s dollar cost. If your preferred tool fails a required import or usage-rights check, keep locally exported material or stills as a deadline fallback.</p>
           <p><a href="#pilot-summary">See the review scope and pilot price</a></p>
         </section>
         <section className="card static-card" id="pilot-summary">
