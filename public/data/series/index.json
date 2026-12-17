@@ -1,9 +1,9 @@
 {
-  "build_commit": "37190cd6133734542f86aa91727ea4caa0ef38a0",
+  "build_commit": "8ce2f909ac9aab735f9d58f3ee0d5d8913dabeeb",
   "canonical_only": true,
-  "generated_at": "2026-12-16T21:57:18.567Z",
+  "generated_at": "2026-12-17T03:34:31.186Z",
   "object_type": "record_index",
-  "record_count": 50,
+  "record_count": 53,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -314,6 +314,17 @@
       "status": "api_discontinued"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000049",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-babbage-002/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-babbage-002.json",
+      "name": "babbage-002",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-babbage-002.json",
+      "native_record_id": "atha_000049",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-babbage-002",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000033",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-image-latest/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-chatgpt-image-latest.json",
@@ -421,6 +432,28 @@
       "native_record_id": "atha_000036",
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-gpt-5",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000050",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-2-chat-latest/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5-2-chat-latest.json",
+      "name": "gpt-5.2-chat-latest",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-2-chat-latest.json",
+      "native_record_id": "atha_000050",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5-2-chat-latest",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000051",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-3-chat-latest/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5-3-chat-latest.json",
+      "name": "gpt-5.3-chat-latest",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-3-chat-latest.json",
+      "native_record_id": "atha_000051",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5-3-chat-latest",
       "status": "retired"
     },
     {

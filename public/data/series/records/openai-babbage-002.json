@@ -1,0 +1,85 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-17",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-09-28",
+        "description": "OpenAI lists babbage-002 in its past API deprecations, with a shutdown date of 2026-09-28 and notice date 2025-09-26. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000054"
+        ],
+        "id": "atha_event_000053",
+        "record_id": "atha_000049",
+        "title": "babbage-002 standard API shutdown",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-17",
+        "event_id": "atha_event_000053",
+        "id": "atha_evidence_000054",
+        "notes": "Official source excerpt: | **Sep 28, 2026**                                                                             | `babbage-002`                                                                                                                                                                                         | `gpt-5.6-terra`                                                                                       | Sep 26, 2025 |",
+        "publisher": "OpenAI",
+        "record_id": "atha_000049",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000049",
+  "identity": {
+    "aliases": [],
+    "name": "babbage-002"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-babbage-002.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000049",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-babbage-002"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-babbage-002/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-babbage-002.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-babbage-002.json"
+  },
+  "verification": {
+    "build_commit": "8ce2f909ac9aab735f9d58f3ee0d5d8913dabeeb",
+    "generated_at": "2026-12-17T03:34:31.186Z",
+    "last_reviewed_at": "2026-12-17"
+  }
+}
