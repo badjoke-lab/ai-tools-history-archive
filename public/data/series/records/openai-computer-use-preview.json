@@ -80,8 +80,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-computer-use-preview.json"
   },
   "verification": {
-    "build_commit": "53f8280fa16d59982eca25d92f08c28b6ec08799",
-    "generated_at": "2026-12-17T10:37:41.883Z",
+    "build_commit": "f24a0f307e64e6a17b3a23835ff0429f22b7a42d",
+    "generated_at": "2026-12-17T17:21:31.325Z",
     "last_reviewed_at": "2026-12-17"
   }
 }
