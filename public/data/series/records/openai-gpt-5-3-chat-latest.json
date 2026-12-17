@@ -78,8 +78,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-3-chat-latest.json"
   },
   "verification": {
-    "build_commit": "8ce2f909ac9aab735f9d58f3ee0d5d8913dabeeb",
-    "generated_at": "2026-12-17T03:34:31.186Z",
+    "build_commit": "53f8280fa16d59982eca25d92f08c28b6ec08799",
+    "generated_at": "2026-12-17T10:37:41.883Z",
     "last_reviewed_at": "2026-12-17"
   }
 }
