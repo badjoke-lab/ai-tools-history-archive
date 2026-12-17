@@ -76,6 +76,7 @@ export default function TransitionSamplePage() {
           </table>
           <p>The <a href="https://help.runwayml.com/hc/en-us/articles/18053095835795-Unlimited-plan-details-Legacy">legacy Unlimited subscription</a> is moving to Max in stages from December 1, 2026. Runway describes the slower, no-credit legacy option as Unlimited Mode and also uses Explore Mode in its instructions and FAQ. Do not count them as two allowances: check what the specific account and tool display. The legacy plan includes 2,250 credits for credit-priced work; Credits Mode is faster and has higher limits. Veo 3 and 3.1 require credits. The figures above are only for credit-priced five-second Gen-4.5 jobs on Max web, not the API, enterprise terms, longer clips or other models.</p>
           <h3>Calculate AI video cost per usable clip before switching</h3>
+          <p><a href="/accepted-cut-calculator/">Use the free browser-local accepted clip cost calculator</a>.</p>
           <ol>
             <li>Pick one repeatable shot type and write down duration, aspect ratio, codec and the checks an editor must pass. A generated preview is not yet an accepted cut.</li>
             <li>Count accepted outputs, rejected outputs, failed jobs and policy blocks separately. Check which attempts were billed, and include the time spent preparing prompts, sorting takes and reworking failed shots.</li>

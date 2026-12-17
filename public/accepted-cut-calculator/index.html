@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI video cost per accepted clip calculator | AI Tools History Archive</title>
+<meta name="description" content="Estimate generation and editing costs per accepted AI video clip. Free browser-local calculator, no account required.">
+<link rel="canonical" href="https://ai-tools-history-archive.pages.dev/accepted-cut-calculator/">
+<script src="./calculator.js" defer></script></head><body><main>
+<h1>AI video cost per accepted clip</h1>
+<p>Use the same output requirements and acceptance checklist for each option. Values stay in this page and are not saved or sent. Leave unknown fields blank; enter zero only if verified.</p>
+<p><label for="attempts">Total attempts</label> <input id="attempts" type="number" min="0" max="1000000" step="1"></p>
+<p><label for="rate">Acceptance rate (%)</label> <input id="rate" type="number" min="0" max="100" step="0.01"></p>
+<p><label for="fee">Average generation fee per attempt across all attempts (USD)</label> <input id="fee" type="number" min="0" max="1000000" step="0.01"></p>
+<p><label for="minutes">Total editing and review time across all attempts (minutes)</label> <input id="minutes" type="number" min="0" max="1000000" step="0.01"></p>
+<p><label for="labor">Labor cost per hour (USD, optional)</label> <input id="labor" type="number" min="0" max="1000000" step="0.01"></p>
+<p><button id="example" type="button">Load a fictional example</button> <button id="clear" type="button">Clear</button></p>
+<output id="result" aria-live="polite" for="attempts rate fee minutes labor">Waiting for inputs.</output>
+<p>Expected accepted clips can be fractional. Generation fees exclude subscriptions, taxes, storage and migration. If labor is blank, a generation-only estimate can still be shown; it is not an all-in estimate.</p>
+<p><a href="/partners/transition-sample/#production-volume-example">See the migration checklist and scoped review</a> · <a href="/">Archive home</a></p>
+</main></body></html>
