@@ -1,0 +1,85 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-17",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-07-23",
+        "description": "OpenAI lists gpt-4o-search-preview-2025-03-11 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000059"
+        ],
+        "id": "atha_event_000058",
+        "record_id": "atha_000054",
+        "title": "gpt-4o-search-preview-2025-03-11 standard API shutdown",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-17",
+        "event_id": "atha_event_000058",
+        "id": "atha_evidence_000059",
+        "notes": "Official source excerpt: | **Jul 23, 2026**                                                                             | `gpt-4o-search-preview-2025-03-11`                                                                                                                                                                    | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |",
+        "publisher": "OpenAI",
+        "record_id": "atha_000054",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000054",
+  "identity": {
+    "aliases": [],
+    "name": "gpt-4o-search-preview-2025-03-11"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-search-preview-2025-03-11.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000054",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-gpt-4o-search-preview-2025-03-11"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-search-preview-2025-03-11/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4o-search-preview-2025-03-11.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-search-preview-2025-03-11.json"
+  },
+  "verification": {
+    "build_commit": "53f8280fa16d59982eca25d92f08c28b6ec08799",
+    "generated_at": "2026-12-17T10:37:41.883Z",
+    "last_reviewed_at": "2026-12-17"
+  }
+}

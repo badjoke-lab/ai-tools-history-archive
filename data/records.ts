@@ -3055,5 +3055,178 @@ export const records: Record[] = [
     known_unknowns: [
       'Scope is standard API; dedicated capacity may differ.'
     ]
+  },
+  {
+    id: 'atha_000052',
+    slug: 'openai-computer-use-preview',
+    name: 'computer-use-preview',
+    aliases: [
+      'computer-use-preview-2025-03-11'
+    ],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists computer-use-preview-2025-03-11, computer-use-preview in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    ended_at: '2026-07-23',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists computer-use-preview-2025-03-11, computer-use-preview in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000056',
+        record_id: 'atha_000052',
+        date: '2026-07-23',
+        type: 'model_retired',
+        title: 'computer-use-preview standard API shutdown',
+        description: 'OpenAI lists computer-use-preview-2025-03-11, computer-use-preview in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000057'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000057',
+        record_id: 'atha_000052',
+        event_id: 'atha_event_000056',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-17',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Jul 23, 2026**                                                                             | <a id="2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown"></a>`computer-use-preview-2025-03-11`, `computer-use-preview`                                                                  | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-17',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000053',
+    slug: 'openai-gpt-4o-mini-search-preview-2025-03-11',
+    name: 'gpt-4o-mini-search-preview-2025-03-11',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-4o-mini-search-preview-2025-03-11 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    ended_at: '2026-07-23',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-4o-mini-search-preview-2025-03-11 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000057',
+        record_id: 'atha_000053',
+        date: '2026-07-23',
+        type: 'model_retired',
+        title: 'gpt-4o-mini-search-preview-2025-03-11 standard API shutdown',
+        description: 'OpenAI lists gpt-4o-mini-search-preview-2025-03-11 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000058'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000058',
+        record_id: 'atha_000053',
+        event_id: 'atha_event_000057',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-17',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Jul 23, 2026**                                                                             | `gpt-4o-mini-search-preview-2025-03-11`                                                                                                                                                               | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-17',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000054',
+    slug: 'openai-gpt-4o-search-preview-2025-03-11',
+    name: 'gpt-4o-search-preview-2025-03-11',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-4o-search-preview-2025-03-11 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    ended_at: '2026-07-23',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-4o-search-preview-2025-03-11 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000058',
+        record_id: 'atha_000054',
+        date: '2026-07-23',
+        type: 'model_retired',
+        title: 'gpt-4o-search-preview-2025-03-11 standard API shutdown',
+        description: 'OpenAI lists gpt-4o-search-preview-2025-03-11 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000059'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000059',
+        record_id: 'atha_000054',
+        event_id: 'atha_event_000058',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-17',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Jul 23, 2026**                                                                             | `gpt-4o-search-preview-2025-03-11`                                                                                                                                                                    | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-17',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
   }
 ];

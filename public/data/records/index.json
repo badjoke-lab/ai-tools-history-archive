@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T03:34:31.186Z",
+  "generated_at": "2026-12-17T10:37:41.883Z",
   "canonical_only": true,
-  "record_count": 53,
+  "record_count": 56,
   "records": [
     {
       "id": "atha_810101",
@@ -335,6 +335,17 @@
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-image-latest.json"
     },
     {
+      "id": "atha_000052",
+      "slug": "openai-computer-use-preview",
+      "name": "computer-use-preview",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-17",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-computer-use-preview/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-computer-use-preview.json"
+    },
+    {
       "id": "atha_000022",
       "slug": "openai-dall-e-models",
       "name": "DALL·E Model Snapshots",
@@ -421,6 +432,28 @@
       "last_reviewed_at": "2026-12-16",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-2024-05-13/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-2024-05-13.json"
+    },
+    {
+      "id": "atha_000053",
+      "slug": "openai-gpt-4o-mini-search-preview-2025-03-11",
+      "name": "gpt-4o-mini-search-preview-2025-03-11",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-17",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-mini-search-preview-2025-03-11/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-search-preview-2025-03-11.json"
+    },
+    {
+      "id": "atha_000054",
+      "slug": "openai-gpt-4o-search-preview-2025-03-11",
+      "name": "gpt-4o-search-preview-2025-03-11",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-17",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-search-preview-2025-03-11/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-search-preview-2025-03-11.json"
     },
     {
       "id": "atha_000036",
