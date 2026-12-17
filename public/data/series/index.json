@@ -1,9 +1,9 @@
 {
-  "build_commit": "f24a0f307e64e6a17b3a23835ff0429f22b7a42d",
+  "build_commit": "2c307d770f285cf306d5cdf8f9aa56ee13bc5349",
   "canonical_only": true,
-  "generated_at": "2026-12-17T17:21:31.325Z",
+  "generated_at": "2026-12-17T21:32:25.047Z",
   "object_type": "record_index",
-  "record_count": 59,
+  "record_count": 62,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -476,6 +476,39 @@
       "native_record_id": "atha_000057",
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-gpt-5-1-chat-latest",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000058",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-1-codex/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5-1-codex.json",
+      "name": "gpt-5.1-codex",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-1-codex.json",
+      "native_record_id": "atha_000058",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5-1-codex",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000059",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-1-codex-max/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5-1-codex-max.json",
+      "name": "gpt-5.1-codex-max",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-1-codex-max.json",
+      "native_record_id": "atha_000059",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5-1-codex-max",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000060",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-1-codex-mini/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-5-1-codex-mini.json",
+      "name": "gpt-5.1-codex-mini",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-1-codex-mini.json",
+      "native_record_id": "atha_000060",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-5-1-codex-mini",
       "status": "retired"
     },
     {
