@@ -2884,5 +2884,176 @@ export const records: Record[] = [
     known_unknowns: [
       'Scope is standard API; dedicated capacity may differ.'
     ]
+  },
+  {
+    id: 'atha_000049',
+    slug: 'openai-babbage-002',
+    name: 'babbage-002',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists babbage-002 in its past API deprecations, with a shutdown date of 2026-09-28 and notice date 2025-09-26. Scope: standard OpenAI API.',
+    ended_at: '2026-09-28',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists babbage-002 in its past API deprecations, with a shutdown date of 2026-09-28 and notice date 2025-09-26. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000053',
+        record_id: 'atha_000049',
+        date: '2026-09-28',
+        type: 'model_retired',
+        title: 'babbage-002 standard API shutdown',
+        description: 'OpenAI lists babbage-002 in its past API deprecations, with a shutdown date of 2026-09-28 and notice date 2025-09-26. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000054'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000054',
+        record_id: 'atha_000049',
+        event_id: 'atha_event_000053',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-17',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Sep 28, 2026**                                                                             | `babbage-002`                                                                                                                                                                                         | `gpt-5.6-terra`                                                                                       | Sep 26, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-17',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000050',
+    slug: 'openai-gpt-5-2-chat-latest',
+    name: 'gpt-5.2-chat-latest',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-5.2-chat-latest in its past API deprecations, with a shutdown date of 2026-08-10 and notice date 2026-05-08. Scope: standard OpenAI API.',
+    ended_at: '2026-08-10',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-5.2-chat-latest in its past API deprecations, with a shutdown date of 2026-08-10 and notice date 2026-05-08. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000054',
+        record_id: 'atha_000050',
+        date: '2026-08-10',
+        type: 'model_retired',
+        title: 'gpt-5.2-chat-latest standard API shutdown',
+        description: 'OpenAI lists gpt-5.2-chat-latest in its past API deprecations, with a shutdown date of 2026-08-10 and notice date 2026-05-08. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000055'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000055',
+        record_id: 'atha_000050',
+        event_id: 'atha_event_000054',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-17',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Aug 10, 2026**                                                                             | <a id="2026-05-08-gpt-52-chat-latest-and-gpt-53-chat-latest-model-snapshots"></a>`gpt-5.2-chat-latest`                                                                                          | `gpt-5.6-sol`                                                                                         | May 8, 2026  |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-17',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000051',
+    slug: 'openai-gpt-5-3-chat-latest',
+    name: 'gpt-5.3-chat-latest',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-5.3-chat-latest in its past API deprecations, with a shutdown date of 2026-08-10 and notice date 2026-05-08. Scope: standard OpenAI API.',
+    ended_at: '2026-08-10',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-5.3-chat-latest in its past API deprecations, with a shutdown date of 2026-08-10 and notice date 2026-05-08. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000055',
+        record_id: 'atha_000051',
+        date: '2026-08-10',
+        type: 'model_retired',
+        title: 'gpt-5.3-chat-latest standard API shutdown',
+        description: 'OpenAI lists gpt-5.3-chat-latest in its past API deprecations, with a shutdown date of 2026-08-10 and notice date 2026-05-08. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000056'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000056',
+        record_id: 'atha_000051',
+        event_id: 'atha_event_000055',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-17',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Aug 10, 2026**                                                                             | `gpt-5.3-chat-latest`                                                                                                                                                                                 | `gpt-5.6-sol`                                                                                         | May 8, 2026  |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-17',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
   }
 ];

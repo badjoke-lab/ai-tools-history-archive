@@ -80,8 +80,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4.json"
   },
   "verification": {
-    "build_commit": "37190cd6133734542f86aa91727ea4caa0ef38a0",
-    "generated_at": "2026-12-16T21:57:18.567Z",
+    "build_commit": "8ce2f909ac9aab735f9d58f3ee0d5d8913dabeeb",
+    "generated_at": "2026-12-17T03:34:31.186Z",
     "last_reviewed_at": "2026-12-14"
   }
 }
