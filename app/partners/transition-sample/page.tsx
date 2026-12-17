@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'AI tool transition brief: sample',
-  description: 'An example of the evidence and workflow decisions in a scoped AI tool transition brief.',
+  description: 'AI tool migration brief examples: compare alternatives, estimate AI video cost per accepted clip, and check export, format, and workflow risks.',
   alternates: { canonical: '/partners/transition-sample/' }
 };
 
@@ -74,7 +74,14 @@ export default function TransitionSamplePage() {
               <tr><th scope="row">Adobe Firefly</th><td>Check whether the selected video model is covered by the <a href="https://www.adobe.com/products/firefly/plans.html?country=US">plan</a> or metered; do not treat a partner model as the native Firefly Video Model.</td></tr>
             </tbody>
           </table>
-          <p>Price per accepted clip depends on retry rates and comparable output. Check cancellation costs, tool eligibility and usage rights before choosing. No clearance or identical quality is implied.</p>
+          <h3>Calculate AI video cost per usable clip before switching</h3>
+          <ol>
+            <li>Pick one repeatable shot type and write down duration, aspect ratio, codec and the checks an editor must pass. A generated preview is not yet an accepted cut.</li>
+            <li>Count accepted outputs, rejected outputs, failed jobs and policy blocks separately. Check which attempts were billed, and include the time spent preparing prompts, sorting takes and reworking failed shots.</li>
+            <li>Divide the sum of verified charges and labor by accepted cuts. List one-off migration costs separately. If no cut passes or a material rate is unknown, leave the all-in number unknown.</li>
+          </ol>
+          <p><strong>Worked example (illustrative):</strong> 24 attempts yield six accepted cuts. If 18 attempts cost US$0.50 each and handling took 45 minutes at US$60 per hour, usage and labor total US$54, or US$9 per accepted cut before subscriptions, taxes or switching costs. The 50-cent assumption is not a vendor rate.</p>
+          <p>When replacing a video generator, compare the same delivery specification first. <a href="https://docs.dev.runwayml.com/guides/pricing/">Runway developer API pricing</a> is separate from its web subscription; <a href="https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html">Adobe's model and format credit table</a> lists consumption, not a customer’s dollar cost. If your preferred tool fails a required import or usage-rights check, keep locally exported material or stills as a deadline fallback.</p>
           <p><a href="#pilot-summary">See the review scope and pilot price</a></p>
         </section>
         <section className="card static-card" id="pilot-summary">
