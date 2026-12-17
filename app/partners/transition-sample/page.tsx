@@ -70,10 +70,11 @@ export default function TransitionSamplePage() {
             <caption>Same workload; verify contract and model before comparing prices</caption>
             <thead><tr><th scope="col">Option</th><th scope="col">What changes the effective cost</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Runway</th><td>Count separately the attempts eligible for <a href="https://help.runwayml.com/hc/en-us/articles/54428296933011-Generating-in-Unlimited-Mode">Unlimited Mode</a> and those metered at the selected model rate.</td></tr>
+              <tr><th scope="row">Runway Max (web)</th><td><a href="https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5">Gen-4.5 uses 12 credits per second</a>: a five-second attempt uses 60 credits, so 320 attempts require 19,200 credits. The <a href="https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max">Max monthly allowance of 9,500 credits</a> covers 158 whole attempts, leaving a nominal gap of 9,700 credits before rollover, extra credits, or other usage. Max has no Explore Mode.</td></tr>
               <tr><th scope="row">Adobe Firefly</th><td>Check whether the selected video model is covered by the <a href="https://www.adobe.com/products/firefly/plans.html?country=US">plan</a> or metered; do not treat a partner model as the native Firefly Video Model.</td></tr>
             </tbody>
           </table>
+          <p>Runway is moving remaining Unlimited subscribers to Max in stages starting December 1, 2026. If your account has not moved yet, check its notice before budgeting any legacy Explore capacity. Neither the Max allowance nor legacy rules represent developer API pricing or a negotiated enterprise contract.</p>
           <h3>Calculate AI video cost per usable clip before switching</h3>
           <ol>
             <li>Pick one repeatable shot type and write down duration, aspect ratio, codec and the checks an editor must pass. A generated preview is not yet an accepted cut.</li>
