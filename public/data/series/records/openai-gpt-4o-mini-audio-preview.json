@@ -1,0 +1,85 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-18",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-05-07",
+        "description": "OpenAI lists gpt-4o-mini-audio-preview in its past API deprecations, with a shutdown date of 2026-05-07 and notice date 2025-09-15. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000076"
+        ],
+        "id": "atha_event_000075",
+        "record_id": "atha_000071",
+        "title": "gpt-4o-mini-audio-preview standard API shutdown",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-18",
+        "event_id": "atha_event_000075",
+        "id": "atha_evidence_000076",
+        "notes": "Official source excerpt: | **May 7, 2026**                                                                              | `gpt-4o-mini-audio-preview`                                                                                                                                                                           | `gpt-audio-mini`                                                                                      | Sep 15, 2025 |",
+        "publisher": "OpenAI",
+        "record_id": "atha_000071",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000071",
+  "identity": {
+    "aliases": [],
+    "name": "gpt-4o-mini-audio-preview"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-audio-preview.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000071",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-gpt-4o-mini-audio-preview"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-mini-audio-preview/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4o-mini-audio-preview.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-audio-preview.json"
+  },
+  "verification": {
+    "build_commit": "a2005254ae3302c5f6dccc20fe037576c044e0e4",
+    "generated_at": "2026-12-18T20:18:47.524Z",
+    "last_reviewed_at": "2026-12-18"
+  }
+}

@@ -1,9 +1,9 @@
 {
-  "build_commit": "266958612486f579b38e5643fda3c57e37d1be3c",
+  "build_commit": "a2005254ae3302c5f6dccc20fe037576c044e0e4",
   "canonical_only": true,
-  "generated_at": "2026-12-18T14:27:29.921Z",
+  "generated_at": "2026-12-18T20:18:47.524Z",
   "object_type": "record_index",
-  "record_count": 71,
+  "record_count": 74,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -402,6 +402,17 @@
       "status": "model_discontinued"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000072",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-0314/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4-0314.json",
+      "name": "gpt-4-0314",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-0314.json",
+      "native_record_id": "atha_000072",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-4-0314",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000035",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-1-nano/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4-1-nano.json",
@@ -432,6 +443,28 @@
       "native_record_id": "atha_000041",
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-gpt-4o-2024-05-13",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000070",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-audio-preview/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4o-audio-preview.json",
+      "name": "gpt-4o-audio-preview",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-audio-preview.json",
+      "native_record_id": "atha_000070",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-4o-audio-preview",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000071",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-mini-audio-preview/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4o-mini-audio-preview.json",
+      "name": "gpt-4o-mini-audio-preview",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-audio-preview.json",
+      "native_record_id": "atha_000071",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-4o-mini-audio-preview",
       "status": "retired"
     },
     {

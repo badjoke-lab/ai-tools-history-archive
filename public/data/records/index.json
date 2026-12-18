@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T14:27:29.921Z",
+  "generated_at": "2026-12-18T20:18:47.524Z",
   "canonical_only": true,
-  "record_count": 71,
+  "record_count": 74,
   "records": [
     {
       "id": "atha_810101",
@@ -401,6 +401,17 @@
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-base-models.json"
     },
     {
+      "id": "atha_000072",
+      "slug": "openai-gpt-4-0314",
+      "name": "gpt-4-0314",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-18",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-0314/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-0314.json"
+    },
+    {
       "id": "atha_000035",
       "slug": "openai-gpt-4-1-nano",
       "name": "gpt-4.1-nano",
@@ -432,6 +443,28 @@
       "last_reviewed_at": "2026-12-16",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-2024-05-13/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-2024-05-13.json"
+    },
+    {
+      "id": "atha_000070",
+      "slug": "openai-gpt-4o-audio-preview",
+      "name": "gpt-4o-audio-preview",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-18",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-audio-preview/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-audio-preview.json"
+    },
+    {
+      "id": "atha_000071",
+      "slug": "openai-gpt-4o-mini-audio-preview",
+      "name": "gpt-4o-mini-audio-preview",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-18",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-mini-audio-preview/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-audio-preview.json"
     },
     {
       "id": "atha_000069",
