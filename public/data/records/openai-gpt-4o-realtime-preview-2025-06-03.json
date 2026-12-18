@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18T14:27:29.921Z",
+  "canonical_only": true,
+  "record_type": "ai_lifecycle_record",
+  "record": {
+    "id": "atha_000067",
+    "slug": "openai-gpt-4o-realtime-preview-2025-06-03",
+    "name": "gpt-4o-realtime-preview-2025-06-03",
+    "aliases": [],
+    "entity_type": "model",
+    "category": [
+      "api_model_infra"
+    ],
+    "operator": "OpenAI",
+    "country": "United States",
+    "status": "retired",
+    "current_state": "OpenAI lists gpt-4o-realtime-preview-2025-06-03 in its past API deprecations, with a shutdown date of 2026-05-07 and notice date 2025-09-15. Scope: standard OpenAI API.",
+    "ended_at": "2026-05-07",
+    "last_known_url": "https://developers.openai.com/api/docs/deprecations",
+    "current_url_status": "live_verified",
+    "summary": "OpenAI lists gpt-4o-realtime-preview-2025-06-03 in its past API deprecations, with a shutdown date of 2026-05-07 and notice date 2025-09-15. Scope: standard OpenAI API.",
+    "confidence": "high",
+    "events": [
+      {
+        "id": "atha_event_000071",
+        "record_id": "atha_000067",
+        "date": "2026-05-07",
+        "type": "model_retired",
+        "title": "gpt-4o-realtime-preview-2025-06-03 standard API shutdown",
+        "description": "OpenAI lists gpt-4o-realtime-preview-2025-06-03 in its past API deprecations, with a shutdown date of 2026-05-07 and notice date 2025-09-15. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000072"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "atha_evidence_000072",
+        "record_id": "atha_000067",
+        "event_id": "atha_event_000071",
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md",
+        "source_type": "official_docs",
+        "publisher": "OpenAI",
+        "accessed_at": "2026-12-18",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "reliability": "high",
+        "notes": "Official source excerpt: | **May 7, 2026**                                                                              | `gpt-4o-realtime-preview-2025-06-03`                                                                                                                                                                  | `gpt-realtime-1.5`                                                                                    | Sep 15, 2025 |"
+      }
+    ],
+    "related_records": [],
+    "last_reviewed_at": "2026-12-18",
+    "known_unknowns": [
+      "Scope is standard API; dedicated capacity may differ."
+    ]
+  },
+  "lifecycle_signals": {
+    "replacement_guidance_recorded": false,
+    "data_export_deadline_recorded": false,
+    "lifecycle_event_types": [
+      "model_retired"
+    ],
+    "related_records": []
+  },
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-realtime-preview-2025-06-03/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-realtime-preview-2025-06-03.json"
+  }
+}
