@@ -78,8 +78,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1-mini.json"
   },
   "verification": {
-    "build_commit": "d281528d8dd6dabeb9d60885b12711ecad4d7582",
-    "generated_at": "2026-12-18T01:01:59.418Z",
+    "build_commit": "c83307529d30d918c841aab695a82bdd5fcb0e4f",
+    "generated_at": "2026-12-18T07:18:00.054Z",
     "last_reviewed_at": "2026-12-14"
   }
 }
