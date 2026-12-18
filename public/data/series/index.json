@@ -1,9 +1,9 @@
 {
-  "build_commit": "2c307d770f285cf306d5cdf8f9aa56ee13bc5349",
+  "build_commit": "d281528d8dd6dabeb9d60885b12711ecad4d7582",
   "canonical_only": true,
-  "generated_at": "2026-12-17T21:32:25.047Z",
+  "generated_at": "2026-12-18T01:01:59.418Z",
   "object_type": "record_index",
-  "record_count": 62,
+  "record_count": 65,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -600,6 +600,17 @@
       "status": "retired"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000061",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-audio-mini-2025-10-06/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-audio-mini-2025-10-06.json",
+      "name": "gpt-audio-mini-2025-10-06",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-audio-mini-2025-10-06.json",
+      "native_record_id": "atha_000061",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-audio-mini-2025-10-06",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000042",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-image-1.json",
@@ -633,6 +644,17 @@
       "status": "retired"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000062",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-realtime-mini-2025-10-06/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-realtime-mini-2025-10-06.json",
+      "name": "gpt-realtime-mini-2025-10-06",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-realtime-mini-2025-10-06.json",
+      "native_record_id": "atha_000062",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-realtime-mini-2025-10-06",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000043",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o1-pro/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-o1-pro.json",
@@ -641,6 +663,17 @@
       "native_record_id": "atha_000043",
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-o1-pro",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000063",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o3-deep-research/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-o3-deep-research.json",
+      "name": "o3-deep-research",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-deep-research.json",
+      "native_record_id": "atha_000063",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-o3-deep-research",
       "status": "retired"
     },
     {
