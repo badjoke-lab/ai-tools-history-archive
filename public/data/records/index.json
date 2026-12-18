@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T07:18:00.054Z",
+  "generated_at": "2026-12-18T14:27:29.921Z",
   "canonical_only": true,
-  "record_count": 68,
+  "record_count": 71,
   "records": [
     {
       "id": "atha_810101",
@@ -434,6 +434,17 @@
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-2024-05-13.json"
     },
     {
+      "id": "atha_000069",
+      "slug": "openai-gpt-4o-mini-realtime-preview",
+      "name": "gpt-4o-mini-realtime-preview",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-18",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-mini-realtime-preview/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-realtime-preview.json"
+    },
+    {
       "id": "atha_000053",
       "slug": "openai-gpt-4o-mini-search-preview-2025-03-11",
       "name": "gpt-4o-mini-search-preview-2025-03-11",
@@ -454,6 +465,28 @@
       "last_reviewed_at": "2026-12-18",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-realtime-preview/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-realtime-preview.json"
+    },
+    {
+      "id": "atha_000068",
+      "slug": "openai-gpt-4o-realtime-preview-2024-12-17",
+      "name": "gpt-4o-realtime-preview-2024-12-17",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-18",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-realtime-preview-2024-12-17/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-realtime-preview-2024-12-17.json"
+    },
+    {
+      "id": "atha_000067",
+      "slug": "openai-gpt-4o-realtime-preview-2025-06-03",
+      "name": "gpt-4o-realtime-preview-2025-06-03",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-18",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-realtime-preview-2025-06-03/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-realtime-preview-2025-06-03.json"
     },
     {
       "id": "atha_000054",
