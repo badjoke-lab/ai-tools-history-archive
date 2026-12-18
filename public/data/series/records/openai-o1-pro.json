@@ -80,8 +80,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-o1-pro.json"
   },
   "verification": {
-    "build_commit": "2c307d770f285cf306d5cdf8f9aa56ee13bc5349",
-    "generated_at": "2026-12-17T21:32:25.047Z",
+    "build_commit": "d281528d8dd6dabeb9d60885b12711ecad4d7582",
+    "generated_at": "2026-12-18T01:01:59.418Z",
     "last_reviewed_at": "2026-12-16"
   }
 }
