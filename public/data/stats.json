@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T20:18:47.524Z",
+  "generated_at": "2026-12-19T00:55:22.899Z",
   "canonical_only": true,
   "stats_type": "ai_lifecycle_registry_stats",
   "totals": {
-    "records": 74,
-    "events": 78,
-    "evidence": 79
+    "records": 77,
+    "events": 81,
+    "evidence": 82
   },
   "distributions": {
     "by_status": {
@@ -15,7 +15,7 @@
       "feature_removed": 1,
       "model_discontinued": 9,
       "api_discontinued": 1,
-      "retired": 50,
+      "retired": 53,
       "deprecated": 6,
       "active": 1,
       "merged": 1
@@ -24,7 +24,7 @@
       "product": 3,
       "service": 1,
       "feature": 2,
-      "model": 67,
+      "model": 70,
       "api": 1
     },
     "by_category": {
@@ -32,7 +32,7 @@
       "education": 1,
       "research": 2,
       "agent_automation": 3,
-      "api_model_infra": 65,
+      "api_model_infra": 68,
       "image_generation": 2,
       "coding_developer": 4,
       "writing_productivity": 1,
@@ -43,7 +43,7 @@
       "rebrand": 1,
       "shutdown": 4,
       "feature_removed": 1,
-      "model_retired": 57,
+      "model_retired": 60,
       "api_deprecated": 2,
       "shutdown_notice": 1,
       "api_shutdown": 2,
@@ -52,11 +52,11 @@
       "merger": 1
     },
     "by_confidence": {
-      "high": 74
+      "high": 77
     },
     "by_operator": {
       "Google": 13,
-      "OpenAI": 49,
+      "OpenAI": 52,
       "Microsoft": 1,
       "Anthropic": 10,
       "Amazon Web Services": 1
@@ -72,8 +72,8 @@
     "by_end_year": {
       "2023": 1,
       "2024": 5,
-      "2025": 5,
-      "2026": 60,
+      "2025": 6,
+      "2026": 62,
       "2028": 1
     },
     "lifespan_calendar_year_span": {
@@ -86,25 +86,25 @@
       "official_blog": 1,
       "official_announcement": 1,
       "official_support": 3,
-      "official_docs": 67,
+      "official_docs": 70,
       "official_changelog": 7
     },
     "by_evidence_reliability": {
-      "high": 79
+      "high": 82
     },
     "by_review_year": {
-      "2026": 74
+      "2026": 77
     }
   },
   "coverage": {
     "replacement_guidance_recorded": 8,
     "data_export_deadline_recorded": 0,
-    "high_reliability_evidence": 74,
+    "high_reliability_evidence": 77,
     "archived_evidence_available": 0,
     "launch_year_recorded": 24,
-    "end_year_recorded": 72,
+    "end_year_recorded": 75,
     "lifespan_comparable": 22,
-    "last_reviewed_recorded": 74
+    "last_reviewed_recorded": 77
   },
   "interpretation": {
     "lifespan_calendar_year_span": "computed only when both canonical launch and end/change years are recorded; not an exact duration when canonical dates are year-only",
