@@ -83,8 +83,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-base-models.json"
   },
   "verification": {
-    "build_commit": "29dc6a5dd2f3b5a40f2991cca89cda43f5c6b4b1",
-    "generated_at": "2026-12-19T07:01:44.660Z",
+    "build_commit": "64a13a6fa6f98a870d6545759c1a432ab9eb413c",
+    "generated_at": "2026-12-19T13:38:32.772Z",
     "last_reviewed_at": "2026-06-05"
   }
 }

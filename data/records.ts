@@ -4600,5 +4600,176 @@ export const records: Record[] = [
     known_unknowns: [
       'Scope is standard API; dedicated capacity may differ.'
     ]
+  },
+  {
+    id: 'atha_000079',
+    slug: 'openai-gpt-4o-realtime-preview-2024-10-01',
+    name: 'gpt-4o-realtime-preview-2024-10-01',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-4o-realtime-preview-2024-10-01 in its past API deprecations, with a shutdown date of 2025-10-10 and notice date 2025-06-10. Scope: standard OpenAI API.',
+    ended_at: '2025-10-10',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-4o-realtime-preview-2024-10-01 in its past API deprecations, with a shutdown date of 2025-10-10 and notice date 2025-06-10. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000083',
+        record_id: 'atha_000079',
+        date: '2025-10-10',
+        type: 'model_retired',
+        title: 'gpt-4o-realtime-preview-2024-10-01 standard API shutdown',
+        description: 'OpenAI lists gpt-4o-realtime-preview-2024-10-01 in its past API deprecations, with a shutdown date of 2025-10-10 and notice date 2025-06-10. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000084'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000084',
+        record_id: 'atha_000079',
+        event_id: 'atha_event_000083',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 10, 2025**                                                                             | <a id="2025-06-10-gpt-4o-realtime-preview-2024-10-01"></a>`gpt-4o-realtime-preview-2024-10-01`                                                                                                  | `gpt-realtime-1.5`                                                                                    | Jun 10, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000080',
+    slug: 'openai-gpt-4o-audio-preview-2024-10-01',
+    name: 'gpt-4o-audio-preview-2024-10-01',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-4o-audio-preview-2024-10-01 in its past API deprecations, with a shutdown date of 2025-10-10 and notice date 2025-06-10. Scope: standard OpenAI API.',
+    ended_at: '2025-10-10',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-4o-audio-preview-2024-10-01 in its past API deprecations, with a shutdown date of 2025-10-10 and notice date 2025-06-10. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000084',
+        record_id: 'atha_000080',
+        date: '2025-10-10',
+        type: 'model_retired',
+        title: 'gpt-4o-audio-preview-2024-10-01 standard API shutdown',
+        description: 'OpenAI lists gpt-4o-audio-preview-2024-10-01 in its past API deprecations, with a shutdown date of 2025-10-10 and notice date 2025-06-10. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000085'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000085',
+        record_id: 'atha_000080',
+        event_id: 'atha_event_000084',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 10, 2025**                                                                             | <a id="2025-06-10-gpt-4o-audio-preview-2024-10-01"></a>`gpt-4o-audio-preview-2024-10-01`                                                                                                        | `gpt-audio-1.5`                                                                                       | Jun 10, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000081',
+    slug: 'openai-o1-preview',
+    name: 'o1-preview',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists o1-preview in its past API deprecations, with a shutdown date of 2025-07-28 and notice date 2025-04-28. Scope: standard OpenAI API.',
+    ended_at: '2025-07-28',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists o1-preview in its past API deprecations, with a shutdown date of 2025-07-28 and notice date 2025-04-28. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000085',
+        record_id: 'atha_000081',
+        date: '2025-07-28',
+        type: 'model_retired',
+        title: 'o1-preview standard API shutdown',
+        description: 'OpenAI lists o1-preview in its past API deprecations, with a shutdown date of 2025-07-28 and notice date 2025-04-28. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000086'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000086',
+        record_id: 'atha_000081',
+        event_id: 'atha_event_000085',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Jul 28, 2025**                                                                             | <a id="2025-04-28-o1-preview-and-o1-mini"></a>`o1-preview`                                                                                                                                      | `o3`                                                                                                  | Apr 28, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
   }
 ];
