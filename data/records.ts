@@ -4771,5 +4771,176 @@ export const records: Record[] = [
     known_unknowns: [
       'Scope is standard API; dedicated capacity may differ.'
     ]
+  },
+  {
+    id: 'atha_000082',
+    slug: 'openai-gpt-4-5-preview',
+    name: 'gpt-4.5-preview',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists gpt-4.5-preview in its past API deprecations, with a shutdown date of 2025-07-14 and notice date 2025-04-14. Scope: standard OpenAI API.',
+    ended_at: '2025-07-14',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists gpt-4.5-preview in its past API deprecations, with a shutdown date of 2025-07-14 and notice date 2025-04-14. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000086',
+        record_id: 'atha_000082',
+        date: '2025-07-14',
+        type: 'model_retired',
+        title: 'gpt-4.5-preview standard API shutdown',
+        description: 'OpenAI lists gpt-4.5-preview in its past API deprecations, with a shutdown date of 2025-07-14 and notice date 2025-04-14. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000087'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000087',
+        record_id: 'atha_000082',
+        event_id: 'atha_event_000086',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Jul 14, 2025**                                                                             | <a id="2025-04-14-gpt-45-preview"></a>`gpt-4.5-preview`                                                                                                                                         | `gpt-4.1`                                                                                             | Apr 14, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000083',
+    slug: 'openai-text-davinci-edit-001',
+    name: 'text-davinci-edit-001',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists text-davinci-edit-001 in its past API deprecations, with a shutdown date of 2024-01-04 and notice date 2023-07-06. Scope: standard OpenAI API.',
+    ended_at: '2024-01-04',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists text-davinci-edit-001 in its past API deprecations, with a shutdown date of 2024-01-04 and notice date 2023-07-06. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000087',
+        record_id: 'atha_000083',
+        date: '2024-01-04',
+        type: 'model_retired',
+        title: 'text-davinci-edit-001 standard API shutdown',
+        description: 'OpenAI lists text-davinci-edit-001 in its past API deprecations, with a shutdown date of 2024-01-04 and notice date 2023-07-06. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000088'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000088',
+        record_id: 'atha_000083',
+        event_id: 'atha_event_000087',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Jan 4, 2024**                                                                              | <a id="edit-models--endpoint"></a>`text-davinci-edit-001`                                                                                                                                       | `gpt-4o`                                                                                              | Jul 6, 2023  |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000084',
+    slug: 'openai-code-davinci-edit-001',
+    name: 'code-davinci-edit-001',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists code-davinci-edit-001 in its past API deprecations, with a shutdown date of 2024-01-04 and notice date 2023-07-06. Scope: standard OpenAI API.',
+    ended_at: '2024-01-04',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists code-davinci-edit-001 in its past API deprecations, with a shutdown date of 2024-01-04 and notice date 2023-07-06. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000088',
+        record_id: 'atha_000084',
+        date: '2024-01-04',
+        type: 'model_retired',
+        title: 'code-davinci-edit-001 standard API shutdown',
+        description: 'OpenAI lists code-davinci-edit-001 in its past API deprecations, with a shutdown date of 2024-01-04 and notice date 2023-07-06. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000089'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000089',
+        record_id: 'atha_000084',
+        event_id: 'atha_event_000088',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Jan 4, 2024**                                                                              | `code-davinci-edit-001`                                                                                                                                                                               | `gpt-4o`                                                                                              | Jul 6, 2023  |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
   }
 ];

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T13:38:32.772Z",
+  "generated_at": "2026-12-19T17:56:53.142Z",
   "canonical_only": true,
   "project_id": "atha",
-  "build_commit": "64a13a6fa6f98a870d6545759c1a432ab9eb413c",
+  "build_commit": "956c7cd6c6814877d87c0ff1ba38eaa002b57dc6",
   "record_counts": {
-    "records": 83,
-    "events": 87,
-    "evidence": 88
+    "records": 86,
+    "events": 90,
+    "evidence": 91
   },
   "manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
   "stats": "https://ai-tools-history-archive.pages.dev/data/stats.json",
