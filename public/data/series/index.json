@@ -1,9 +1,9 @@
 {
-  "build_commit": "64a13a6fa6f98a870d6545759c1a432ab9eb413c",
+  "build_commit": "956c7cd6c6814877d87c0ff1ba38eaa002b57dc6",
   "canonical_only": true,
-  "generated_at": "2026-12-19T13:38:32.772Z",
+  "generated_at": "2026-12-19T17:56:53.142Z",
   "object_type": "record_index",
-  "record_count": 83,
+  "record_count": 86,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -347,6 +347,17 @@
       "status": "retired"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000084",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-code-davinci-edit-001/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-code-davinci-edit-001.json",
+      "name": "code-davinci-edit-001",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-code-davinci-edit-001.json",
+      "native_record_id": "atha_000084",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-code-davinci-edit-001",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000074",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-codex-mini-latest/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-codex-mini-latest.json",
@@ -443,6 +454,17 @@
       "native_record_id": "atha_000035",
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-gpt-4-1-nano",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000082",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-5-preview/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4-5-preview.json",
+      "name": "gpt-4.5-preview",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-5-preview.json",
+      "native_record_id": "atha_000082",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-gpt-4-5-preview",
       "status": "retired"
     },
     {
@@ -884,6 +906,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-sora-web-app",
       "status": "shutdown"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000083",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-davinci-edit-001/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-text-davinci-edit-001.json",
+      "name": "text-davinci-edit-001",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-davinci-edit-001.json",
+      "native_record_id": "atha_000083",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-text-davinci-edit-001",
+      "status": "retired"
     },
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000075",
