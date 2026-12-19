@@ -1,9 +1,9 @@
 {
-  "build_commit": "956c7cd6c6814877d87c0ff1ba38eaa002b57dc6",
+  "build_commit": "093f3d440ed2d5ea90fa1b1899de1e035383e21c",
   "canonical_only": true,
-  "generated_at": "2026-12-19T17:56:53.142Z",
+  "generated_at": "2026-12-19T22:36:24.621Z",
   "object_type": "record_index",
-  "record_count": 86,
+  "record_count": 87,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -344,6 +344,17 @@
       "native_record_id": "atha_000033",
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-chatgpt-image-latest",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000085",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-code-davinci-001/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-code-davinci-001.json",
+      "name": "code-davinci-001",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-code-davinci-001.json",
+      "native_record_id": "atha_000085",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-code-davinci-001",
       "status": "retired"
     },
     {
