@@ -1,0 +1,85 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-19",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2025-10-27",
+        "description": "OpenAI lists text-moderation-stable in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000081"
+        ],
+        "id": "atha_event_000080",
+        "record_id": "atha_000076",
+        "title": "text-moderation-stable standard API shutdown",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-19",
+        "event_id": "atha_event_000080",
+        "id": "atha_evidence_000081",
+        "notes": "Official source excerpt: | **Oct 27, 2025**                                                                             | `text-moderation-stable`                                                                                                                                                                              | `omni-moderation`                                                                                     | Apr 28, 2025 |",
+        "publisher": "OpenAI",
+        "record_id": "atha_000076",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000076",
+  "identity": {
+    "aliases": [],
+    "name": "text-moderation-stable"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-stable.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000076",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-text-moderation-stable"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-stable/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-text-moderation-stable.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-stable.json"
+  },
+  "verification": {
+    "build_commit": "29dc6a5dd2f3b5a40f2991cca89cda43f5c6b4b1",
+    "generated_at": "2026-12-19T07:01:44.660Z",
+    "last_reviewed_at": "2026-12-19"
+  }
+}

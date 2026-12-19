@@ -4429,5 +4429,176 @@ export const records: Record[] = [
     known_unknowns: [
       'Scope is standard API; dedicated capacity may differ.'
     ]
+  },
+  {
+    id: 'atha_000076',
+    slug: 'openai-text-moderation-stable',
+    name: 'text-moderation-stable',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists text-moderation-stable in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+    ended_at: '2025-10-27',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists text-moderation-stable in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000080',
+        record_id: 'atha_000076',
+        date: '2025-10-27',
+        type: 'model_retired',
+        title: 'text-moderation-stable standard API shutdown',
+        description: 'OpenAI lists text-moderation-stable in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000081'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000081',
+        record_id: 'atha_000076',
+        event_id: 'atha_event_000080',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 27, 2025**                                                                             | `text-moderation-stable`                                                                                                                                                                              | `omni-moderation`                                                                                     | Apr 28, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000077',
+    slug: 'openai-text-moderation-latest',
+    name: 'text-moderation-latest',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists text-moderation-latest in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+    ended_at: '2025-10-27',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists text-moderation-latest in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000081',
+        record_id: 'atha_000077',
+        date: '2025-10-27',
+        type: 'model_retired',
+        title: 'text-moderation-latest standard API shutdown',
+        description: 'OpenAI lists text-moderation-latest in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000082'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000082',
+        record_id: 'atha_000077',
+        event_id: 'atha_event_000081',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 27, 2025**                                                                             | `text-moderation-latest`                                                                                                                                                                              | `omni-moderation`                                                                                     | Apr 28, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
+  },
+  {
+    id: 'atha_000078',
+    slug: 'openai-o1-mini',
+    name: 'o1-mini',
+    aliases: [],
+    entity_type: 'model',
+    category: [
+      'api_model_infra'
+    ],
+    operator: 'OpenAI',
+    country: 'United States',
+    status: 'retired',
+    current_state: 'OpenAI lists o1-mini in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+    ended_at: '2025-10-27',
+    last_known_url: 'https://developers.openai.com/api/docs/deprecations',
+    current_url_status: 'live_verified',
+    summary: 'OpenAI lists o1-mini in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+    confidence: 'high',
+    events: [
+      {
+        id: 'atha_event_000082',
+        record_id: 'atha_000078',
+        date: '2025-10-27',
+        type: 'model_retired',
+        title: 'o1-mini standard API shutdown',
+        description: 'OpenAI lists o1-mini in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.',
+        evidence_ids: [
+          'atha_evidence_000083'
+        ],
+        confidence: 'high'
+      }
+    ],
+    evidence: [
+      {
+        id: 'atha_evidence_000083',
+        record_id: 'atha_000078',
+        event_id: 'atha_event_000082',
+        title: 'OpenAI API deprecations',
+        url: 'https://developers.openai.com/api/docs/deprecations.md',
+        source_type: 'official_docs',
+        publisher: 'OpenAI',
+        accessed_at: '2026-12-19',
+        supports: [
+          'model_retired',
+          'current_state',
+          'operator_statement'
+        ],
+        reliability: 'high',
+        notes: 'Official source excerpt: | **Oct 27, 2025**                                                                             | `o1-mini`                                                                                                                                                                                             | `o4-mini`                                                                                             | Apr 28, 2025 |'
+      }
+    ],
+    related_records: [],
+    last_reviewed_at: '2026-12-19',
+    known_unknowns: [
+      'Scope is standard API; dedicated capacity may differ.'
+    ]
   }
 ];

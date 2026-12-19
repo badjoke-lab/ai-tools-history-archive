@@ -78,8 +78,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-ft-o4-mini-2025-04-16.json"
   },
   "verification": {
-    "build_commit": "f6b72719273f76915627be4b2cd124325b4c78d3",
-    "generated_at": "2026-12-19T00:55:22.899Z",
+    "build_commit": "29dc6a5dd2f3b5a40f2991cca89cda43f5c6b4b1",
+    "generated_at": "2026-12-19T07:01:44.660Z",
     "last_reviewed_at": "2026-12-16"
   }
 }
