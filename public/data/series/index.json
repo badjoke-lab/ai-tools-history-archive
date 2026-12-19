@@ -1,9 +1,9 @@
 {
-  "build_commit": "a2005254ae3302c5f6dccc20fe037576c044e0e4",
+  "build_commit": "f6b72719273f76915627be4b2cd124325b4c78d3",
   "canonical_only": true,
-  "generated_at": "2026-12-18T20:18:47.524Z",
+  "generated_at": "2026-12-19T00:55:22.899Z",
   "object_type": "record_index",
-  "record_count": 74,
+  "record_count": 77,
   "records": [
     {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_810101",
@@ -325,6 +325,17 @@
       "status": "retired"
     },
     {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000073",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-4o-latest/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-chatgpt-4o-latest.json",
+      "name": "chatgpt-4o-latest",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-4o-latest.json",
+      "native_record_id": "atha_000073",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-chatgpt-4o-latest",
+      "status": "retired"
+    },
+    {
       "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000033",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-image-latest/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-chatgpt-image-latest.json",
@@ -333,6 +344,17 @@
       "native_record_id": "atha_000033",
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-chatgpt-image-latest",
+      "status": "retired"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000074",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-codex-mini-latest/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-codex-mini-latest.json",
+      "name": "codex-mini-latest",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-codex-mini-latest.json",
+      "native_record_id": "atha_000074",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-codex-mini-latest",
       "status": "retired"
     },
     {
@@ -818,6 +840,17 @@
       "native_record_type": "ai_lifecycle_record",
       "slug": "openai-sora-web-app",
       "status": "shutdown"
+    },
+    {
+      "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000075",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-007/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-text-moderation-007.json",
+      "name": "text-moderation-007",
+      "native_machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-007.json",
+      "native_record_id": "atha_000075",
+      "native_record_type": "ai_lifecycle_record",
+      "slug": "openai-text-moderation-007",
+      "status": "retired"
     }
   ],
   "registry_id": "ai-tools-history-archive",

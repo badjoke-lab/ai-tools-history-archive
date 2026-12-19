@@ -1,0 +1,85 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "entity_type": "model",
+      "last_reviewed_at": "2026-12-19",
+      "operator": "OpenAI",
+      "status": "retired"
+    },
+    "status": "retired"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "confidence": "high",
+        "date": "2026-02-12",
+        "description": "OpenAI lists codex-mini-latest in its past API deprecations, with a shutdown date of 2026-02-12 and notice date 2025-11-17. Scope: standard OpenAI API.",
+        "evidence_ids": [
+          "atha_evidence_000079"
+        ],
+        "id": "atha_event_000078",
+        "record_id": "atha_000074",
+        "title": "codex-mini-latest standard API shutdown",
+        "type": "model_retired"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-19",
+        "event_id": "atha_event_000078",
+        "id": "atha_evidence_000079",
+        "notes": "Official source excerpt: | **Feb 12, 2026**                                                                             | <a id=\"2025-11-17-codex-mini-latest-model-snapshot\"></a>`codex-mini-latest`                                                                                                                     | `gpt-5-codex-mini`                                                                                    | Nov 17, 2025 |",
+        "publisher": "OpenAI",
+        "record_id": "atha_000074",
+        "reliability": "high",
+        "source_type": "official_docs",
+        "supports": [
+          "model_retired",
+          "current_state",
+          "operator_statement"
+        ],
+        "title": "OpenAI API deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "ai-tools-history-archive:ai_lifecycle_record:atha_000074",
+  "identity": {
+    "aliases": [],
+    "name": "codex-mini-latest"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-ai-tools-history-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-codex-mini-latest.json",
+    "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
+  },
+  "record_key": {
+    "native_record_id": "atha_000074",
+    "native_record_type": "ai_lifecycle_record",
+    "slug": "openai-codex-mini-latest"
+  },
+  "registry_id": "ai-tools-history-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://ai-tools-history-archive.pages.dev/records/openai-codex-mini-latest/",
+    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-codex-mini-latest.json",
+    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-codex-mini-latest.json"
+  },
+  "verification": {
+    "build_commit": "f6b72719273f76915627be4b2cd124325b4c78d3",
+    "generated_at": "2026-12-19T00:55:22.899Z",
+    "last_reviewed_at": "2026-12-19"
+  }
+}

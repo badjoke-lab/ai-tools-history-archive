@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T20:18:47.524Z",
+  "generated_at": "2026-12-19T00:55:22.899Z",
   "canonical_only": true,
-  "record_count": 74,
+  "record_count": 77,
   "records": [
     {
       "id": "atha_810101",
@@ -324,6 +324,17 @@
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-babbage-002.json"
     },
     {
+      "id": "atha_000073",
+      "slug": "openai-chatgpt-4o-latest",
+      "name": "chatgpt-4o-latest",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-19",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-4o-latest/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-4o-latest.json"
+    },
+    {
       "id": "atha_000033",
       "slug": "openai-chatgpt-image-latest",
       "name": "chatgpt-image-latest",
@@ -333,6 +344,17 @@
       "last_reviewed_at": "2026-12-14",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-image-latest/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-image-latest.json"
+    },
+    {
+      "id": "atha_000074",
+      "slug": "openai-codex-mini-latest",
+      "name": "codex-mini-latest",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-19",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-codex-mini-latest/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-codex-mini-latest.json"
     },
     {
       "id": "atha_000052",
@@ -817,6 +839,17 @@
       "last_reviewed_at": "2026-12-14",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-sora-web-app/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-sora-web-app.json"
+    },
+    {
+      "id": "atha_000075",
+      "slug": "openai-text-moderation-007",
+      "name": "text-moderation-007",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-19",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-007/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-007.json"
     }
   ]
 }

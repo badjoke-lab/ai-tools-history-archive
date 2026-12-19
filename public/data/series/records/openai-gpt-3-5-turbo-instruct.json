@@ -78,8 +78,8 @@
     "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-5-turbo-instruct.json"
   },
   "verification": {
-    "build_commit": "a2005254ae3302c5f6dccc20fe037576c044e0e4",
-    "generated_at": "2026-12-18T20:18:47.524Z",
+    "build_commit": "f6b72719273f76915627be4b2cd124325b4c78d3",
+    "generated_at": "2026-12-19T00:55:22.899Z",
     "last_reviewed_at": "2026-12-16"
   }
 }

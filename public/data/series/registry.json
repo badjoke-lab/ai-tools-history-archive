@@ -23,14 +23,14 @@
   },
   "object_type": "registry_descriptor",
   "record_counts": {
-    "events": 78,
-    "evidence": 79,
+    "events": 81,
+    "evidence": 82,
     "native": {
-      "events": 78,
-      "evidence": 79,
-      "records": 74
+      "events": 81,
+      "evidence": 82,
+      "records": 77
     },
-    "primary_records": 74
+    "primary_records": 77
   },
   "record_types": [
     {
@@ -59,7 +59,7 @@
   },
   "series_schema_version": "1.0.0",
   "verification": {
-    "build_commit": "a2005254ae3302c5f6dccc20fe037576c044e0e4",
-    "generated_at": "2026-12-18T20:18:47.524Z"
+    "build_commit": "f6b72719273f76915627be4b2cd124325b4c78d3",
+    "generated_at": "2026-12-19T00:55:22.899Z"
   }
 }
