@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T00:55:22.899Z",
+  "generated_at": "2026-12-19T07:01:44.660Z",
   "canonical_only": true,
-  "record_count": 77,
+  "record_count": 80,
   "records": [
     {
       "id": "atha_810101",
@@ -764,6 +764,17 @@
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-realtime-mini-2025-10-06.json"
     },
     {
+      "id": "atha_000078",
+      "slug": "openai-o1-mini",
+      "name": "o1-mini",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-19",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o1-mini/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o1-mini.json"
+    },
+    {
       "id": "atha_000043",
       "slug": "openai-o1-pro",
       "name": "o1-pro",
@@ -850,6 +861,28 @@
       "last_reviewed_at": "2026-12-19",
       "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-007/",
       "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-007.json"
+    },
+    {
+      "id": "atha_000077",
+      "slug": "openai-text-moderation-latest",
+      "name": "text-moderation-latest",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-19",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-latest/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-latest.json"
+    },
+    {
+      "id": "atha_000076",
+      "slug": "openai-text-moderation-stable",
+      "name": "text-moderation-stable",
+      "status": "retired",
+      "entity_type": "model",
+      "operator": "OpenAI",
+      "last_reviewed_at": "2026-12-19",
+      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-stable/",
+      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-stable.json"
     }
   ]
 }
