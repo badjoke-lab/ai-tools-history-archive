@@ -23,7 +23,8 @@ const staticRoutes = [
   'about',
   'partners',
   'partners/transition-sample',
-  'accepted-cut-calculator'
+  'accepted-cut-calculator',
+  'runway-max-production-budget'
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
