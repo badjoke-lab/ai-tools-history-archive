@@ -4,7 +4,7 @@ AI Tools History Archive is a source-linked public archive for tracking AI tools
 
 It focuses on lifecycle events such as shutdowns, acquisitions, rebrands, deprecations, retirements, feature removals, pricing changes, and major product transitions.
 
-[Read the sample AI tool transition brief](https://ai-tools-history-archive.pages.dev/partners/transition-sample/): compare what ended, what moved, and which checks remain for your team. The public archive stays free.
+[Read the sample AI tool transition brief](https://ai-tools-history.badjoke-lab.com/partners/transition-sample/): compare what ended, what moved, and which checks remain for your team. The public archive stays free.
 
 ## Project Direction
 

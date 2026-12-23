@@ -12,8 +12,8 @@
       "entity_type": "product",
       "operator": "Amazon Web Services",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/amazon-codewhisperer/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/amazon-codewhisperer.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/amazon-codewhisperer/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/amazon-codewhisperer.json"
     },
     {
       "id": "atha_000006",
@@ -23,8 +23,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-06-08",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-1-and-instant-models/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-1-and-instant-models.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-1-and-instant-models/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-1-and-instant-models.json"
     },
     {
       "id": "atha_000007",
@@ -34,8 +34,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-06-08",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-2-and-sonnet-3-models/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-2-and-sonnet-3-models/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-2-and-sonnet-3-models.json"
     },
     {
       "id": "atha_000029",
@@ -45,8 +45,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-3-5-haiku/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-3-5-haiku.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-3-5-haiku/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-3-5-haiku.json"
     },
     {
       "id": "atha_000028",
@@ -56,8 +56,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-3-7-sonnet/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-3-7-sonnet.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-3-7-sonnet/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-3-7-sonnet.json"
     },
     {
       "id": "atha_000030",
@@ -67,8 +67,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-3-haiku/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-3-haiku.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-3-haiku/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-3-haiku.json"
     },
     {
       "id": "atha_000026",
@@ -78,8 +78,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-opus-4/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-opus-4.json"
     },
     {
       "id": "atha_000014",
@@ -89,8 +89,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-12-04",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4-1/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-1.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-opus-4-1/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-opus-4-1.json"
     },
     {
       "id": "atha_000013",
@@ -100,8 +100,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-12-04",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-opus-4-5/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-opus-4-5.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-opus-4-5/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-opus-4-5.json"
     },
     {
       "id": "atha_000027",
@@ -111,8 +111,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-sonnet-4/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-sonnet-4.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-sonnet-4/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-sonnet-4.json"
     },
     {
       "id": "atha_000017",
@@ -122,8 +122,8 @@
       "entity_type": "model",
       "operator": "Anthropic",
       "last_reviewed_at": "2026-12-05",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-sonnet-4-5/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-sonnet-4-5.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-sonnet-4-5/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-sonnet-4-5.json"
     },
     {
       "id": "atha_000001",
@@ -133,8 +133,8 @@
       "entity_type": "product",
       "operator": "Google",
       "last_reviewed_at": "2026-06-05",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/bard/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/bard.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/bard/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/bard.json"
     },
     {
       "id": "atha_000003",
@@ -144,8 +144,8 @@
       "entity_type": "feature",
       "operator": "Microsoft",
       "last_reviewed_at": "2026-06-05",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/copilot-gpt-builder/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/copilot-gpt-builder.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/copilot-gpt-builder/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/copilot-gpt-builder.json"
     },
     {
       "id": "atha_000018",
@@ -155,8 +155,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-06",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-1-5-flash/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-1-5-flash.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/gemini-1-5-flash/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/gemini-1-5-flash.json"
     },
     {
       "id": "atha_000015",
@@ -166,8 +166,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-04",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-1-5-flash-8b/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-1-5-flash-8b.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/gemini-1-5-flash-8b/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/gemini-1-5-flash-8b.json"
     },
     {
       "id": "atha_000020",
@@ -177,8 +177,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-08",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-1-5-pro/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-1-5-pro.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/gemini-1-5-pro/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/gemini-1-5-pro.json"
     },
     {
       "id": "atha_000025",
@@ -188,8 +188,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-2-5-pro/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-2-5-pro.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/gemini-2-5-pro/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/gemini-2-5-pro.json"
     },
     {
       "id": "atha_000019",
@@ -199,8 +199,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-07",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-4-argon/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-4-argon.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/gemini-4-argon/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/gemini-4-argon.json"
     },
     {
       "id": "atha_000016",
@@ -210,8 +210,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-05",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-embedding-001/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-embedding-001.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/gemini-embedding-001/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/gemini-embedding-001.json"
     },
     {
       "id": "atha_000024",
@@ -221,8 +221,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-13",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/gemini-omni-1-1-flash/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/gemini-omni-1-1-flash.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/gemini-omni-1-1-flash/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/gemini-omni-1-1-flash.json"
     },
     {
       "id": "atha_000023",
@@ -232,8 +232,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-11",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/genie-4/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/genie-4.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/genie-4/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/genie-4.json"
     },
     {
       "id": "atha_000008",
@@ -243,8 +243,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-06-08",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-gemini-2-0-flash-models/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-gemini-2-0-flash-models.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/google-gemini-2-0-flash-models/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/google-gemini-2-0-flash-models.json"
     },
     {
       "id": "atha_000010",
@@ -254,8 +254,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-06-08",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-imagen-3-generate-002/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-imagen-3-generate-002.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/google-imagen-3-generate-002/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/google-imagen-3-generate-002.json"
     },
     {
       "id": "atha_000009",
@@ -265,8 +265,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-06-08",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/google-text-embedding-004/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/google-text-embedding-004.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/google-text-embedding-004/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/google-text-embedding-004.json"
     },
     {
       "id": "atha_000021",
@@ -276,8 +276,8 @@
       "entity_type": "model",
       "operator": "Google",
       "last_reviewed_at": "2026-12-09",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/lyria-realtime-exp/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/lyria-realtime-exp.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/lyria-realtime-exp/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/lyria-realtime-exp.json"
     },
     {
       "id": "atha_000011",
@@ -287,8 +287,8 @@
       "entity_type": "feature",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-01",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-agent-builder/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-agent-builder.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-agent-builder/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-agent-builder.json"
     },
     {
       "id": "atha_000002",
@@ -298,8 +298,8 @@
       "entity_type": "service",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-06-05",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-ai-text-classifier/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-ai-text-classifier.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-ai-text-classifier/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-ai-text-classifier.json"
     },
     {
       "id": "atha_000005",
@@ -309,8 +309,8 @@
       "entity_type": "api",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-01",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-assistants-api/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-assistants-api.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-assistants-api/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-assistants-api.json"
     },
     {
       "id": "atha_000049",
@@ -320,8 +320,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-babbage-002/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-babbage-002.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-babbage-002/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-babbage-002.json"
     },
     {
       "id": "atha_000073",
@@ -331,8 +331,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-4o-latest/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-4o-latest.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-chatgpt-4o-latest/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-chatgpt-4o-latest.json"
     },
     {
       "id": "atha_000033",
@@ -342,8 +342,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-chatgpt-image-latest/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-chatgpt-image-latest.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-chatgpt-image-latest/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-chatgpt-image-latest.json"
     },
     {
       "id": "atha_000085",
@@ -353,8 +353,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-code-davinci-001/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-code-davinci-001.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-code-davinci-001/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-code-davinci-001.json"
     },
     {
       "id": "atha_000084",
@@ -364,8 +364,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-code-davinci-edit-001/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-code-davinci-edit-001.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-code-davinci-edit-001/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-code-davinci-edit-001.json"
     },
     {
       "id": "atha_000074",
@@ -375,8 +375,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-codex-mini-latest/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-codex-mini-latest.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-codex-mini-latest/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-codex-mini-latest.json"
     },
     {
       "id": "atha_000052",
@@ -386,8 +386,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-computer-use-preview/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-computer-use-preview.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-computer-use-preview/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-computer-use-preview.json"
     },
     {
       "id": "atha_000022",
@@ -397,8 +397,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-09",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-dall-e-models/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-dall-e-models.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-dall-e-models/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-dall-e-models.json"
     },
     {
       "id": "atha_000045",
@@ -408,8 +408,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-ft-o4-mini-2025-04-16/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-ft-o4-mini-2025-04-16.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-ft-o4-mini-2025-04-16/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-ft-o4-mini-2025-04-16.json"
     },
     {
       "id": "atha_000034",
@@ -419,8 +419,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-5-turbo-0125/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-5-turbo-0125.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-3-5-turbo-0125/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-3-5-turbo-0125.json"
     },
     {
       "id": "atha_000048",
@@ -430,8 +430,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-5-turbo-instruct/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-5-turbo-instruct.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-3-5-turbo-instruct/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-3-5-turbo-instruct.json"
     },
     {
       "id": "atha_000004",
@@ -441,8 +441,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-06-05",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-3-base-models/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-3-base-models.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-3-base-models/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-3-base-models.json"
     },
     {
       "id": "atha_000072",
@@ -452,8 +452,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-0314/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-0314.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4-0314/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4-0314.json"
     },
     {
       "id": "atha_000035",
@@ -463,8 +463,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-1-nano/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-1-nano.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4-1-nano/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4-1-nano.json"
     },
     {
       "id": "atha_000082",
@@ -474,8 +474,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-5-preview/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-5-preview.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4-5-preview/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4-5-preview.json"
     },
     {
       "id": "atha_000012",
@@ -485,8 +485,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-01",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4-and-gpt-4-turbo/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4-and-gpt-4-turbo.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4-and-gpt-4-turbo/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4-and-gpt-4-turbo.json"
     },
     {
       "id": "atha_000041",
@@ -496,8 +496,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-2024-05-13/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-2024-05-13.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-2024-05-13/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-2024-05-13.json"
     },
     {
       "id": "atha_000070",
@@ -507,8 +507,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-audio-preview/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-audio-preview.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-audio-preview/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-audio-preview.json"
     },
     {
       "id": "atha_000080",
@@ -518,8 +518,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-audio-preview-2024-10-01/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-audio-preview-2024-10-01.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-audio-preview-2024-10-01/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-audio-preview-2024-10-01.json"
     },
     {
       "id": "atha_000071",
@@ -529,8 +529,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-mini-audio-preview/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-audio-preview.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-mini-audio-preview/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-mini-audio-preview.json"
     },
     {
       "id": "atha_000069",
@@ -540,8 +540,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-mini-realtime-preview/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-realtime-preview.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-mini-realtime-preview/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-mini-realtime-preview.json"
     },
     {
       "id": "atha_000053",
@@ -551,8 +551,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-mini-search-preview-2025-03-11/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-mini-search-preview-2025-03-11.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-mini-search-preview-2025-03-11/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-mini-search-preview-2025-03-11.json"
     },
     {
       "id": "atha_000066",
@@ -562,8 +562,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-realtime-preview/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-realtime-preview.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-realtime-preview/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-realtime-preview.json"
     },
     {
       "id": "atha_000079",
@@ -573,8 +573,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-realtime-preview-2024-10-01/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-realtime-preview-2024-10-01.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-realtime-preview-2024-10-01/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-realtime-preview-2024-10-01.json"
     },
     {
       "id": "atha_000068",
@@ -584,8 +584,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-realtime-preview-2024-12-17/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-realtime-preview-2024-12-17.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-realtime-preview-2024-12-17/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-realtime-preview-2024-12-17.json"
     },
     {
       "id": "atha_000067",
@@ -595,8 +595,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-realtime-preview-2025-06-03/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-realtime-preview-2025-06-03.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-realtime-preview-2025-06-03/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-realtime-preview-2025-06-03.json"
     },
     {
       "id": "atha_000054",
@@ -606,8 +606,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-search-preview-2025-03-11/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-search-preview-2025-03-11.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-search-preview-2025-03-11/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-search-preview-2025-03-11.json"
     },
     {
       "id": "atha_000036",
@@ -617,8 +617,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-15",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5.json"
     },
     {
       "id": "atha_000057",
@@ -628,8 +628,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-1-chat-latest/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-1-chat-latest.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-1-chat-latest/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-1-chat-latest.json"
     },
     {
       "id": "atha_000058",
@@ -639,8 +639,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-1-codex/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-1-codex.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-1-codex/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-1-codex.json"
     },
     {
       "id": "atha_000059",
@@ -650,8 +650,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-1-codex-max/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-1-codex-max.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-1-codex-max/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-1-codex-max.json"
     },
     {
       "id": "atha_000060",
@@ -661,8 +661,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-1-codex-mini/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-1-codex-mini.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-1-codex-mini/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-1-codex-mini.json"
     },
     {
       "id": "atha_000050",
@@ -672,8 +672,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-2-chat-latest/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-2-chat-latest.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-2-chat-latest/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-2-chat-latest.json"
     },
     {
       "id": "atha_000065",
@@ -683,8 +683,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-2-codex/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-2-codex.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-2-codex/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-2-codex.json"
     },
     {
       "id": "atha_000051",
@@ -694,8 +694,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-3-chat-latest/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-3-chat-latest.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-3-chat-latest/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-3-chat-latest.json"
     },
     {
       "id": "atha_000047",
@@ -705,8 +705,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-4-cyber/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-4-cyber.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-4-cyber/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-4-cyber.json"
     },
     {
       "id": "atha_000055",
@@ -716,8 +716,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-chat-latest/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-chat-latest.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-chat-latest/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-chat-latest.json"
     },
     {
       "id": "atha_000056",
@@ -727,8 +727,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-17",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-codex/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-codex.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-codex/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-codex.json"
     },
     {
       "id": "atha_000037",
@@ -738,8 +738,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-15",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-mini/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-mini.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-mini/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-mini.json"
     },
     {
       "id": "atha_000038",
@@ -749,8 +749,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-15",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-nano/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-nano.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-nano/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-nano.json"
     },
     {
       "id": "atha_000039",
@@ -760,8 +760,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-15",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-5-pro/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-5-pro.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-5-pro/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-5-pro.json"
     },
     {
       "id": "atha_000061",
@@ -771,8 +771,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-audio-mini-2025-10-06/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-audio-mini-2025-10-06.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-audio-mini-2025-10-06/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-audio-mini-2025-10-06.json"
     },
     {
       "id": "atha_000042",
@@ -782,8 +782,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-image-1/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-image-1.json"
     },
     {
       "id": "atha_000032",
@@ -793,8 +793,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1-5/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1-5.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-image-1-5/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-image-1-5.json"
     },
     {
       "id": "atha_000031",
@@ -804,8 +804,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-image-1-mini/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-image-1-mini.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-image-1-mini/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-image-1-mini.json"
     },
     {
       "id": "atha_000062",
@@ -815,8 +815,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-realtime-mini-2025-10-06/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-realtime-mini-2025-10-06.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-realtime-mini-2025-10-06/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-realtime-mini-2025-10-06.json"
     },
     {
       "id": "atha_000078",
@@ -826,8 +826,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o1-mini/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o1-mini.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-o1-mini/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-o1-mini.json"
     },
     {
       "id": "atha_000081",
@@ -837,8 +837,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o1-preview/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o1-preview.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-o1-preview/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-o1-preview.json"
     },
     {
       "id": "atha_000043",
@@ -848,8 +848,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o1-pro/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o1-pro.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-o1-pro/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-o1-pro.json"
     },
     {
       "id": "atha_000063",
@@ -859,8 +859,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o3-deep-research/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-deep-research.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-o3-deep-research/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-o3-deep-research.json"
     },
     {
       "id": "atha_000044",
@@ -870,8 +870,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o3-mini/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-mini.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-o3-mini/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-o3-mini.json"
     },
     {
       "id": "atha_000040",
@@ -881,8 +881,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o3-pro/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o3-pro.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-o3-pro/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-o3-pro.json"
     },
     {
       "id": "atha_000046",
@@ -892,8 +892,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-16",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o4-mini/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o4-mini.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-o4-mini/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-o4-mini.json"
     },
     {
       "id": "atha_000064",
@@ -903,8 +903,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-18",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-o4-mini-deep-research/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-o4-mini-deep-research.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-o4-mini-deep-research/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-o4-mini-deep-research.json"
     },
     {
       "id": "atha_810102",
@@ -914,8 +914,8 @@
       "entity_type": "product",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-14",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-sora-web-app/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-sora-web-app.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-sora-web-app/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-sora-web-app.json"
     },
     {
       "id": "atha_000083",
@@ -925,8 +925,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-davinci-edit-001/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-davinci-edit-001.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-text-davinci-edit-001/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-text-davinci-edit-001.json"
     },
     {
       "id": "atha_000075",
@@ -936,8 +936,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-007/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-007.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-text-moderation-007/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-text-moderation-007.json"
     },
     {
       "id": "atha_000077",
@@ -947,8 +947,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-latest/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-latest.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-text-moderation-latest/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-text-moderation-latest.json"
     },
     {
       "id": "atha_000076",
@@ -958,8 +958,8 @@
       "entity_type": "model",
       "operator": "OpenAI",
       "last_reviewed_at": "2026-12-19",
-      "human_url": "https://ai-tools-history-archive.pages.dev/records/openai-text-moderation-stable/",
-      "machine_url": "https://ai-tools-history-archive.pages.dev/data/records/openai-text-moderation-stable.json"
+      "human_url": "https://ai-tools-history.badjoke-lab.com/records/openai-text-moderation-stable/",
+      "machine_url": "https://ai-tools-history.badjoke-lab.com/data/records/openai-text-moderation-stable.json"
     }
   ]
 }

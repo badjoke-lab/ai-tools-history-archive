@@ -1,7 +1,7 @@
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { loadCanonicalRecords } from './load-canonical-records.mjs';
 
-const site = (process.env.PUBLIC_SITE_URL ?? 'https://ai-tools-history-archive.pages.dev').replace(/\/$/, '');
+const site = (process.env.PUBLIC_SITE_URL ?? 'https://ai-tools-history.badjoke-lab.com').replace(/\/$/, '');
 const generatedAt = new Date().toISOString();
 const buildCommit = process.env.CF_PAGES_COMMIT_SHA ?? process.env.GITHUB_SHA ?? null;
 const records = loadCanonicalRecords();

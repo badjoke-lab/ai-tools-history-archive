@@ -9,10 +9,10 @@ Evidence: 92
 Generated: 2026-12-19T22:36:24.621Z
 
 Machine-readable files:
-- https://ai-tools-history-archive.pages.dev/version.json
-- https://ai-tools-history-archive.pages.dev/data/manifest.json
-- https://ai-tools-history-archive.pages.dev/data/stats.json
-- https://ai-tools-history-archive.pages.dev/data/records/index.json
-- https://ai-tools-history-archive.pages.dev/data/records/{slug}.json
+- https://ai-tools-history.badjoke-lab.com/version.json
+- https://ai-tools-history.badjoke-lab.com/data/manifest.json
+- https://ai-tools-history.badjoke-lab.com/data/stats.json
+- https://ai-tools-history.badjoke-lab.com/data/records/index.json
+- https://ai-tools-history.badjoke-lab.com/data/records/{slug}.json
 
 Replacement/migration signals are only recorded when supported by canonical events/evidence. Generic related_records are not replacement/successor claims.

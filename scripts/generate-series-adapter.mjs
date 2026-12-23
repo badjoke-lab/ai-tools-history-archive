@@ -3,7 +3,7 @@ import { mkdirSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
 const SERIES_SCHEMA_VERSION = '1.0.0';
 const ADAPTER_VERSION = '1.0.0';
 const REGISTRY_ID = 'ai-tools-history-archive';
-const site = (process.env.PUBLIC_SITE_URL ?? 'https://ai-tools-history-archive.pages.dev').replace(/\/$/, '');
+const site = (process.env.PUBLIC_SITE_URL ?? 'https://ai-tools-history.badjoke-lab.com').replace(/\/$/, '');
 
 function readJson(path) {
   return JSON.parse(readFileSync(path, 'utf8'));

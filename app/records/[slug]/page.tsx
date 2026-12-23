@@ -5,7 +5,7 @@ import { EvidenceList } from '@/components/EvidenceList';
 import { getStatusTone, StatusBadge } from '@/components/StatusBadge';
 import { getAllRecords, getRecordBySlug } from '@/lib/records';
 
-const siteUrl = 'https://ai-tools-history-archive.pages.dev';
+const siteUrl = 'https://ai-tools-history.badjoke-lab.com';
 
 const analysisPreviews: Record<string, { title: string; excerpt: string }> = {
   'openai-sora-web-app': {

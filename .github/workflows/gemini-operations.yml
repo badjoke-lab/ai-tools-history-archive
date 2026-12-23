@@ -76,5 +76,5 @@ jobs:
           git fetch origin main
           git worktree add --detach "$RUNNER_TEMP/merged-production" "$merged_sha"
           cd "$RUNNER_TEMP/merged-production"
-          PHASE7_IMPLEMENTATION_FLOOR="$merged_sha" ATHA_PRODUCTION_ORIGIN=https://ai-tools-history-archive.pages.dev node scripts/check-phase7-production.mjs
+          PHASE7_IMPLEMENTATION_FLOOR="$merged_sha" ATHA_PRODUCTION_ORIGIN=https://ai-tools-history.badjoke-lab.com node scripts/check-phase7-production.mjs
           echo "Production verification passed for $merged_sha" >> "$GITHUB_STEP_SUMMARY"

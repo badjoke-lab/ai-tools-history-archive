@@ -25,7 +25,7 @@ for (const marker of [
 ]) requireText(script, marker, 'production verifier');
 
 for (const marker of [
-  'ATHA_PRODUCTION_ORIGIN: https://ai-tools-history-archive.pages.dev',
+  'ATHA_PRODUCTION_ORIGIN: https://ai-tools-history.badjoke-lab.com',
   'PHASE7_IMPLEMENTATION_FLOOR: 1850af25d16e842915506b38d568baa45b3eb202',
   'fetch-depth: 0',
   "context: 'atha-phase7-production'",

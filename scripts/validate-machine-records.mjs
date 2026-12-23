@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { loadCanonicalRecords } from './load-canonical-records.mjs';
 
-const site = (process.env.PUBLIC_SITE_URL ?? 'https://ai-tools-history-archive.pages.dev').replace(/\/$/, '');
+const site = (process.env.PUBLIC_SITE_URL ?? 'https://ai-tools-history.badjoke-lab.com').replace(/\/$/, '');
 const records = loadCanonicalRecords();
 const bySlug = new Map(records.map((record) => [record.slug, record]));
 const events = records.flatMap((record) => record.events);
