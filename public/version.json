@@ -9,8 +9,8 @@
     "events": 91,
     "evidence": 92
   },
-  "manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
-  "stats": "https://ai-tools-history-archive.pages.dev/data/stats.json",
-  "record_index": "https://ai-tools-history-archive.pages.dev/data/records/index.json",
-  "record_template": "https://ai-tools-history-archive.pages.dev/data/records/{slug}.json"
+  "manifest": "https://ai-tools-history.badjoke-lab.com/data/manifest.json",
+  "stats": "https://ai-tools-history.badjoke-lab.com/data/stats.json",
+  "record_index": "https://ai-tools-history.badjoke-lab.com/data/records/index.json",
+  "record_template": "https://ai-tools-history.badjoke-lab.com/data/records/{slug}.json"
 }

@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 
-const origin = (process.env.ATHA_PRODUCTION_ORIGIN ?? 'https://ai-tools-history-archive.pages.dev').replace(/\/$/, '');
+const origin = (process.env.ATHA_PRODUCTION_ORIGIN ?? 'https://ai-tools-history.badjoke-lab.com').replace(/\/$/, '');
 const floor = process.env.PHASE7_IMPLEMENTATION_FLOOR ?? '1850af25d16e842915506b38d568baa45b3eb202';
 const attempts = Number(process.env.PHASE7_VERIFY_ATTEMPTS ?? 20);
 const intervalMs = Number(process.env.PHASE7_VERIFY_INTERVAL_MS ?? 15000);

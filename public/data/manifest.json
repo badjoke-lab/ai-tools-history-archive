@@ -11,10 +11,10 @@
   },
   "source_of_truth": "data/records.ts",
   "public_files": {
-    "version": "https://ai-tools-history-archive.pages.dev/version.json",
-    "stats": "https://ai-tools-history-archive.pages.dev/data/stats.json",
-    "record_index": "https://ai-tools-history-archive.pages.dev/data/records/index.json",
-    "record_template": "https://ai-tools-history-archive.pages.dev/data/records/{slug}.json"
+    "version": "https://ai-tools-history.badjoke-lab.com/version.json",
+    "stats": "https://ai-tools-history.badjoke-lab.com/data/stats.json",
+    "record_index": "https://ai-tools-history.badjoke-lab.com/data/records/index.json",
+    "record_template": "https://ai-tools-history.badjoke-lab.com/data/records/{slug}.json"
   },
   "record_level": {
     "enabled": true,

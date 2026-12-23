@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 
-const siteUrl = 'https://ai-tools-history-archive.pages.dev';
+const siteUrl = 'https://ai-tools-history.badjoke-lab.com';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

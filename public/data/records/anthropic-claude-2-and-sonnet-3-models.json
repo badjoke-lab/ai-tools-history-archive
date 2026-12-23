@@ -75,7 +75,7 @@
     ]
   },
   "urls": {
-    "human": "https://ai-tools-history-archive.pages.dev/records/anthropic-claude-2-and-sonnet-3-models/",
-    "machine": "https://ai-tools-history-archive.pages.dev/data/records/anthropic-claude-2-and-sonnet-3-models.json"
+    "human": "https://ai-tools-history.badjoke-lab.com/records/anthropic-claude-2-and-sonnet-3-models/",
+    "machine": "https://ai-tools-history.badjoke-lab.com/data/records/anthropic-claude-2-and-sonnet-3-models.json"
   }
 }

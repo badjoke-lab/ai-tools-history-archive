@@ -60,8 +60,8 @@
       "version": "1.0.0"
     },
     "canonical_only": true,
-    "native_manifest": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
-    "native_record": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-audio-preview-2024-10-01.json",
+    "native_manifest": "https://ai-tools-history.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-audio-preview-2024-10-01.json",
     "relationship_boundary": "generic native related_records are not projected as successor/replacement relationships"
   },
   "record_key": {
@@ -73,9 +73,9 @@
   "relationships": [],
   "series_schema_version": "1.0.0",
   "urls": {
-    "human": "https://ai-tools-history-archive.pages.dev/records/openai-gpt-4o-audio-preview-2024-10-01/",
-    "machine": "https://ai-tools-history-archive.pages.dev/data/series/records/openai-gpt-4o-audio-preview-2024-10-01.json",
-    "native_machine": "https://ai-tools-history-archive.pages.dev/data/records/openai-gpt-4o-audio-preview-2024-10-01.json"
+    "human": "https://ai-tools-history.badjoke-lab.com/records/openai-gpt-4o-audio-preview-2024-10-01/",
+    "machine": "https://ai-tools-history.badjoke-lab.com/data/series/records/openai-gpt-4o-audio-preview-2024-10-01.json",
+    "native_machine": "https://ai-tools-history.badjoke-lab.com/data/records/openai-gpt-4o-audio-preview-2024-10-01.json"
   },
   "verification": {
     "build_commit": "093f3d440ed2d5ea90fa1b1899de1e035383e21c",

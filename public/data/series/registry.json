@@ -17,9 +17,9 @@
     "includes_unreviewed_candidates": false
   },
   "native_contract": {
-    "manifest_url": "https://ai-tools-history-archive.pages.dev/data/manifest.json",
+    "manifest_url": "https://ai-tools-history.badjoke-lab.com/data/manifest.json",
     "schema_version": "1.0.0",
-    "version_url": "https://ai-tools-history-archive.pages.dev/version.json"
+    "version_url": "https://ai-tools-history.badjoke-lab.com/version.json"
   },
   "object_type": "registry_descriptor",
   "record_counts": {
@@ -43,7 +43,7 @@
     "id": "ai-tools-history-archive",
     "name": "AI Tools History Archive",
     "native_project_id": "atha",
-    "origin": "https://ai-tools-history-archive.pages.dev",
+    "origin": "https://ai-tools-history.badjoke-lab.com",
     "repository": "https://github.com/badjoke-lab/ai-tools-history-archive",
     "type": "ai_tool_lifecycle_history"
   },

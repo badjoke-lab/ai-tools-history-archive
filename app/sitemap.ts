@@ -4,7 +4,7 @@ import { categories } from '@/data/enums';
 
 export const dynamic = 'force-static';
 
-const siteUrl = 'https://ai-tools-history-archive.pages.dev';
+const siteUrl = 'https://ai-tools-history.badjoke-lab.com';
 
 const staticRoutes = [
   '',
