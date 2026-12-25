@@ -32,6 +32,6 @@
 3. 別ツールで同じ条件を検証し、素材の取り扱い・使用条件・編集先との互換性を確認する。
 4. 代替で必要なカットが通らなければ、既存書き出し・静止画に戻すなどの期限内の代替策を決める。
 
-[無料の採用カット原価計算ツール](https://ai-tools-history-archive.pages.dev/accepted-cut-calculator/?utm_source=qiita&utm_medium=article&utm_campaign=accepted-output-cost)は従量費・人件費を試算します（契約費は別計算）。[無料の比較と移行チェックリスト](https://ai-tools-history-archive.pages.dev/runway-max-production-budget/?utm_source=qiita&utm_medium=article&utm_campaign=accepted-output-cost)に条件をまとめました。
+[無料の採用カット原価計算ツール](https://ai-tools-history.badjoke-lab.com/accepted-cut-calculator/?utm_source=qiita&utm_medium=article&utm_campaign=accepted-output-cost)は従量費・人件費を試算します（契約費は別計算）。[無料の比較と移行チェックリスト](https://ai-tools-history.badjoke-lab.com/runway-max-production-budget/?utm_source=qiita&utm_medium=article&utm_campaign=accepted-output-cost)に条件をまとめました。
 
-アカウント条件の未確定や制作工程の引き継ぎが判断を妨げている場合に限り、3製品までを比較する個別調査を暫定99ドルで承ります。[サンプル・見積もり窓口](https://ai-tools-history-archive.pages.dev/partners/transition-sample/?from=ai-preview-direct&utm_source=qiita&utm_medium=article&utm_campaign=accepted-output-cost#pilot-summary)。調査は見積もり方式で、利用料・生成実験・アカウント操作は含まず、節約や品質を保証しません。無料で判断できる場合は購入不要です。
+アカウント条件の未確定や制作工程の引き継ぎが判断を妨げている場合に限り、3製品までを比較する個別調査を暫定99ドルで承ります。[サンプル・見積もり窓口](https://ai-tools-history.badjoke-lab.com/partners/transition-sample/?from=ai-preview-direct&utm_source=qiita&utm_medium=article&utm_campaign=accepted-output-cost#pilot-summary)。調査は見積もり方式で、利用料・生成実験・アカウント操作は含まず、節約や品質を保証しません。無料で判断できる場合は購入不要です。
